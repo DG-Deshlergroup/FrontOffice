@@ -1,0 +1,9 @@
+open 209.95.232.144
+SYPDL008
+4444555
+lcd Inbox
+cd receive
+dir
+mget *
+pwd
+quit

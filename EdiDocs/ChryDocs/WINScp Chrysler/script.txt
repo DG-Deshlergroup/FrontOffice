@@ -1,0 +1,5 @@
+pwd
+dir
+put CHRY810.txt ch810
+#sftp AMANDAMFG@emts.extra.chrysler.com
+#cd Inbox

@@ -1,0 +1,10 @@
+open 129.9.237.2
+10470
+A3FIG8TP
+lcd Inbox
+quote dcxmboxlist
+quote dcxmboxcreate
+cd MAILBOX
+mget *
+mdelete *
+quit

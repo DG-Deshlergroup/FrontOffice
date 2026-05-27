@@ -1,0 +1,8 @@
+open 198.151.185.90
+ACL60355
+RRAD3YZR
+lcd Outbox
+cd send
+put ANDASN
+dir
+quit

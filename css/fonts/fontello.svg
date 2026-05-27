@@ -1,0 +1,30 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg">
+<metadata>Copyright (C) 2016 by original authors @ fontello.com</metadata>
+<defs>
+<font id="fontello" horiz-adv-x="1000" >
+<font-face font-family="fontello" font-weight="400" font-stretch="normal" units-per-em="1000" ascent="850" descent="-150" />
+<missing-glyph horiz-adv-x="1000" />
+<glyph glyph-name="pointer" unicode="&#xe800;" d="M500 791c-152 0-276-123-276-276 0-263 276-606 276-606s276 343 276 606c0 152-124 276-276 276z m0-428c-82 0-149 67-149 149 0 82 67 149 149 149 82 0 149-67 149-149 0-82-67-149-149-149z" horiz-adv-x="1000" />
+
+<glyph glyph-name="right" unicode="&#xe801;" d="M538 714c-19-19-19-50 0-66l253-251h-715c-26 0-47-22-47-47 0-26 22-47 47-47h716l-254-251c-19-19-19-47 0-66 19-19 47-19 66 0l368 364-371 364c-16 19-47 19-63 0z" horiz-adv-x="1000" />
+
+<glyph glyph-name="right-arrow" unicode="&#xe802;" d="M295-117l468 467-468 467-58-57 410-410-410-410 58-57z" horiz-adv-x="1000" />
+
+<glyph glyph-name="up" unicode="&#xe803;" d="M136 388c19-19 50-19 66 0l251 253v-716c0-26 22-47 47-47 26 0 47 22 47 47v716l251-253c19-19 47-19 66 0 19 19 19 47 0 66l-364 368-364-371c-19-16-19-47 0-63z" horiz-adv-x="1000" />
+
+<glyph glyph-name="up-arrow" unicode="&#xe804;" d="M967 145l-467 468-467-468 57-58 410 410 410-410 57 58z" horiz-adv-x="1000" />
+
+<glyph glyph-name="down" unicode="&#xe805;" d="M864 312c-19 19-50 19-66 0l-251-253v715c0 26-22 47-47 47-26 0-47-22-47-47v-716l-251 254c-19 19-47 19-66 0-19-19-19-47 0-66l364-368 364 371c19 16 19 47 0 63z" horiz-adv-x="1000" />
+
+<glyph glyph-name="down-arrow" unicode="&#xe806;" d="M33 555l467-468 467 468-57 58-410-410-410 410-57-58z" horiz-adv-x="1000" />
+
+<glyph glyph-name="left" unicode="&#xe807;" d="M462-14c19 19 19 50 0 66l-253 251h716c26 0 47 22 47 47 0 26-22 47-47 47h-716l253 251c19 19 19 47 0 66-19 19-47 19-66 0l-368-364 371-364c16-19 47-19 63 0z" horiz-adv-x="1000" />
+
+<glyph glyph-name="left-arrow" unicode="&#xe808;" d="M705 817l-468-467 468-467 58 57-410 410 410 410-58 57z" horiz-adv-x="1000" />
+
+<glyph glyph-name="phone" unicode="&#xe809;" d="M433 283c86-86 187-169 226-129 57 57 92 106 216 6 125-100 29-167-26-222-63-63-299-3-533 230-232 232-292 468-229 532 55 54 122 150 222 25 100-125 51-160-6-216-39-40 44-140 130-226z" horiz-adv-x="1000" />
+</font>
+</defs>
+</svg>

@@ -1,0 +1,14 @@
+open 129.9.237.2
+Z934
+I33FX6IS
+lcd Inbox
+quote dcxmboxlist
+
+quote dcxmboxcreate
+
+cd MAILBOX
+
+mget *
+
+mdelete *
+quit

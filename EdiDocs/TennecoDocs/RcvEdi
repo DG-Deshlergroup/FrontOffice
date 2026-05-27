@@ -1,0 +1,8 @@
+open 198.151.185.90
+ACL60372
+C8X7YYN9
+lcd Inbox
+cd receive
+quote site parm=AD=01:106754013 ; AD=01:078500497 ; AD=01:115307787 ; AD=01:809700909
+get byparm TENNECO
+quit

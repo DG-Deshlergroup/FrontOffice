@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!DOCTYPE EDI_Convert>
+<!--This file represent EDI transaction-->
+<File>
+  <ST>
+    <Tp_Id>TIMKEN</Tp_Id>
+    <Trans_Set_Id>856</Trans_Set_Id>
+    <Rec_Date>Wednesday, May 07, 2008 5:10 PM</Rec_Date>
+    <Control_No>000000004&#x1C;                                                                                         
+</Control_No>
+    <Sender_Id>041660445      </Sender_Id>
+    <Rec_Id>045247889</Rec_Id>
+    <Trans_Date>20080501</Trans_Date>
+    <Trans_Time>1504</Trans_Time>
+    <Version_No>004010&#x1C;                                                      
+</Version_No>
+    <Purpose_Cd>Original</Purpose_Cd>
+    <Asn_Number>343314</Asn_Number>
+    <Ship_Date>20080501</Ship_Date>
+    <Ship_Time>1452</Ship_Time>
+    <Gross_Weight>42935</Gross_Weight>
+    <Net_Weight>42935</Net_Weight>
+    <Cntr_Type>LIF52</Cntr_Type>
+    <Cntr_Qty>5&#x1C;                                                                                              
+</Cntr_Qty>
+    <Scac_Code>GLII</Scac_Code>
+    <Trans_Mode>M&#x1C;                                                                                           
+</Trans_Mode>
+    <Trailer_No>226T&#x1C;                                                                                             
+</Trailer_No>
+    <Bol_No>343314&#x1C;                                                                                            
+</Bol_No>
+    <Pack_Slip_No>343314&#x1C;                                                                                            
+</Pack_Slip_No>
+    <Ship_To_Name>INTERNATIONAL CRANKSHAFT INC.</Ship_To_Name>
+    <Ship_To>045247889&#x1C;
+</Ship_To>
+    <ST_Address1>101 CARLEY COURT&#x1C;
+</ST_Address1>
+    <ST_City>GEORGETOWN</ST_City>
+    <ST_State>KY</ST_State>
+    <ST_Zip>40324</ST_Zip>
+    <Ship_From_Name>TIMKEN CO.</Ship_From_Name>
+    <Ship_From>041660445&#x1C;                                                                            
+</Ship_From>
+    <Supplier_Name>TIMKEN CO.</Supplier_Name>
+    <Supplier_Cd>041660445&#x1C;                                                                            
+</Supplier_Cd>
+    <Part_Number>HY336X</Part_Number>
+    <Eng_Change>00001</Eng_Change>
+    <Vendor_Order_No>500390613516560000166067</Vendor_Order_No>
+    <Grade_Code>38MNS6 ICI&#x1C;
+</Grade_Code>
+    <Instructions>PAINT ONE END LIGHT BLUE&#x1C;                                                       
+</Instructions>
+    <Units_Shipped>42935</Units_Shipped>
+    <Units_Uom>LB&#x1C;                                                                                            
+</Units_Uom>
+    <Po_Number>50842&#x1C;                                                                                                
+</Po_Number>
+    <Min_Length>6171</Min_Length>
+    <Min_Len_Uom>IN&#x1C;                                                                                        
+</Min_Len_Uom>
+    <Max_Length>6211</Max_Length>
+    <Max_Len_Uom>IN&#x1C;                                                                                        
+</Max_Len_Uom>
+    <Units_Shipped>1</Units_Shipped>
+    <Units_Uom>BD&#x1C;                                                                                                
+</Units_Uom>
+    <Bundle_Weight>42935</Bundle_Weight>
+    <Weight_Uom>LB&#x1C;                                                                                       
+</Weight_Uom>
+    <Heat_Number>97158&#x1C;                                                                                             
+</Heat_Number>
+    <Serial_Number>S0717592&#x1C;                                                                                          
+</Serial_Number>
+    <Serial_Number>S0717593&#x1C;                                                                                          
+</Serial_Number>
+    <Serial_Number>S0717594&#x1C;                                                                                          
+</Serial_Number>
+    <Serial_Number>S0717595&#x1C;             

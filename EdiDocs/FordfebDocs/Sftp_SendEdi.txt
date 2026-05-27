@@ -1,0 +1,10 @@
+#open sftp://A253F:PROD53f%408888@sftp.gechub.ford.com/ -hostkey="ssh-rsa 4096 #+rDfY6vHfx6tv5MRltGlB5O4+L6sBtJyDDmYTHWO44E=" -privatekey="FordSftp_SSHprivatekey.ppk"
+
+open sftp://A253L:PROD53l%408888@sftp.gechub.ford.com/ -hostkey="ssh-rsa 4096 gUd3Bu20lc/coa1ZrPd0sn+UjdltzbRRbM7eDgDfqBE=" -privatekey="C:\Inetpub\wwwroot\NewFrontOffice\FrontOffice\EdiDocs\FordfebDocs\FordSftp_SSHprivatekey.ppk"
+
+lcd Outbox
+put FDASN_L %F159B%%%b
+exit
+
+
+

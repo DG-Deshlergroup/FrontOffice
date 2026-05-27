@@ -1,0 +1,12 @@
+open sftp://amanda:mm6Wia@208.109.32.28/ -hostkey="ssh-ed25519 255 /C1sOClrkOr8dAJdajvs8Hn1b0An6eOY8OUWMoE4osI" -privatekey="C:\inetpub\wwwroot\FrontOffice\EdiDocs\DbelectDocs\abbdbelecprivatekey.ppk"
+
+lcd Inbox
+cd Inbox
+dir
+mget *
+exit
+
+
+
+
+

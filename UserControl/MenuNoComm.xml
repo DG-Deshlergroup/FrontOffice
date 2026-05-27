@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!-- ==============================================================================================
+	Menu File valid structure:
+	<root>
+		<menu>
+			<item/>
+			<item/>
+			...
+		</menu>
+		<menu>
+			<item/>
+			...
+		</menu>
+		...
+	</root>
+
+	"menu" element valid attributes:
+	name:
+					Menu Text
+	imageSrc:
+					Relative link to the image src
+	imageOverSrc:
+					Relative link to the over image src
+	imagePosition:
+					left/right (Indicates position of the image relative to the menu item text)
+	imageWidth:
+					Width of the image
+	imageHeight:
+					Height of the image
+
+	"item" element valid attributes:
+	name:
+					Menu Item Text
+	href:
+					Link where the item points to
+	visible:
+					true/false (Indicates whether the menu item is visible or not)
+	imageSrc:
+					Relative link to the image src
+	imageOverSrc:
+					Relative link to the over image src
+	imagePosition:
+					left/right (Indicates position of the image relative to the menu item text)
+	imageWidth:
+					Width of the image
+	imageHeight:
+					Height of the image
+=============================================================================================== -->
+<root>
+	<menu name="EDI">
+		<item href="Edi/ParamSetup.aspx" visible="true" name="EDI System Setup" /> 
+		<item href="Edi/frmTradingPartners.aspx" visible="true" name="Trading Partner" />
+		<item href="Edi/InManual.aspx" visible="true" name="Processing" />
+		<item href="Edi/frmDictMaint.aspx" visible="true" name="Dictionary Maintenance" />
+		<item href="Edi/AsnMaintenance.aspx" visible="true" name="ASN Maintenance" />
+		<item href="Edi/DocumentCleanup.aspx" visible="true" name="Document Manager" />
+	</menu>
+	    <menu name="VENDOR RELEASE">
+		<item href="VendorRelease/VendEdiOutProcess.aspx" visible="true" name="Vendor EDI Process" />
+	</menu> 
+</root>

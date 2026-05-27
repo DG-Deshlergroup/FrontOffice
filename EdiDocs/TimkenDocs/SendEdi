@@ -1,0 +1,9 @@
+open 206.175.149.50
+SYPDL001
+4587398
+lcd Outbox
+cd send
+put VN830
+pwd
+dir
+quit

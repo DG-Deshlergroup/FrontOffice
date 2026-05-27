@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!DOCTYPE EDI_Convert>
+<!--This file represent EDI transaction-->
+<File>
+  <UNH>
+    <Tp_Id>HBPO</Tp_Id>
+    <Trans_Set_Id>DLFR</Trans_Set_Id>
+    <Rec_Date>Wednesday, July 23, 2008 1:06 PM</Rec_Date>
+    <Control_No>00000005872035</Control_No>
+    <Sender_Id>HBMX</Sender_Id>
+    <Rec_Id>045247889</Rec_Id>
+    <Trans_Date>080704</Trans_Date>
+    <Trans_Time>0603</Trans_Time>
+    <Version_No>D</Version_No>
+    <Msg_Rlse_No>96A</Msg_Rlse_No>
+    <Msg_Code>Delivery schedule</Msg_Code>
+    <Msg_Name>LIEFERABRUF</Msg_Name>
+    <Msg_Number>00000005872035'</Msg_Number>
+    <Document_Date>20080704</Document_Date>
+    <Supplier_Code>0043710214</Supplier_Code>
+    <Ship_To>1240</Ship_To>
+    <Ship_To_Name>HBPO Mexico S.A. de C.V.</Ship_To_Name>
+    <Ship_To_Addr>Parque Industrial Dynatech Sur</Ship_To_Addr>
+    <Ship_To_City>Hermosillo</Ship_To_City>
+    <Ship_To_Zip>83299</Ship_To_Zip>
+    <Ship_To_Cntry>MX'</Ship_To_Cntry>
+    <LIN>
+      <Part_Number>9E535416826 AB</Part_Number>
+      <Delv_Schedule_No>1'</Delv_Schedule_No>
+      <Delv_Sched_Date>20080703</Delv_Sched_Date>
+      <Prev_Delv_Inst_No>0'</Prev_Delv_Inst_No>
+      <Po_No>5500000538'</Po_No>
+      <Cum_Qty_Rcvd>0</Cum_Qty_Rcvd>
+      <Cum_Qty_Uom>PCE'</Cum_Qty_Uom>
+      <Received_Qty>0</Received_Qty>
+      <Rcvd_Qty_Uom>PCE'</Rcvd_Qty_Uom>
+      <Ship_Quantity>15360</Ship_Quantity>
+      <Ship_Qty_Uom>PCE'</Ship_Qty_Uom>
+      <SCC>
+        <Despatch_Date>20080714</Despatch_Date>
+        <Ship_Quantity>19200</Ship_Quantity>
+        <Ship_Qty_Uom>PCE'</Ship_Qty_Uom>
+      </SCC>
+      <SCC>
+        <Despatch_Date>20080728</Despatch_Date>
+        <Ship_Quantity>19200</Ship_Quantity>
+        <Ship_Qty_Uom>PCE'</Ship_Qty_Uom>
+      </SCC>
+      <SCC>
+        <Despatch_Date>20080811</Despatch_Date>
+        <Ship_Quantity>19200</Ship_Quantity>
+        <Ship_Qty_Uom>PCE'</Ship_Qty_Uom>
+      </SCC>
+      <SCC>
+        <Despatch_Date>20080908</Despatch_Date>
+        <Ship_Quantity>32640</Ship_Quantity>
+        <Ship_Qty_Uom>PCE'</Ship_Qty_Uom>
+      </SCC>
+      <SCC>
+        <Despatch_Date>20080929</Despatch_Date>
+        <Ship_Quantity>32640</Ship_Quantity>
+        <Ship_Qty_Uom>PCE'</Ship_Qty_Uom>
+      </SCC>
+      <SCC>
+        <Despatch_Date>20081103</Despatch_Date>
+        <Ship_Quantity>28800</Ship_Quantity>
+        <Ship_Qty_Uom>PCE'</Ship_Qty_Uom>
+      </SCC>
+      <SCC>
+        <Despatch_Date>20081201</Despatch_Date>
+      </SCC>
+    </LIN>
+  </UNH>
+</File>

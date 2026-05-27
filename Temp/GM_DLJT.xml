@@ -1,0 +1,842 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!DOCTYPE EDI_Convert>
+<!--This file represent EDI transaction-->
+<File>
+  <UNH>
+    <Tp_Id>GM</Tp_Id>
+    <Trans_Set_Id>DLJT</Trans_Set_Id>
+    <Rec_Date>Wednesday, April 04, 2018 5:10 AM</Rec_Date>
+    <Control_No>20079440001</Control_No>
+    <Sender_Id>BFT</Sender_Id>
+    <Rec_Id>JGH</Rec_Id>
+    <Trans_Date>180404</Trans_Date>
+    <Trans_Time>0052</Trans_Time>
+    <Version_No>D</Version_No>
+    <Msg_Rlse_No>97A</Msg_Rlse_No>
+    <Sched_Type>SH</Sched_Type>
+    <Msg_Code>Delivery just-in-time</Msg_Code>
+    <Msg_Name>SH</Msg_Name>
+    <Msg_Number>18094</Msg_Number>
+    <Msg_Func_Code>Change</Msg_Func_Code>
+    <Document_Date>20180404</Document_Date>
+    <Horz_Start_Dt>20180404</Horz_Start_Dt>
+    <Horz_End_Dt>20180429</Horz_End_Dt>
+    <Delv_Schedule_No>15</Delv_Schedule_No>
+    <Supplier_Cd>095028171</Supplier_Cd>
+    <Supplier_Name>AMANDA MANUFACTURING</Supplier_Name>
+    <Ship_To_Cd>10750</Ship_To_Cd>
+    <Ship_To_Name>GM SPRINGFIELD ASSY</Ship_To_Name>
+    <Mtrl_Issuer_Cd>88835</Mtrl_Issuer_Cd>
+    <SEQ>
+      <Status_Ind>Agreement</Status_Ind>
+      <No_Of_Pkgs />
+      <Mtrl_Handling_Cd>D-CT-G39</Mtrl_Handling_Cd>
+      <Plant_Dock>NV LOCXX</Plant_Dock>
+      <Shipping_Mark3>2CT02L</Shipping_Mark3>
+      <Empty_Stock>EMPTY?</Empty_Stock>
+      <Storage_Loc>XXXXXXXCTTS1</Storage_Loc>
+      <Shipping_Mark6 />
+      <Pkg_Description>ROD ASM-HOOD HO</Pkg_Description>
+      <Line_Item_No />
+      <Part_Number>84272970</Part_Number>
+      <Model_Year>8</Model_Year>
+      <Dock_Code>LOCXX</Dock_Code>
+      <Intern_Dest_Cd>D-CT-G39</Intern_Dest_Cd>
+      <Dept_Empl_Id />
+      <Dept_Empl_Name>STOCKMAN CTTS1</Dept_Empl_Name>
+      <QTY>
+        <Ship_Quantity>75</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804040915</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>75</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804050915</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>150</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804060915</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>75</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804090915</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>75</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804100915</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>75</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804110915</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>75</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804120915</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>75</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804130915</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>75</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804160915</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>75</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804170915</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>150</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804180915</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>75</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804190915</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>75</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804200915</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>75</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804230915</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>75</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804240915</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>75</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804250915</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>75</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804260915</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>75</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804270915</Ship_Date>
+      </QTY>
+      <QTY>
+        <Prev_Cum_Qty>4178</Prev_Cum_Qty>
+        <Prev_Cum_Uom>EA</Prev_Cum_Uom>
+        <Cum_Qty_Start>20171224</Cum_Qty_Start>
+      </QTY>
+      <QTY>
+        <Cum_Quantity>4178</Cum_Quantity>
+        <Cum_Uom>EA</Cum_Uom>
+        <Cum_Qty_Start>20171224</Cum_Qty_Start>
+        <Despatch_Date>20180403</Despatch_Date>
+      </QTY>
+    </SEQ>
+  </UNH>
+  <UNH>
+    <Tp_Id>GM</Tp_Id>
+    <Trans_Set_Id>DLJT</Trans_Set_Id>
+    <Rec_Date>Wednesday, April 04, 2018 5:10 AM</Rec_Date>
+    <Control_No>20079450001</Control_No>
+    <Sender_Id>BFT</Sender_Id>
+    <Rec_Id>JGH</Rec_Id>
+    <Trans_Date>180404</Trans_Date>
+    <Trans_Time>0123</Trans_Time>
+    <Version_No>D</Version_No>
+    <Msg_Rlse_No>97A</Msg_Rlse_No>
+    <Sched_Type>SH</Sched_Type>
+    <Msg_Code>Delivery just-in-time</Msg_Code>
+    <Msg_Name>SH</Msg_Name>
+    <Msg_Number>18094</Msg_Number>
+    <Msg_Func_Code>Change</Msg_Func_Code>
+    <Document_Date>20180404</Document_Date>
+    <Horz_Start_Dt>20180404</Horz_Start_Dt>
+    <Horz_End_Dt>20180429</Horz_End_Dt>
+    <Delv_Schedule_No>15</Delv_Schedule_No>
+    <Supplier_Cd>095028171</Supplier_Cd>
+    <Supplier_Name>AMANDA MANUFACTURING</Supplier_Name>
+    <Ship_To_Cd>19018</Ship_To_Cd>
+    <Ship_To_Name>GMTG WENTZVILLE ASSM</Ship_To_Name>
+    <Mtrl_Issuer_Cd>88835</Mtrl_Issuer_Cd>
+    <SEQ>
+      <Status_Ind>Agreement</Status_Ind>
+      <No_Of_Pkgs />
+      <Mtrl_Handling_Cd>CF48A10A</Mtrl_Handling_Cd>
+      <Plant_Dock>WE F01L</Plant_Dock>
+      <Shipping_Mark3>25FR202L</Shipping_Mark3>
+      <Empty_Stock>EMPTY?</Empty_Stock>
+      <Storage_Loc>XXXXXXXCR1</Storage_Loc>
+      <Shipping_Mark6 />
+      <Pkg_Description>HANGER ASM-EXH</Pkg_Description>
+      <Line_Item_No />
+      <Part_Number>23282435</Part_Number>
+      <Model_Year>8</Model_Year>
+      <Dock_Code>F01L</Dock_Code>
+      <Intern_Dest_Cd>CF48A10A</Intern_Dest_Cd>
+      <Dept_Empl_Id />
+      <Dept_Empl_Name>STOCKMAN CR1</Dept_Empl_Name>
+      <QTY>
+        <Ship_Quantity>352</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804120700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>352</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804240700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Prev_Cum_Qty>4224</Prev_Cum_Qty>
+        <Prev_Cum_Uom>EA</Prev_Cum_Uom>
+        <Cum_Qty_Start>20171224</Cum_Qty_Start>
+      </QTY>
+      <QTY>
+        <Cum_Quantity>4224</Cum_Quantity>
+        <Cum_Uom>EA</Cum_Uom>
+        <Cum_Qty_Start>20171224</Cum_Qty_Start>
+        <Despatch_Date>20180329</Despatch_Date>
+      </QTY>
+    </SEQ>
+    <SEQ>
+      <Status_Ind>Agreement</Status_Ind>
+      <No_Of_Pkgs />
+      <Mtrl_Handling_Cd>CF48A15B</Mtrl_Handling_Cd>
+      <Plant_Dock>WE F01L</Plant_Dock>
+      <Shipping_Mark3>25FR239L</Shipping_Mark3>
+      <Empty_Stock>EMPTY?</Empty_Stock>
+      <Storage_Loc>XXXXXXXCR1</Storage_Loc>
+      <Shipping_Mark6 />
+      <Pkg_Description>HANGER ASM-EXH</Pkg_Description>
+      <Line_Item_No />
+      <Part_Number>23319268</Part_Number>
+      <Model_Year>8</Model_Year>
+      <Dock_Code>F01L</Dock_Code>
+      <Intern_Dest_Cd>CF48A15B</Intern_Dest_Cd>
+      <Dept_Empl_Id />
+      <Dept_Empl_Name>STOCKMAN CR1</Dept_Empl_Name>
+      <QTY>
+        <Ship_Quantity>400</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804060700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>400</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804100700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>400</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804140700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>400</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804180700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>400</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804240700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>400</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804280700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Prev_Cum_Qty>8400</Prev_Cum_Qty>
+        <Prev_Cum_Uom>EA</Prev_Cum_Uom>
+        <Cum_Qty_Start>20171224</Cum_Qty_Start>
+      </QTY>
+      <QTY>
+        <Cum_Quantity>8400</Cum_Quantity>
+        <Cum_Uom>EA</Cum_Uom>
+        <Cum_Qty_Start>20171224</Cum_Qty_Start>
+        <Despatch_Date>20180329</Despatch_Date>
+      </QTY>
+    </SEQ>
+    <SEQ>
+      <Status_Ind>Agreement</Status_Ind>
+      <No_Of_Pkgs />
+      <Mtrl_Handling_Cd>CF48M12B</Mtrl_Handling_Cd>
+      <Plant_Dock>WE F06L</Plant_Dock>
+      <Shipping_Mark3>25BR188R</Shipping_Mark3>
+      <Empty_Stock>EMPTY?</Empty_Stock>
+      <Storage_Loc>XXXXXXXCR2</Storage_Loc>
+      <Shipping_Mark6 />
+      <Pkg_Description>HANGER ASM-EXH</Pkg_Description>
+      <Line_Item_No />
+      <Part_Number>23319270</Part_Number>
+      <Model_Year>8</Model_Year>
+      <Dock_Code>F06L</Dock_Code>
+      <Intern_Dest_Cd>CF48M12B</Intern_Dest_Cd>
+      <Dept_Empl_Id />
+      <Dept_Empl_Name>STOCKMAN CR2</Dept_Empl_Name>
+      <QTY>
+        <Ship_Quantity>125</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804040700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804050700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804060700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>125</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804070700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>125</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804090700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>125</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804100700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>75</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804110700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804120700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>125</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804130700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>125</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804140700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>125</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804160700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>125</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804170700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804180700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>125</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804190700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804200700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>75</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804230700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>125</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804240700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804250700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804260700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804270700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>125</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804280700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Prev_Cum_Qty>8200</Prev_Cum_Qty>
+        <Prev_Cum_Uom>EA</Prev_Cum_Uom>
+        <Cum_Qty_Start>20171224</Cum_Qty_Start>
+      </QTY>
+      <QTY>
+        <Cum_Quantity>8200</Cum_Quantity>
+        <Cum_Uom>EA</Cum_Uom>
+        <Cum_Qty_Start>20171224</Cum_Qty_Start>
+        <Despatch_Date>20180403</Despatch_Date>
+      </QTY>
+    </SEQ>
+    <SEQ>
+      <Status_Ind>Agreement</Status_Ind>
+      <No_Of_Pkgs />
+      <Mtrl_Handling_Cd>TR27C06B</Mtrl_Handling_Cd>
+      <Plant_Dock>WE B22L</Plant_Dock>
+      <Shipping_Mark3>25FE074L</Shipping_Mark3>
+      <Empty_Stock>EMPTY?</Empty_Stock>
+      <Storage_Loc>XXXXXXXTR3</Storage_Loc>
+      <Shipping_Mark6 />
+      <Pkg_Description>ROD-BAT HOLDN R</Pkg_Description>
+      <Line_Item_No />
+      <Part_Number>84024370</Part_Number>
+      <Model_Year>8</Model_Year>
+      <Dock_Code>B22L</Dock_Code>
+      <Intern_Dest_Cd>TR27C06B</Intern_Dest_Cd>
+      <Dept_Empl_Id />
+      <Dept_Empl_Name>STOCKMAN TR3</Dept_Empl_Name>
+      <QTY>
+        <Ship_Quantity>1680</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804040700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>1680</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804070700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>1680</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804110700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>1680</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804140700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>1680</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804170700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>1680</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804200700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>1680</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804240700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>1680</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804270700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Prev_Cum_Qty>50400</Prev_Cum_Qty>
+        <Prev_Cum_Uom>EA</Prev_Cum_Uom>
+        <Cum_Qty_Start>20171224</Cum_Qty_Start>
+      </QTY>
+      <QTY>
+        <Cum_Quantity>50400</Cum_Quantity>
+        <Cum_Uom>EA</Cum_Uom>
+        <Cum_Qty_Start>20171224</Cum_Qty_Start>
+        <Despatch_Date>20180329</Despatch_Date>
+      </QTY>
+    </SEQ>
+    <SEQ>
+      <Status_Ind>Agreement</Status_Ind>
+      <No_Of_Pkgs />
+      <Mtrl_Handling_Cd>CF48A09B</Mtrl_Handling_Cd>
+      <Plant_Dock>WE F01L</Plant_Dock>
+      <Shipping_Mark3>25FR238L</Shipping_Mark3>
+      <Empty_Stock>EMPTY?</Empty_Stock>
+      <Storage_Loc>XXXXXXXCR1</Storage_Loc>
+      <Shipping_Mark6 />
+      <Pkg_Description>HANGER-EXH INTE</Pkg_Description>
+      <Line_Item_No />
+      <Part_Number>84225604</Part_Number>
+      <Model_Year>8</Model_Year>
+      <Dock_Code>F01L</Dock_Code>
+      <Intern_Dest_Cd>CF48A09B</Intern_Dest_Cd>
+      <Dept_Empl_Id />
+      <Dept_Empl_Name>STOCKMAN CR1</Dept_Empl_Name>
+      <QTY>
+        <Ship_Quantity>16</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804120700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>16</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804130700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>16</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804160700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>16</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804170700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>16</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804190700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>16</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804200700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>16</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804240700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>16</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804250700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Prev_Cum_Qty>336</Prev_Cum_Qty>
+        <Prev_Cum_Uom>EA</Prev_Cum_Uom>
+        <Cum_Qty_Start>20171224</Cum_Qty_Start>
+      </QTY>
+      <QTY>
+        <Cum_Quantity>336</Cum_Quantity>
+        <Cum_Uom>EA</Cum_Uom>
+        <Cum_Qty_Start>20171224</Cum_Qty_Start>
+        <Despatch_Date>20180327</Despatch_Date>
+      </QTY>
+    </SEQ>
+    <SEQ>
+      <Status_Ind>Agreement</Status_Ind>
+      <No_Of_Pkgs />
+      <Mtrl_Handling_Cd>TR27C03B</Mtrl_Handling_Cd>
+      <Plant_Dock>WE B22L</Plant_Dock>
+      <Shipping_Mark3>19PT180L</Shipping_Mark3>
+      <Empty_Stock>EMPTY?</Empty_Stock>
+      <Storage_Loc>XXXXXXXTR3</Storage_Loc>
+      <Shipping_Mark6 />
+      <Pkg_Description>ROD ASM-HOOD HO</Pkg_Description>
+      <Line_Item_No />
+      <Part_Number>84272970</Part_Number>
+      <Model_Year>8</Model_Year>
+      <Dock_Code>B22L</Dock_Code>
+      <Intern_Dest_Cd>TR27C03B</Intern_Dest_Cd>
+      <Dept_Empl_Id />
+      <Dept_Empl_Name>STOCKMAN TR3</Dept_Empl_Name>
+      <QTY>
+        <Ship_Quantity>225</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804040700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>300</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804050700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>450</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804060700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>375</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804070700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>375</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804090700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>450</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804100700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>600</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804110700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>375</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804120700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>450</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804130700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>375</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804140700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>375</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804160700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>450</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804170700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>450</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804180700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>375</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804190700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>375</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804200700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>450</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804230700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>375</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804240700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>375</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804250700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>450</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804260700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>375</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804270700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Ship_Quantity>450</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804280700</Ship_Date>
+      </QTY>
+      <QTY>
+        <Prev_Cum_Qty>23100</Prev_Cum_Qty>
+        <Prev_Cum_Uom>EA</Prev_Cum_Uom>
+        <Cum_Qty_Start>20171224</Cum_Qty_Start>
+      </QTY>
+      <QTY>
+        <Cum_Quantity>23100</Cum_Quantity>
+        <Cum_Uom>EA</Cum_Uom>
+        <Cum_Qty_Start>20171224</Cum_Qty_Start>
+        <Despatch_Date>20180403</Despatch_Date>
+      </QTY>
+    </SEQ>
+  </UNH>
+  <UNH>
+    <Tp_Id>GM</Tp_Id>
+    <Trans_Set_Id>DLJT</Trans_Set_Id>
+    <Rec_Date>Wednesday, April 04, 2018 5:10 AM</Rec_Date>
+    <Control_No>20079460001</Control_No>
+    <Sender_Id>BFT</Sender_Id>
+    <Rec_Id>JGH</Rec_Id>
+    <Trans_Date>180404</Trans_Date>
+    <Trans_Time>0127</Trans_Time>
+    <Version_No>D</Version_No>
+    <Msg_Rlse_No>97A</Msg_Rlse_No>
+    <Sched_Type>SH</Sched_Type>
+    <Msg_Code>Delivery just-in-time</Msg_Code>
+    <Msg_Name>SH</Msg_Name>
+    <Msg_Number>18094</Msg_Number>
+    <Msg_Func_Code>Change</Msg_Func_Code>
+    <Document_Date>20180404</Document_Date>
+    <Horz_Start_Dt>20180404</Horz_Start_Dt>
+    <Horz_End_Dt>20180429</Horz_End_Dt>
+    <Delv_Schedule_No>15</Delv_Schedule_No>
+    <Supplier_Cd>095028171</Supplier_Cd>
+    <Supplier_Name>AMANDA MANUFACTURING</Supplier_Name>
+    <Ship_To_Cd>48075</Ship_To_Cd>
+    <Ship_To_Name>FORT WAYNE ASSEMBLY</Ship_To_Name>
+    <Mtrl_Issuer_Cd>88835</Mtrl_Issuer_Cd>
+    <SEQ>
+      <Status_Ind>Agreement</Status_Ind>
+      <No_Of_Pkgs />
+      <Mtrl_Handling_Cd>27F0117L</Mtrl_Handling_Cd>
+      <Plant_Dock>FW AIRT1</Plant_Dock>
+      <Shipping_Mark3>27F0117L</Shipping_Mark3>
+      <Empty_Stock>EMPTY?</Empty_Stock>
+      <Storage_Loc>XXXXXXXZZ</Storage_Loc>
+      <Shipping_Mark6 />
+      <Pkg_Description>BRACE-FRT BPR F</Pkg_Description>
+      <Line_Item_No />
+      <Part_Number>23388664</Part_Number>
+      <Model_Year>8</Model_Year>
+      <Dock_Code>AIRT1</Dock_Code>
+      <Intern_Dest_Cd>27F0117L</Intern_Dest_Cd>
+      <Dept_Empl_Id />
+      <Dept_Empl_Name>STOCKMAN ZZ</Dept_Empl_Name>
+      <QTY>
+        <Ship_Quantity>335</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804200800</Ship_Date>
+      </QTY>
+      <QTY>
+        <Prev_Cum_Qty>367</Prev_Cum_Qty>
+        <Prev_Cum_Uom>EA</Prev_Cum_Uom>
+        <Cum_Qty_Start>20171224</Cum_Qty_Start>
+      </QTY>
+      <QTY>
+        <Cum_Quantity>367</Cum_Quantity>
+        <Cum_Uom>EA</Cum_Uom>
+        <Cum_Qty_Start>20171224</Cum_Qty_Start>
+        <Despatch_Date>20180309</Despatch_Date>
+      </QTY>
+    </SEQ>
+    <SEQ>
+      <Status_Ind>Agreement</Status_Ind>
+      <No_Of_Pkgs />
+      <Mtrl_Handling_Cd>27F0124R</Mtrl_Handling_Cd>
+      <Plant_Dock>FW AIRT1</Plant_Dock>
+      <Shipping_Mark3>27F0124R</Shipping_Mark3>
+      <Empty_Stock>EMPTY?</Empty_Stock>
+      <Storage_Loc>XXXXXXXZZ</Storage_Loc>
+      <Shipping_Mark6 />
+      <Pkg_Description>BRACE-FRT BPR F</Pkg_Description>
+      <Line_Item_No />
+      <Part_Number>23388665</Part_Number>
+      <Model_Year>8</Model_Year>
+      <Dock_Code>AIRT1</Dock_Code>
+      <Intern_Dest_Cd>27F0124R</Intern_Dest_Cd>
+      <Dept_Empl_Id />
+      <Dept_Empl_Name>STOCKMAN ZZ</Dept_Empl_Name>
+      <QTY>
+        <Ship_Quantity>335</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804200800</Ship_Date>
+      </QTY>
+      <QTY>
+        <Prev_Cum_Qty>367</Prev_Cum_Qty>
+        <Prev_Cum_Uom>EA</Prev_Cum_Uom>
+        <Cum_Qty_Start>20171224</Cum_Qty_Start>
+      </QTY>
+      <QTY>
+        <Cum_Quantity>367</Cum_Quantity>
+        <Cum_Uom>EA</Cum_Uom>
+        <Cum_Qty_Start>20171224</Cum_Qty_Start>
+        <Despatch_Date>20180309</Despatch_Date>
+      </QTY>
+    </SEQ>
+    <SEQ>
+      <Status_Ind>Agreement</Status_Ind>
+      <No_Of_Pkgs />
+      <Mtrl_Handling_Cd>27F0123L</Mtrl_Handling_Cd>
+      <Plant_Dock>FW AIRT1</Plant_Dock>
+      <Shipping_Mark3>DEFAULT</Shipping_Mark3>
+      <Empty_Stock>EMPTY?</Empty_Stock>
+      <Storage_Loc>XXXXXXXZZ</Storage_Loc>
+      <Shipping_Mark6 />
+      <Pkg_Description>BRACKET-RR BPR</Pkg_Description>
+      <Line_Item_No />
+      <Part_Number>84393128</Part_Number>
+      <Model_Year>8</Model_Year>
+      <Dock_Code>AIRT1</Dock_Code>
+      <Intern_Dest_Cd>27F0123L</Intern_Dest_Cd>
+      <Dept_Empl_Id />
+      <Dept_Empl_Name>STOCKMAN ZZ</Dept_Empl_Name>
+      <QTY>
+        <Ship_Quantity>358</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804200800</Ship_Date>
+      </QTY>
+      <QTY>
+        <Prev_Cum_Qty>343</Prev_Cum_Qty>
+        <Prev_Cum_Uom>EA</Prev_Cum_Uom>
+        <Cum_Qty_Start>20171224</Cum_Qty_Start>
+      </QTY>
+      <QTY>
+        <Cum_Quantity>343</Cum_Quantity>
+        <Cum_Uom>EA</Cum_Uom>
+        <Cum_Qty_Start>20171224</Cum_Qty_Start>
+        <Despatch_Date>20180309</Despatch_Date>
+      </QTY>
+    </SEQ>
+    <SEQ>
+      <Status_Ind>Agreement</Status_Ind>
+      <No_Of_Pkgs />
+      <Mtrl_Handling_Cd>27F0117R</Mtrl_Handling_Cd>
+      <Plant_Dock>FW AIRT1</Plant_Dock>
+      <Shipping_Mark3>DEFAULT</Shipping_Mark3>
+      <Empty_Stock>EMPTY?</Empty_Stock>
+      <Storage_Loc>XXXXXXXZZ</Storage_Loc>
+      <Shipping_Mark6 />
+      <Pkg_Description>BRACKET-RR BPR</Pkg_Description>
+      <Line_Item_No />
+      <Part_Number>84393129</Part_Number>
+      <Model_Year>8</Model_Year>
+      <Dock_Code>AIRT1</Dock_Code>
+      <Intern_Dest_Cd>27F0117R</Intern_Dest_Cd>
+      <Dept_Empl_Id />
+      <Dept_Empl_Name>STOCKMAN ZZ</Dept_Empl_Name>
+      <QTY>
+        <Ship_Quantity>358</Ship_Quantity>
+        <Qty_Uom>EA</Qty_Uom>
+        <Ship_Date>201804200800</Ship_Date>
+      </QTY>
+      <QTY>
+        <Prev_Cum_Qty>343</Prev_Cum_Qty>
+        <Prev_Cum_Uom>EA</Prev_Cum_Uom>
+        <Cum_Qty_Start>20171224</Cum_Qty_Start>
+      </QTY>
+      <QTY>
+        <Cum_Quantity>343</Cum_Quantity>
+        <Cum_Uom>EA</Cum_Uom>
+        <Cum_Qty_Start>20171224</Cum_Qty_Start>
+        <Despatch_Date>20180309</Despatch_Date>
+      </QTY>
+    </SEQ>
+  </UNH>
+</File>

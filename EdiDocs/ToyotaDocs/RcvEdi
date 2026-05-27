@@ -1,0 +1,9 @@
+open 209.95.232.144
+SYPDL009
+Z!X95BX39Z
+lcd Inbox
+cd receive
+dir
+mget * >> logfile.txt
+pwd
+quit

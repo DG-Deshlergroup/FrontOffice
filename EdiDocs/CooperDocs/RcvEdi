@@ -1,0 +1,8 @@
+open 198.151.185.90
+AAH42822
+6DBZOBSE
+lcd Inbox
+cd receive
+quote site parm=AD=01:123456789
+get byparm COOPER
+quit

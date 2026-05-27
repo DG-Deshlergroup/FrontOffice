@@ -1,0 +1,9 @@
+open sftp://SYPDL@sftp.sterlingcommerce.com/ -hostkey="ssh-rsa 2048 9DWER5RNdYSdsVvt/a1aAcprCdutybOmnCNTKGMhm3E" -privatekey="C:\inetpub\wwwroot\NewFrontOffice\FrontOffice\EdiDocs\Hon03Docs\icihonprivatekey.ppk"
+
+lcd Inbox
+cd SYPDLSFT/RECEIVE
+dir
+mget *
+pwd
+exit
+

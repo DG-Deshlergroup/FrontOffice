@@ -1,0 +1,6 @@
+open parts
+vit
+vit
+lcd Outbox
+put ABCASN %1%%%b
+quit

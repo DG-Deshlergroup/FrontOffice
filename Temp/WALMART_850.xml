@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!DOCTYPE EDI_Convert>
+<!--This file represent EDI transaction-->
+<File>
+  <ST>
+    <Tp_Id>WALMART</Tp_Id>
+    <Trans_Set_Id>850</Trans_Set_Id>
+    <Rec_Date>Thursday, June 25, 2009 12:08 PM</Rec_Date>
+    <Control_No>0001~</Control_No>
+    <Sender_Id>6044358223FCD  </Sender_Id>
+    <Rec_Id>095028171</Rec_Id>
+    <Trans_Date>20090622</Trans_Date>
+    <Trans_Time>0936</Trans_Time>
+    <Version_No>004010~</Version_No>
+    <Purpose_Code>Original</Purpose_Code>
+    <Po_Type>New Order</Po_Type>
+    <Po_Number>1011328</Po_Number>
+    <Po_Date>20090615~</Po_Date>
+    <Software_Appl_No>RMS~</Software_Appl_No>
+    <Request_For_Delv>20090626</Request_For_Delv>
+    <Ship_No_Later>20090630</Ship_No_Later>
+    <Bill_To_Name>BEST BUY CANADA LTD</Bill_To_Name>
+    <Bill_To>FCD01~</Bill_To>
+    <Bill_To_Addr1>8800 GLENLYON PARKWAY~</Bill_To_Addr1>
+    <Bill_To_City>BURNABY</Bill_To_City>
+    <Bill_To_State>BC</Bill_To_State>
+    <Bill_To_Zip>V5J 5K3</Bill_To_Zip>
+    <Ship_To_Name>FUTURE SHOP</Ship_To_Name>
+    <Ship_To>1003</Ship_To>
+    <Ship_To_Addr1>6110 CANTAY ROAD~</Ship_To_Addr1>
+    <Ship_To_City>KENORA</Ship_To_City>
+    <Ship_To_State>ON</Ship_To_State>
+    <Ship_To_Zip>L5T 1T3</Ship_To_Zip>
+    <PO1>
+      <Line_No>1</Line_No>
+      <Qty_Ordered>100</Qty_Ordered>
+      <Qty_Ordered_Uom>EA</Qty_Ordered_Uom>
+      <Item_Unit_Price>84.28</Item_Unit_Price>
+      <Unit_Prc_Code>Price per Each</Unit_Prc_Code>
+      <Sku_Number>80712345</Sku_Number>
+      <UPC_Pkg_Cd>044102150003</UPC_Pkg_Cd>
+      <Vendor_Part_No>W500~</Vendor_Part_No>
+      <Prod_Desc />
+      <Item_Desc>BEST BUY ITEM W 500~</Item_Desc>
+      <Destination_Uom>PK</Destination_Uom>
+      <Store_No>0005</Store_No>
+      <Destination_Qty>50~</Destination_Qty>
+      <Destination_Uom>PK</Destination_Uom>
+      <Store_No>0012</Store_No>
+      <Destination_Qty>50~</Destination_Qty>
+    </PO1>
+    <PO1>
+      <Line_No>2</Line_No>
+      <Qty_Ordere

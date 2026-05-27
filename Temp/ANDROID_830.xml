@@ -1,0 +1,128 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!DOCTYPE EDI_Convert>
+<!--This file represent EDI transaction-->
+<File>
+  <ST>
+    <Tp_Id>ANDROID</Tp_Id>
+    <Trans_Set_Id>830</Trans_Set_Id>
+    <Rec_Date>Tuesday, October 29, 2013 6:03 AM</Rec_Date>
+    <Control_No>7640001</Control_No>
+    <Sender_Id>AIW01</Sender_Id>
+    <Rec_Id>095028171</Rec_Id>
+    <Trans_Date>131028</Trans_Date>
+    <Trans_Time>1300</Trans_Time>
+    <Version_No>002001FORD</Version_No>
+    <Purpose_Code>Replace</Purpose_Code>
+    <Release_No>20131028-001</Release_No>
+    <Forecast_Type_Qlf>Delivery Based</Forecast_Type_Qlf>
+    <Forecast_Qty_Qlf>Cum Quantities</Forecast_Qty_Qlf>
+    <Horizon_Start_Date>130101</Horizon_Start_Date>
+    <Horizon_End_Date>131231</Horizon_End_Date>
+    <Date_Issued>131028</Date_Issued>
+    <Ship_To>AIW01</Ship_To>
+    <Ship_From>A253F</Ship_From>
+    <LIN>
+      <Part_Number>BT43-5416826-AB</Part_Number>
+      <Po_No>20001190</Po_No>
+      <Uom>EA</Uom>
+      <Delv_Pattern_Cd>None (Also Used to Cancel or Override a Previous Pattern)</Delv_Pattern_Cd>
+      <Delv_Pattern_Time_Cd>None (Also Used to Cancel or Override a Previous Pattern)</Delv_Pattern_Time_Cd>
+      <FST>
+        <Ship_Quantity>182312</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Weekly Bucket (Monday through Sunday)</Timing_Qlf>
+        <Ship_Date>131028</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>186152</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Weekly Bucket (Monday through Sunday)</Timing_Qlf>
+        <Ship_Date>131104</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>191912</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Weekly Bucket (Monday through Sunday)</Timing_Qlf>
+        <Ship_Date>131111</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>195752</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Weekly Bucket (Monday through Sunday)</Timing_Qlf>
+        <Ship_Date>131118</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>201512</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Weekly Bucket (Monday through Sunday)</Timing_Qlf>
+        <Ship_Date>131125</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>205352</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Weekly Bucket (Monday through Sunday)</Timing_Qlf>
+        <Ship_Date>131202</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>211112</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Weekly Bucket (Monday through Sunday)</Timing_Qlf>
+        <Ship_Date>131209</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>216872</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Weekly Bucket (Monday through Sunday)</Timing_Qlf>
+        <Ship_Date>131216</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>216872</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Weekly Bucket (Monday through Sunday)</Timing_Qlf>
+        <Ship_Date>131223</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>216872</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Weekly Bucket (Monday through Sunday)</Timing_Qlf>
+        <Ship_Date>131230</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>236072</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+      </FST>
+      <FST>
+        <Ship_Quantity>255272</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+      </FST>
+      <FST>
+        <Ship_Quantity>261032</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+      </FST>
+      <FST>
+        <Ship_Quantity>276392</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+      </FST>
+      <FST>
+        <Ship_Quantity>293672</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+      </FST>
+      <FST>
+        <Ship_Quantity>310952</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+      </FST>
+      <Fab_End_Date>130101</Fab_End_Date>
+      <Fab_Qty>186152</Fab_Qty>
+      <Fab_Start_Date>131110</Fab_Start_Date>
+      <Raw_End_Date>130101</Raw_End_Date>
+      <Raw_Qty>195752</Raw_Qty>
+      <Raw_Start_Date>131124</Raw_Start_Date>
+      <Last_Asn_Ship_Qty>5760</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>131024</Last_Asn_Ship_Date>
+      <Sid_No>190159</Sid_No>
+      <Last_Cum_Shipped>182312</Last_Cum_Shipped>
+      <Cum_Start_Date>130101</Cum_Start_Date>
+      <Last_Cum_Ship_Date>131028</Last_Cum_Ship_Date>
+    </LIN>
+  </ST>
+</File>

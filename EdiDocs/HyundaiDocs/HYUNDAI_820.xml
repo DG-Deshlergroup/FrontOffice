@@ -1,0 +1,994 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!DOCTYPE EDI_Convert[]>
+<!--This file represent EDI transaction-->
+<File>
+  <ST>
+    <Tp_Id>HYUNDAI</Tp_Id>
+    <Trans_Set_Id>820</Trans_Set_Id>
+    <Rec_Date>Friday, August 04, 2023 3:59 PM</Rec_Date>
+    <Control_No>35821725</Control_No>
+    <Sender_Id>HMMA-USA</Sender_Id>
+    <Rec_Id>AC34</Rec_Id>
+    <Trans_Date>20230727</Trans_Date>
+    <Trans_Time>1619</Trans_Time>
+    <Version_No>004010</Version_No>
+    <Handling_Code>Debit/Credit Advice with Remittance Detail</Handling_Code>
+    <Total_Payment_Amt>3148226.02</Total_Payment_Amt>
+    <Credit_Debit>Credit</Credit_Debit>
+    <Payment_Method>Automated Clearing House (ACH)</Payment_Method>
+    <ST_1>
+      <Dfi_Id_No>026009593</Dfi_Id_No>
+    </ST_1>
+    <Originators_Acct_No>1291275790</Originators_Acct_No>
+    <Originating_Comp_Id>9HYUNDAIUS</Originating_Comp_Id>
+    <Dfi_Id_Qlf>Mutually Defined</Dfi_Id_Qlf>
+    <ST_1>
+      <Dfi_Id_No>026009674</Dfi_Id_No>
+    </ST_1>
+    <Account_No>313252</Account_No>
+    <Payment_Eff_Date>20230731</Payment_Eff_Date>
+    <Trace_Type>Current Transaction Trace Numbers</Trace_Type>
+    <Check_No>2500006617</Check_No>
+    <Company_Id>9HYUNDAIUS</Company_Id>
+    <Currency_Code>U.S. dollars</Currency_Code>
+    <Trans_Create_Date>20230727</Trans_Create_Date>
+    <Payee_Name>INTERNATIONAL CRANKSHAFT INC</Payee_Name>
+    <Payee_Code>AC34</Payee_Code>
+    <ADX>
+      <Adjustment_Amt>-8341.74</Adjustment_Amt>
+      <Adjustment_Qlf>Customer Reference Number</Adjustment_Qlf>
+      <Cust_Ref_No>7000174019</Cust_Ref_No>
+      <Invoice_Date>20230620</Invoice_Date>
+      <Credit_Memo>6104930986</Credit_Memo>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>121</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76386</Sid_No>
+      </ADX_1>
+    </ADX>
+    <ADX>
+      <Adjustment_Amt>-68.94</Adjustment_Amt>
+      <Adjustment_Qlf>Customer Reference Number</Adjustment_Qlf>
+      <Cust_Ref_No>7000183394</Cust_Ref_No>
+      <Invoice_Date>20230628</Invoice_Date>
+      <Credit_Memo>6104940333</Credit_Memo>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>1</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76492</Sid_No>
+      </ADX_1>
+    </ADX>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000157615</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>67561.20</Total_Net_Inv_Amt>
+      <Amount_Paid>67561.20</Amount_Paid>
+      <Gross_Inv_Amt>67561.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104914548</Originaly_Inv_No>
+      <Invoice_Date>20230602</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76301</Sid_No>
+      </ADX_1>    
+  </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000157617</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>28954.80</Total_Net_Inv_Amt>
+      <Amount_Paid>28954.80</Amount_Paid>
+      <Gross_Inv_Amt>28954.80</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104914550</Originaly_Inv_No>
+      <Invoice_Date>20230602</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>420</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76303</Sid_No>
+      </ADX_1>    
+  </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000157618</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>38606.40</Total_Net_Inv_Amt>
+      <Amount_Paid>38606.40</Amount_Paid>
+      <Gross_Inv_Amt>38606.40</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104914641</Originaly_Inv_No>
+      <Invoice_Date>20230602</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>560</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76309</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000160014</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>70618.80</Total_Net_Inv_Amt>
+      <Amount_Paid>70618.80</Amount_Paid>
+      <Gross_Inv_Amt>70618.80</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104917045</Originaly_Inv_No>
+      <Invoice_Date>20230606</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>72.06</Adjusted_Unit_Price>
+        <Part_Number>231112S110</Part_Number>
+        <Sid_No>76323</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000160571</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>70618.80</Total_Net_Inv_Amt>
+      <Amount_Paid>70618.80</Amount_Paid>
+      <Gross_Inv_Amt>70618.80</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104917595</Originaly_Inv_No>
+      <Invoice_Date>20230606</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>72.06</Adjusted_Unit_Price>
+        <Part_Number>231112S110</Part_Number>
+        <Sid_No>76340</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000161196</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>70618.80</Total_Net_Inv_Amt>
+      <Amount_Paid>70618.80</Amount_Paid>
+      <Gross_Inv_Amt>70618.80</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104918223</Originaly_Inv_No>
+      <Invoice_Date>20230607</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>72.06</Adjusted_Unit_Price>
+        <Part_Number>231112S110</Part_Number>
+        <Sid_No>76341</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000161747</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>67561.20</Total_Net_Inv_Amt>
+      <Amount_Paid>67561.20</Amount_Paid>
+      <Gross_Inv_Amt>67561.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104918755</Originaly_Inv_No>
+      <Invoice_Date>20230607</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76322</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000161750</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>70618.80</Total_Net_Inv_Amt>
+      <Amount_Paid>70618.80</Amount_Paid>
+      <Gross_Inv_Amt>70618.80</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104918782</Originaly_Inv_No>
+      <Invoice_Date>20230607</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>72.06</Adjusted_Unit_Price>
+        <Part_Number>231112S110</Part_Number>
+        <Sid_No>76226</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000161766</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>70618.80</Total_Net_Inv_Amt>
+      <Amount_Paid>70618.80</Amount_Paid>
+      <Gross_Inv_Amt>70618.80</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104917904</Originaly_Inv_No>
+      <Invoice_Date>20230607</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>72.06</Adjusted_Unit_Price>
+        <Part_Number>231112S110</Part_Number>
+        <Sid_No>76263</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000161767</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>70618.80</Total_Net_Inv_Amt>
+      <Amount_Paid>70618.80</Amount_Paid>
+      <Gross_Inv_Amt>70618.80</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104917905</Originaly_Inv_No>
+      <Invoice_Date>20230607</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>72.06</Adjusted_Unit_Price>
+        <Part_Number>231112S110</Part_Number>
+        <Sid_No>76273</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000161770</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>53083.80</Total_Net_Inv_Amt>
+      <Amount_Paid>53083.80</Amount_Paid>
+      <Gross_Inv_Amt>53083.80</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104918793</Originaly_Inv_No>
+      <Invoice_Date>20230607</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>770</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76302</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000161953</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>70618.80</Total_Net_Inv_Amt>
+      <Amount_Paid>70618.80</Amount_Paid>
+      <Gross_Inv_Amt>70618.80</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104918949</Originaly_Inv_No>
+      <Invoice_Date>20230607</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>72.06</Adjusted_Unit_Price>
+        <Part_Number>231112S110</Part_Number>
+        <Sid_No>76346</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000163733</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>70618.80</Total_Net_Inv_Amt>
+      <Amount_Paid>70618.80</Amount_Paid>
+      <Gross_Inv_Amt>70618.80</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104920753</Originaly_Inv_No>
+      <Invoice_Date>20230609</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>72.06</Adjusted_Unit_Price>
+        <Part_Number>231112S110</Part_Number>
+        <Sid_No>76350</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000164284</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>70618.80</Total_Net_Inv_Amt>
+      <Amount_Paid>70618.80</Amount_Paid>
+      <Gross_Inv_Amt>70618.80</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104920727</Originaly_Inv_No>
+      <Invoice_Date>20230609</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>72.06</Adjusted_Unit_Price>
+        <Part_Number>231112S110</Part_Number>
+        <Sid_No>76345</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000164285</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>70618.80</Total_Net_Inv_Amt>
+      <Amount_Paid>70618.80</Amount_Paid>
+      <Gross_Inv_Amt>70618.80</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104920728</Originaly_Inv_No>
+      <Invoice_Date>20230609</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>72.06</Adjusted_Unit_Price>
+        <Part_Number>231112S110</Part_Number>
+        <Sid_No>76349</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000167016</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>67561.20</Total_Net_Inv_Amt>
+      <Amount_Paid>67561.20</Amount_Paid>
+      <Gross_Inv_Amt>67561.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104923688</Originaly_Inv_No>
+      <Invoice_Date>20230612</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76352</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000168460</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>67561.20</Total_Net_Inv_Amt>
+      <Amount_Paid>67561.20</Amount_Paid>
+      <Gross_Inv_Amt>67561.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104925464</Originaly_Inv_No>
+      <Invoice_Date>20230614</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76375</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000168461</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>67561.20</Total_Net_Inv_Amt>
+      <Amount_Paid>67561.20</Amount_Paid>
+      <Gross_Inv_Amt>67561.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104925479</Originaly_Inv_No>
+      <Invoice_Date>20230614</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76381</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000169681</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>67561.20</Total_Net_Inv_Amt>
+      <Amount_Paid>67561.20</Amount_Paid>
+      <Gross_Inv_Amt>67561.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104926658</Originaly_Inv_No>
+      <Invoice_Date>20230614</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76382</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000170879</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>67561.20</Total_Net_Inv_Amt>
+      <Amount_Paid>67561.20</Amount_Paid>
+      <Gross_Inv_Amt>67561.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104927883</Originaly_Inv_No>
+      <Invoice_Date>20230615</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76354</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000170933</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>67561.20</Total_Net_Inv_Amt>
+      <Amount_Paid>67561.20</Amount_Paid>
+      <Gross_Inv_Amt>67561.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104927962</Originaly_Inv_No>
+      <Invoice_Date>20230615</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76355</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000170934</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>67561.20</Total_Net_Inv_Amt>
+      <Amount_Paid>67561.20</Amount_Paid>
+      <Gross_Inv_Amt>67561.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104927963</Originaly_Inv_No>
+      <Invoice_Date>20230615</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76385</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000170935</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>67561.20</Total_Net_Inv_Amt>
+      <Amount_Paid>67561.20</Amount_Paid>
+      <Gross_Inv_Amt>67561.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104927964</Originaly_Inv_No>
+      <Invoice_Date>20230615</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76386</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000170936</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>67561.20</Total_Net_Inv_Amt>
+      <Amount_Paid>67561.20</Amount_Paid>
+      <Gross_Inv_Amt>67561.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104927965</Originaly_Inv_No>
+      <Invoice_Date>20230615</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76395</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000170938</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>67561.20</Total_Net_Inv_Amt>
+      <Amount_Paid>67561.20</Amount_Paid>
+      <Gross_Inv_Amt>67561.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104927966</Originaly_Inv_No>
+      <Invoice_Date>20230615</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76396</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000173473</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>67561.20</Total_Net_Inv_Amt>
+      <Amount_Paid>67561.20</Amount_Paid>
+      <Gross_Inv_Amt>67561.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104930487</Originaly_Inv_No>
+      <Invoice_Date>20230620</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76437</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000174031</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>67561.20</Total_Net_Inv_Amt>
+      <Amount_Paid>67561.20</Amount_Paid>
+      <Gross_Inv_Amt>67561.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104930890</Originaly_Inv_No>
+      <Invoice_Date>20230620</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76397</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000174032</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>67561.20</Total_Net_Inv_Amt>
+      <Amount_Paid>67561.20</Amount_Paid>
+      <Gross_Inv_Amt>67561.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104931061</Originaly_Inv_No>
+      <Invoice_Date>20230620</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76418</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000174043</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>67561.20</Total_Net_Inv_Amt>
+      <Amount_Paid>67561.20</Amount_Paid>
+      <Gross_Inv_Amt>67561.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104931023</Originaly_Inv_No>
+      <Invoice_Date>20230620</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76419</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000175390</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>67561.20</Total_Net_Inv_Amt>
+      <Amount_Paid>67561.20</Amount_Paid>
+      <Gross_Inv_Amt>67561.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104932374</Originaly_Inv_No>
+      <Invoice_Date>20230622</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76463</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000176666</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>67561.20</Total_Net_Inv_Amt>
+      <Amount_Paid>67561.20</Amount_Paid>
+      <Gross_Inv_Amt>67561.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104933595</Originaly_Inv_No>
+      <Invoice_Date>20230622</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76475</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000179180</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>67561.20</Total_Net_Inv_Amt>
+      <Amount_Paid>67561.20</Amount_Paid>
+      <Gross_Inv_Amt>67561.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104936121</Originaly_Inv_No>
+      <Invoice_Date>20230624</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76462</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000179183</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>67561.20</Total_Net_Inv_Amt>
+      <Amount_Paid>67561.20</Amount_Paid>
+      <Gross_Inv_Amt>67561.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104936113</Originaly_Inv_No>
+      <Invoice_Date>20230624</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76472</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000179184</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>57909.60</Total_Net_Inv_Amt>
+      <Amount_Paid>57909.60</Amount_Paid>
+      <Gross_Inv_Amt>57909.60</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104936114</Originaly_Inv_No>
+      <Invoice_Date>20230624</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>840</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76473</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000179186</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>27199.20</Total_Net_Inv_Amt>
+      <Amount_Paid>27199.20</Amount_Paid>
+      <Gross_Inv_Amt>27199.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104936116</Originaly_Inv_No>
+      <Invoice_Date>20230624</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>420</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>64.76</Adjusted_Unit_Price>
+        <Part_Number>231112G030</Part_Number>
+        <Sid_No>76484</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000179200</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>67561.20</Total_Net_Inv_Amt>
+      <Amount_Paid>67561.20</Amount_Paid>
+      <Gross_Inv_Amt>67561.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104936141</Originaly_Inv_No>
+      <Invoice_Date>20230624</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76481</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000179202</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>32530.40</Total_Net_Inv_Amt>
+      <Amount_Paid>32530.40</Amount_Paid>
+      <Gross_Inv_Amt>18930.80</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104936142</Originaly_Inv_No>
+      <Invoice_Date>20230624</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>210</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>64.76</Adjusted_Unit_Price>
+        <Part_Number>231112G030</Part_Number>
+        <Sid_No>76486</Sid_No>
+      </ADX_1>
+      <ADX_1>
+        <Adjusted_Line_No>2</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>280</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>67.61</Adjusted_Unit_Price>
+        <Part_Number>231112G230</Part_Number>
+        <Sid_No>76486</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000181089</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>70618.80</Total_Net_Inv_Amt>
+      <Amount_Paid>70618.80</Amount_Paid>
+      <Gross_Inv_Amt>70618.80</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104937818</Originaly_Inv_No>
+      <Invoice_Date>20230627</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>72.06</Adjusted_Unit_Price>
+        <Part_Number>231112S110</Part_Number>
+        <Sid_No>76498</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000182139</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>67561.20</Total_Net_Inv_Amt>
+      <Amount_Paid>67561.20</Amount_Paid>
+      <Gross_Inv_Amt>67561.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104939076</Originaly_Inv_No>
+      <Invoice_Date>20230627</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76496</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000182140</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>67561.20</Total_Net_Inv_Amt>
+      <Amount_Paid>67561.20</Amount_Paid>
+      <Gross_Inv_Amt>67561.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104939077</Originaly_Inv_No>
+      <Invoice_Date>20230627</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76492</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000182141</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>49865.20</Total_Net_Inv_Amt>
+      <Amount_Paid>49865.20</Amount_Paid>
+      <Gross_Inv_Amt>49865.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104939078</Originaly_Inv_No>
+      <Invoice_Date>20230627</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>770</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>64.76</Adjusted_Unit_Price>
+        <Part_Number>231112G030</Part_Number>
+        <Sid_No>76488</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000183532</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>70618.80</Total_Net_Inv_Amt>
+      <Amount_Paid>70618.80</Amount_Paid>
+      <Gross_Inv_Amt>70618.80</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104940481</Originaly_Inv_No>
+      <Invoice_Date>20230629</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>72.06</Adjusted_Unit_Price>
+        <Part_Number>231112S110</Part_Number>
+        <Sid_No>76505</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000184644</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>67998.00</Total_Net_Inv_Amt>
+      <Amount_Paid>67998.00</Amount_Paid>
+      <Gross_Inv_Amt>67998.00</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104941581</Originaly_Inv_No>
+      <Invoice_Date>20230629</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>1050</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>64.76</Adjusted_Unit_Price>
+        <Part_Number>231112G030</Part_Number>
+        <Sid_No>76487</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000184646</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>67561.20</Total_Net_Inv_Amt>
+      <Amount_Paid>67561.20</Amount_Paid>
+      <Gross_Inv_Amt>67561.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104941582</Originaly_Inv_No>
+      <Invoice_Date>20230629</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76499</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000184647</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>67561.20</Total_Net_Inv_Amt>
+      <Amount_Paid>67561.20</Amount_Paid>
+      <Gross_Inv_Amt>67561.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104941583</Originaly_Inv_No>
+      <Invoice_Date>20230629</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76500</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000184649</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>67561.20</Total_Net_Inv_Amt>
+      <Amount_Paid>67561.20</Amount_Paid>
+      <Gross_Inv_Amt>67561.20</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104941584</Originaly_Inv_No>
+      <Invoice_Date>20230629</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>68.94</Adjusted_Unit_Price>
+        <Part_Number>231112S010</Part_Number>
+        <Sid_No>76502</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000184855</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>45397.80</Total_Net_Inv_Amt>
+      <Amount_Paid>45397.80</Amount_Paid>
+      <Gross_Inv_Amt>45397.80</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104941749</Originaly_Inv_No>
+      <Invoice_Date>20230630</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>630</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>72.06</Adjusted_Unit_Price>
+        <Part_Number>231112S110</Part_Number>
+        <Sid_No>76525</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000184856</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>23663.50</Total_Net_Inv_Amt>
+      <Amount_Paid>23663.50</Amount_Paid>
+      <Gross_Inv_Amt>23663.50</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104941750</Originaly_Inv_No>
+      <Invoice_Date>20230630</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>350</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>67.61</Adjusted_Unit_Price>
+        <Part_Number>231112G230</Part_Number>
+        <Sid_No>76511</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000185985</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>33128.90</Total_Net_Inv_Amt>
+      <Amount_Paid>33128.90</Amount_Paid>
+      <Gross_Inv_Amt>33128.90</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104942878</Originaly_Inv_No>
+      <Invoice_Date>20230630</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>490</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>67.61</Adjusted_Unit_Price>
+        <Part_Number>231112G230</Part_Number>
+        <Sid_No>76510</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000185986</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>70618.80</Total_Net_Inv_Amt>
+      <Amount_Paid>70618.80</Amount_Paid>
+      <Gross_Inv_Amt>70618.80</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104942879</Originaly_Inv_No>
+      <Invoice_Date>20230630</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>980</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>72.06</Adjusted_Unit_Price>
+        <Part_Number>231112S110</Part_Number>
+        <Sid_No>76512</Sid_No>
+      </ADX_1>
+    </RMR>
+    <RMR>
+      <Remit_Id_Qlf>Customer Reference Number</Remit_Id_Qlf>
+      <Remit_Id_No>7000186136</Remit_Id_No>
+      <Pmt_Action_Cd>Evaluated Receipts Settlement</Pmt_Action_Cd>
+      <Total_Net_Inv_Amt>23663.50</Total_Net_Inv_Amt>
+      <Amount_Paid>23663.50</Amount_Paid>
+      <Gross_Inv_Amt>23663.50</Gross_Inv_Amt>
+      <Originaly_Inv_No>6104943065</Originaly_Inv_No>
+      <Invoice_Date>20230701</Invoice_Date>
+      <ADX_1>
+        <Adjusted_Line_No>1</Adjusted_Line_No>
+        <Adjusted_Inv_Qty>350</Adjusted_Inv_Qty>
+        <Adjusted_Qty_Uom>EA</Adjusted_Qty_Uom>
+        <Adjusted_Unit_Price>67.61</Adjusted_Unit_Price>
+        <Part_Number>231112G230</Part_Number>
+        <Sid_No>76524</Sid_No>
+      </ADX_1>
+    </RMR>
+  </ST>
+</File>

@@ -1,0 +1,1 @@
+winScp.exe /script=Sftp_RcvEdi.txt /ini=nul

@@ -1,0 +1,6 @@
+open sftp://A253F:PROD53f%408888@sftp.gechub.ford.com/ -hostkey="ssh-rsa 4096 gUd3Bu20lc/coa1ZrPd0sn+UjdltzbRRbM7eDgDfqBE=" -privatekey="C:\Inetpub\wwwroot\FrontOffice\EdiDocs\FordDocs\FordSftp_SSHprivatekey.ppk"
+
+lcd Inbox
+cd out
+get F*
+exit

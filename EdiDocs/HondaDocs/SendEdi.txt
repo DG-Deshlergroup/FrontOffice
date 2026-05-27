@@ -1,0 +1,7 @@
+open sftp://SYPDL@sftp.sterlingcommerce.com/ -hostkey="ssh-rsa 2048 9DWER5RNdYSdsVvt/a1aAcprCdutybOmnCNTKGMhm3E" -privatekey="C:\inetpub\wwwroot\NewFrontOffice\FrontOffice\EdiDocs\HondaDocs\icihonprivatekey.ppk"
+
+lcd Outbox
+cd SYPDLSF5/COMMIT
+put -nopreservetime HNASN
+dir
+exit

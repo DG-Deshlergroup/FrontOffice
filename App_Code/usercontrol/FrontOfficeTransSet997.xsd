@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="FrontOfficeTransSet997" targetNamespace="http://tempuri.org/FrontOfficeTransSet997.xsd" xmlns:mstns="http://tempuri.org/FrontOfficeTransSet997.xsd" xmlns="http://tempuri.org/FrontOfficeTransSet997.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="FrontOfficeTransSet997" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="FrontOfficeTransSet997" msprop:Generator_DataSetName="FrontOfficeTransSet997">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="ST" msprop:Generator_UserTableName="ST" msprop:Generator_RowDeletedName="STRowDeleted" msprop:Generator_TableClassName="STDataTable" msprop:Generator_RowChangedName="STRowChanged" msprop:Generator_RowClassName="STRow" msprop:Generator_RowChangingName="STRowChanging" msprop:Generator_RowEvArgName="STRowChangeEvent" msprop:Generator_RowEvHandlerName="STRowChangeEventHandler" msprop:Generator_TablePropName="ST" msprop:Generator_TableVarName="tableST" msprop:Generator_RowDeletingName="STRowDeleting">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Tp_Id" msprop:Generator_UserColumnName="Tp_Id" msprop:Generator_ColumnPropNameInRow="Tp_Id" msprop:Generator_ColumnVarNameInTable="columnTp_Id" msprop:Generator_ColumnPropNameInTable="Tp_IdColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Trans_Set_Id" msprop:Generator_UserColumnName="Trans_Set_Id" msprop:Generator_ColumnPropNameInRow="Trans_Set_Id" msprop:Generator_ColumnVarNameInTable="columnTrans_Set_Id" msprop:Generator_ColumnPropNameInTable="Trans_Set_IdColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Rec_Date" msprop:Generator_UserColumnName="Rec_Date" msprop:Generator_ColumnPropNameInRow="Rec_Date" msprop:Generator_ColumnVarNameInTable="columnRec_Date" msprop:Generator_ColumnPropNameInTable="Rec_DateColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Control_No" msprop:Generator_UserColumnName="Control_No" msprop:Generator_ColumnPropNameInRow="Control_No" msprop:Generator_ColumnVarNameInTable="columnControl_No" msprop:Generator_ColumnPropNameInTable="Control_NoColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Sender_Id" msprop:Generator_UserColumnName="Sender_Id" msprop:Generator_ColumnPropNameInRow="Sender_Id" msprop:Generator_ColumnVarNameInTable="columnSender_Id" msprop:Generator_ColumnPropNameInTable="Sender_IdColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Rec_Id" msprop:Generator_UserColumnName="Rec_Id" msprop:Generator_ColumnPropNameInRow="Rec_Id" msprop:Generator_ColumnVarNameInTable="columnRec_Id" msprop:Generator_ColumnPropNameInTable="Rec_IdColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Trans_Date" msprop:Generator_UserColumnName="Trans_Date" msprop:Generator_ColumnPropNameInRow="Trans_Date" msprop:Generator_ColumnVarNameInTable="columnTrans_Date" msprop:Generator_ColumnPropNameInTable="Trans_DateColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Trans_Time" msprop:Generator_UserColumnName="Trans_Time" msprop:Generator_ColumnPropNameInRow="Trans_Time" msprop:Generator_ColumnVarNameInTable="columnTrans_Time" msprop:Generator_ColumnPropNameInTable="Trans_TimeColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Version_No" msprop:Generator_UserColumnName="Version_No" msprop:Generator_ColumnPropNameInRow="Version_No" msprop:Generator_ColumnVarNameInTable="columnVersion_No" msprop:Generator_ColumnPropNameInTable="Version_NoColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="AK2" msdata:Caption="Purpose_Code" msprop:Generator_UserColumnName="AK2" msprop:Generator_ColumnPropNameInRow="AK2" msprop:Generator_ColumnVarNameInTable="columnAK2" msprop:Generator_ColumnPropNameInTable="AK2Column" type="xs:string" minOccurs="0" />
+              <xs:element name="Functional_Group" msdata:Caption="Release_No" msprop:Generator_UserColumnName="Functional_Group" msprop:Generator_ColumnPropNameInRow="Functional_Group" msprop:Generator_ColumnVarNameInTable="columnFunctional_Group" msprop:Generator_ColumnPropNameInTable="Functional_GroupColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Group_Ctrl_No" msdata:Caption="Forecast_Type_Qlf" msprop:Generator_UserColumnName="Group_Ctrl_No" msprop:Generator_ColumnPropNameInRow="Group_Ctrl_No" msprop:Generator_ColumnVarNameInTable="columnGroup_Ctrl_No" msprop:Generator_ColumnPropNameInTable="Group_Ctrl_NoColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="ST_Id" msprop:Generator_UserColumnName="ST_Id" msprop:Generator_ColumnPropNameInRow="ST_Id" msprop:Generator_ColumnVarNameInTable="columnST_Id" msprop:Generator_ColumnPropNameInTable="ST_IdColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Funct_Grp_Ack_Cd" msdata:Caption="Forecast_Qty_Qlf" msprop:Generator_UserColumnName="Funct_Grp_Ack_Cd" msprop:Generator_ColumnPropNameInRow="Funct_Grp_Ack_Cd" msprop:Generator_ColumnVarNameInTable="columnFunct_Grp_Ack_Cd" msprop:Generator_ColumnPropNameInTable="Funct_Grp_Ack_CdColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Trans_Sets_Included" msdata:Caption="Horizon_Start_Date" msprop:Generator_UserColumnName="Trans_Sets_Included" msprop:Generator_ColumnPropNameInRow="Trans_Sets_Included" msprop:Generator_ColumnVarNameInTable="columnTrans_Sets_Included" msprop:Generator_ColumnPropNameInTable="Trans_Sets_IncludedColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Trans_Sets_Received" msdata:Caption="Horizon_End_Date" msprop:Generator_UserColumnName="Trans_Sets_Received" msprop:Generator_ColumnPropNameInRow="Trans_Sets_Received" msprop:Generator_ColumnVarNameInTable="columnTrans_Sets_Received" msprop:Generator_ColumnPropNameInTable="Trans_Sets_ReceivedColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Trans_Sets_Accepted" msdata:Caption="Date_Issued" msprop:Generator_UserColumnName="Trans_Sets_Accepted" msprop:Generator_ColumnPropNameInRow="Trans_Sets_Accepted" msprop:Generator_ColumnVarNameInTable="columnTrans_Sets_Accepted" msprop:Generator_ColumnPropNameInTable="Trans_Sets_AcceptedColumn" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="AK2" msprop:Generator_UserTableName="AK2" msprop:Generator_RowDeletedName="AK2RowDeleted" msprop:Generator_TableClassName="AK2DataTable" msprop:Generator_RowChangedName="AK2RowChanged" msprop:Generator_RowClassName="AK2Row" msprop:Generator_RowChangingName="AK2RowChanging" msprop:Generator_RowEvArgName="AK2RowChangeEvent" msprop:Generator_RowEvHandlerName="AK2RowChangeEventHandler" msprop:Generator_TablePropName="AK2" msprop:Generator_TableVarName="tableAK2" msprop:Generator_RowDeletingName="AK2RowDeleting">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Trans_Set_Ctrl_No" msdata:Caption="Tp_Id" msprop:Generator_UserColumnName="Trans_Set_Ctrl_No" msprop:Generator_ColumnPropNameInRow="Trans_Set_Ctrl_No" msprop:Generator_ColumnVarNameInTable="columnTrans_Set_Ctrl_No" msprop:Generator_ColumnPropNameInTable="Trans_Set_Ctrl_NoColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Trans_Set_Ack_Cd" msdata:Caption="Trans_Set_Id" msprop:Generator_UserColumnName="Trans_Set_Ack_Cd" msprop:Generator_ColumnPropNameInRow="Trans_Set_Ack_Cd" msprop:Generator_ColumnVarNameInTable="columnTrans_Set_Ack_Cd" msprop:Generator_ColumnPropNameInTable="Trans_Set_Ack_CdColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="ST_Id" msprop:Generator_UserColumnName="ST_Id" msprop:Generator_ColumnPropNameInRow="ST_Id" msprop:Generator_ColumnVarNameInTable="columnST_Id" msprop:Generator_ColumnPropNameInTable="ST_IdColumn" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+  <xs:annotation>
+    <xs:appinfo>
+      <msdata:Relationship name="ST_AK2" msdata:parent="ST" msdata:child="AK2" msdata:parentkey="ST_Id" msdata:childkey="ST_Id" msprop:Generator_UserRelationName="ST_AK2" msprop:Generator_RelationVarName="relationST_AK2" msprop:Generator_UserChildTable="AK2" msprop:Generator_UserParentTable="ST" msprop:Generator_ParentPropName="STRow" msprop:Generator_ChildPropName="GetAK2Rows" />
+    </xs:appinfo>
+  </xs:annotation>
+</xs:schema>

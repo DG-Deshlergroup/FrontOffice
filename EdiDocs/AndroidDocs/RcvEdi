@@ -1,0 +1,8 @@
+open 198.151.185.90
+ACL60355
+RRAD3YZR
+lcd Inbox
+cd receive
+quote site parm=AD=ZZ:AIW01
+get byparm ANDROID
+quit

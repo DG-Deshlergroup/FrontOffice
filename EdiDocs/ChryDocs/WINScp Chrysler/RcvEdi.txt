@@ -1,0 +1,6 @@
+option batch on
+open sftp://parts:ABBWINKEY_rsa.ppk@40.122.46.7
+lcd Inbox
+dir
+cp TESTEDI test222
+exit

@@ -1,0 +1,8 @@
+open sftp://GLOBALSOLUTIONS@emts.extra.chrysler.com/ -hostkey="ssh-rsa 2048 uAHzHhxcIEZu4cX3HbYlsIohejeZVQ1siT0oDihpP3g=" -privatekey="C:\inetpub\wwwroot\NewFrontOffice\FrontOffice\EdiDocs\ChrygsDocs\amichryprivatekey.ppk"
+
+lcd Inbox
+cd Outbox/EDI
+mget *
+exit
+
+

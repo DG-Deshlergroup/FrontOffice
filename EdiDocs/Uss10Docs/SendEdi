@@ -1,0 +1,9 @@
+open 209.95.232.144
+SYPDL004
+4587398
+lcd Outbox
+cd send/commit
+put REP830
+pwd
+dir
+quit

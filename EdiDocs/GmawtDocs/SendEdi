@@ -1,0 +1,9 @@
+open 206.18.241.63
+awtmetalsp
+awtsintz
+lcd Outbox
+cd send
+put AWGASN
+pwd
+dir
+quit

@@ -1,0 +1,7 @@
+open 129.9.237.2
+10028
+QEJFV7C2
+lcd Outbox
+put CHAASN
+quote dcxsubmit -se 10028 -pw QEJFV7C2 -re EDI -fn CHAASN -ft EDIX12
+quit

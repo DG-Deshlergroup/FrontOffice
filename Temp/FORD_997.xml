@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!DOCTYPE EDI_Convert>
+<!--This file represent EDI transaction-->
+<File>
+  <ST>
+    <Tp_Id>FORD</Tp_Id>
+    <Trans_Set_Id>997</Trans_Set_Id>
+    <Rec_Date>Wednesday, September 20, 2017 2:11 PM</Rec_Date>
+    <Control_No>0001</Control_No>
+    <Sender_Id>F159B</Sender_Id>
+    <Rec_Id>A253F</Rec_Id>
+    <Trans_Date>170920</Trans_Date>
+    <Trans_Time>1410</Trans_Time>
+    <Version_No>002002</Version_No>
+    <Group_Ctrl_No>30631</Group_Ctrl_No>
+    <AK2>
+      <Trans_Set_Ctrl_No>30682</Trans_Set_Ctrl_No>
+      <Trans_Set_Ack_Cd>Accepted</Trans_Set_Ack_Cd>
+    </AK2>
+    <Funct_Grp_Ack_Cd>Accepted</Funct_Grp_Ack_Cd>
+    <Trans_Sets_Included>1</Trans_Sets_Included>
+    <Trans_Sets_Received>1</Trans_Sets_Received>
+    <Trans_Sets_Accepted>1</Trans_Sets_Accepted>
+  </ST>
+</File>

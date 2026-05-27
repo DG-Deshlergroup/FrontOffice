@@ -1,0 +1,8 @@
+open 198.133.250.19
+ADW01748
+FYMHFK94
+lcd Outbox
+cd send
+put LRASN
+dir
+quit

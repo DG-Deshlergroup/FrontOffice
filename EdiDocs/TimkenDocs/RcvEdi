@@ -1,0 +1,9 @@
+open 206.175.149.50
+SYPDL001
+4587398
+lcd Inbox
+cd receive
+dir
+mget *
+pwd
+quit

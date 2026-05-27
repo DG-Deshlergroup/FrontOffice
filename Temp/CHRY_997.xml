@@ -1,0 +1,111 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!DOCTYPE EDI_Convert>
+<!--This file represent EDI transaction-->
+<File>
+  <ST>
+    <Tp_Id>CHRY</Tp_Id>
+    <Trans_Set_Id>997</Trans_Set_Id>
+    <Rec_Date>Friday, January 02, 2015 12:41 PM</Rec_Date>
+    <Control_No>000011455</Control_No>
+    <Sender_Id>04000</Sender_Id>
+    <Rec_Id>10470</Rec_Id>
+    <Trans_Date>150102</Trans_Date>
+    <Trans_Time>1240</Trans_Time>
+    <Version_No>002040</Version_No>
+    <Functional_Group>Ship Notice/Manifest (856)</Functional_Group>
+    <Group_Ctrl_No>3939</Group_Ctrl_No>
+    <AK2>
+      <Trans_Set_Ctrl_No>3951</Trans_Set_Ctrl_No>
+      <Trans_Set_Ack_Cd>Accepted</Trans_Set_Ack_Cd>
+    </AK2>
+    <Funct_Grp_Ack_Cd>Accepted</Funct_Grp_Ack_Cd>
+    <Trans_Sets_Included>1</Trans_Sets_Included>
+    <Trans_Sets_Received>1</Trans_Sets_Received>
+    <Trans_Sets_Accepted>1</Trans_Sets_Accepted>
+  </ST>
+  <ST>
+    <Tp_Id>CHRY</Tp_Id>
+    <Trans_Set_Id>997</Trans_Set_Id>
+    <Rec_Date>Friday, January 02, 2015 12:41 PM</Rec_Date>
+    <Control_No>000011456</Control_No>
+    <Sender_Id>04000</Sender_Id>
+    <Rec_Id>10470</Rec_Id>
+    <Trans_Date>150102</Trans_Date>
+    <Trans_Time>1240</Trans_Time>
+    <Version_No>002040</Version_No>
+    <Functional_Group>Ship Notice/Manifest (856)</Functional_Group>
+    <Group_Ctrl_No>3940</Group_Ctrl_No>
+    <AK2>
+      <Trans_Set_Ctrl_No>3952</Trans_Set_Ctrl_No>
+      <Trans_Set_Ack_Cd>Accepted</Trans_Set_Ack_Cd>
+    </AK2>
+    <Funct_Grp_Ack_Cd>Accepted</Funct_Grp_Ack_Cd>
+    <Trans_Sets_Included>1</Trans_Sets_Included>
+    <Trans_Sets_Received>1</Trans_Sets_Received>
+    <Trans_Sets_Accepted>1</Trans_Sets_Accepted>
+  </ST>
+  <ST>
+    <Tp_Id>CHRY</Tp_Id>
+    <Trans_Set_Id>997</Trans_Set_Id>
+    <Rec_Date>Friday, January 02, 2015 12:41 PM</Rec_Date>
+    <Control_No>000011457</Control_No>
+    <Sender_Id>04000</Sender_Id>
+    <Rec_Id>10470</Rec_Id>
+    <Trans_Date>150102</Trans_Date>
+    <Trans_Time>1240</Trans_Time>
+    <Version_No>002040</Version_No>
+    <Functional_Group>Ship Notice/Manifest (856)</Functional_Group>
+    <Group_Ctrl_No>3941</Group_Ctrl_No>
+    <AK2>
+      <Trans_Set_Ctrl_No>3953</Trans_Set_Ctrl_No>
+      <Trans_Set_Ack_Cd>Accepted</Trans_Set_Ack_Cd>
+    </AK2>
+    <Funct_Grp_Ack_Cd>Accepted</Funct_Grp_Ack_Cd>
+    <Trans_Sets_Included>1</Trans_Sets_Included>
+    <Trans_Sets_Received>1</Trans_Sets_Received>
+    <Trans_Sets_Accepted>1</Trans_Sets_Accepted>
+  </ST>
+  <ST>
+    <Tp_Id>CHRY</Tp_Id>
+    <Trans_Set_Id>997</Trans_Set_Id>
+    <Rec_Date>Friday, January 02, 2015 12:41 PM</Rec_Date>
+    <Control_No>000011458</Control_No>
+    <Sender_Id>04000</Sender_Id>
+    <Rec_Id>10470</Rec_Id>
+    <Trans_Date>150102</Trans_Date>
+    <Trans_Time>1240</Trans_Time>
+    <Version_No>002040</Version_No>
+    <Functional_Group>Ship Notice/Manifest (856)</Functional_Group>
+    <Group_Ctrl_No>3942</Group_Ctrl_No>
+    <AK2>
+      <Trans_Set_Ctrl_No>3954</Trans_Set_Ctrl_No>
+      <Trans_Set_Ack_Cd>Accepted</Trans_Set_Ack_Cd>
+    </AK2>
+    <Funct_Grp_Ack_Cd>Accepted</Funct_Grp_Ack_Cd>
+    <Trans_Sets_Included>1</Trans_Sets_Included>
+    <Trans_Sets_Received>1</Trans_Sets_Received>
+    <Trans_Sets_Accepted>1</Trans_Sets_Accepted>
+  </ST>
+  <ST>
+    <Tp_Id>CHRY</Tp_Id>
+    <Trans_Set_Id>997</Trans_Set_Id>
+    <Rec_Date>Friday, January 02, 2015 12:41 PM</Rec_Date>
+    <Control_No>000011459</Control_No>
+    <Sender_Id>04000</Sender_Id>
+    <Rec_Id>10470</Rec_Id>
+    <Trans_Date>150102</Trans_Date>
+    <Trans_Time>1240</Trans_Time>
+    <Version_No>002040</Version_No>
+    <Functional_Group>Ship Notice/Manifest (856)</Functional_Group>
+    <Group_Ctrl_No>3943</Group_Ctrl_No>
+    <AK2>
+      <Trans_Set_Ctrl_No>3955</Trans_Set_Ctrl_No>
+      <Trans_Set_Ack_Cd>Accepted</Trans_Set_Ack_Cd>
+    </AK2>
+    <Funct_Grp_Ack_Cd>Accepted</Funct_Grp_Ack_Cd>
+    <Trans_Sets_Included>1</Trans_Sets_Included>
+    <Trans_Sets_Received>1</Trans_Sets_Received>
+    <Trans_Sets_Accepted>1</Trans_Sets_Accepted>
+  </ST>
+  <ST>
+    <Tp_Id

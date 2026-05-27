@@ -1,0 +1,477 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AetcCodeResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="AetcCodeResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="AetcNumResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="AetcNumResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="AirbillTrackingNumResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="AirbillTrackingNumResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="AsnModeResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="AsnModeResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="AsnPickupResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="AsnPickupResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BolNumResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BolNumResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnAsnResource1.Text" xml:space="preserve">
+    <value>ASN</value>
+  </data>
+  <data name="btnAsnResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnClearResource1.AlternateText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnClearResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnDeleteResource1.AlternateText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnDeleteResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnImportResource1.AlternateText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnImportResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnSaveResource1.AlternateText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnSaveResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnSerialResource1.Text" xml:space="preserve">
+    <value>Serial</value>
+  </data>
+  <data name="btnSerialResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnShipToResource1.Text" xml:space="preserve">
+    <value>Ship To</value>
+  </data>
+  <data name="btnShipToResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CheckDeleteResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CheckDeleteResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ContainerWeightResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ContainerWeightResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CumShippedResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="cvBolNumResource1.ErrorMessage" xml:space="preserve">
+    <value>Bol Num must be number</value>
+  </data>
+  <data name="cvBolNumResource1.Text" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="cvBolNumResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="cvContainerWeightResource1.ErrorMessage" xml:space="preserve">
+    <value>Container Weight  must be number</value>
+  </data>
+  <data name="cvContainerWeightResource1.Text" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="cvContainerWeightResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="cvShipDateResource1.ErrorMessage" xml:space="preserve">
+    <value>Date is not valid</value>
+  </data>
+  <data name="cvShipDateResource1.Text" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="cvShipDateResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="cvShipperNumResource1.ErrorMessage" xml:space="preserve">
+    <value>Shipper Num must be number</value>
+  </data>
+  <data name="cvShipperNumResource1.Text" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="cvShipperNumResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="cvTotalGrossWeightResource1.ErrorMessage" xml:space="preserve">
+    <value>Total Gross Weight must be number</value>
+  </data>
+  <data name="cvTotalGrossWeightResource1.Text" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="cvTotalGrossWeightResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dgDetailResource1.Caption" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dgDetailResource1.PagerStyle.NextPageText" xml:space="preserve">
+    <value>&amp;gt;</value>
+  </data>
+  <data name="dgDetailResource1.PagerStyle.PrevPageText" xml:space="preserve">
+    <value>&amp;lt;</value>
+  </data>
+  <data name="dgDetailResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="EngChangeResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LabelCountResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LabelCountResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LineNumResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lkpAsnModeResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lkpAsnPickupResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lkpMfgSourceResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lkpPrimContainerCodeResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lkpSecContainerCodeResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lkpShipperNumResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="MfgSourceResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="MfgSourceResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NumPrimContainersResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NumSecContainersResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="PageResource1.Title" xml:space="preserve">
+    <value>ASN Maintenance</value>
+  </data>
+  <data name="PartNumberResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="PaymentMethodResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="PaymentMethodResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="PoNoResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="PoolPointResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="PoolPointResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="PremiumTransResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="PremiumTransResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="PrimContainerCodeResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="QtyShippedResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rfvAsnModeResource1.ErrorMessage" xml:space="preserve">
+    <value>Ship Mode is requred</value>
+  </data>
+  <data name="rfvAsnModeResource1.Text" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="rfvAsnModeResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rfvAsnPickupResource1.ErrorMessage" xml:space="preserve">
+    <value>Scac Code is requred</value>
+  </data>
+  <data name="rfvAsnPickupResource1.Text" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="rfvAsnPickupResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rfvBolNumResource1.ErrorMessage" xml:space="preserve">
+    <value>BOL Num is requred</value>
+  </data>
+  <data name="rfvBolNumResource1.Text" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="rfvBolNumResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rfvContainerWeightResource1.ErrorMessage" xml:space="preserve">
+    <value>Container Weight is requred</value>
+  </data>
+  <data name="rfvContainerWeightResource1.Text" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="rfvContainerWeightResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rfvMfgSourceResource1.ErrorMessage" xml:space="preserve">
+    <value>Manufacturing Source is requred</value>
+  </data>
+  <data name="rfvMfgSourceResource1.Text" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="rfvMfgSourceResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rfvShipDateResource1.ErrorMessage" xml:space="preserve">
+    <value>Date is requred</value>
+  </data>
+  <data name="rfvShipDateResource1.Text" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="rfvShipDateResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rfvShipperNumResource1.ErrorMessage" xml:space="preserve">
+    <value>Shipper Num is requred</value>
+  </data>
+  <data name="rfvShipperNumResource1.Text" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="rfvShipperNumResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rfvShipToResource1.ErrorMessage" xml:space="preserve">
+    <value>Ship To is requred</value>
+  </data>
+  <data name="rfvShipToResource1.Text" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="rfvShipToResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rfvTotalGrossWeightResource1.ErrorMessage" xml:space="preserve">
+    <value>Total Gross Weight is requred</value>
+  </data>
+  <data name="rfvTotalGrossWeightResource1.Text" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="rfvTotalGrossWeightResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="SecContainerCodeResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ShipDateResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ShipDateResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ShipperNumResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ShipperNumResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ShipToResource2.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="SupplierResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="SupplierResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TotalGrossWeightResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TotalGrossWeightResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtPartNumberResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtShipToResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtShipToResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="UnitPriceResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="UomResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ValidationSummary1Resource1.HeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ValidationSummary1Resource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+</root>

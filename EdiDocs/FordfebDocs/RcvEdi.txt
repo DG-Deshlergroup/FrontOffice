@@ -1,0 +1,6 @@
+option batch on
+open ftp://A253L:Feb10!p@s$@ftpv3.gechub.ford.com
+lcd Inbox
+cd out
+synchronize local C:\inetpub\wwwroot\FrontOffice\EdiDocs\FordfebDocs\Inbox /out
+exit

@@ -1,0 +1,9 @@
+open 206.18.241.63
+AMANDA
+amanda2004
+lcd Outbox
+cd send
+put EFASN
+pwd
+dir
+quit

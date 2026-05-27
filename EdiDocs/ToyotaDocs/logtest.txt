@@ -1,0 +1,36 @@
+ftp> Connected to 209.95.232.144.
+open 209.95.232.144
+220 Ready for user
+User (209.95.232.144:(none)): 
+331 Need password.
+
+230 SYPDL009 logged in, proceed
+ftp> Local directory now C:\Inetpub\wwwroot\NewFrontOffice\FrontOffice\EdiDocs\ToyotaDocs\Inbox.
+ftp> lcd Inbox
+cd receive
+250 CWD command successful.
+ftp> dir
+200 Command okay.
+150 Opening ASCII mode data connection
+-rw-rw-rw-   1  SYPDL009 users         233 Dec 15 15:42 400265493898721569303280_1
+-rw-rw-rw-   1  SYPDL009 users         233 Dec 15 15:42 400265493898721569303457_1
+-rw-rw-rw-   1  SYPDL009 users         235 Dec 15 15:42 400265494198721569320796_1
+-rw-rw-rw-   1  SYPDL009 users         235 Dec 15 15:42 400265494198721569321638_1
+226 Transfer complete.
+ftp: 332 bytes received in Seconds Kbytes/sec.
+ftp> 0.00332000.00mget * >> logfile.txt
+200 Command okay.
+200 Command okay.
+150 Opening ASCII mode data connection
+226 Transfer complete.
+ftp: 936 bytes received in Seconds Kbytes/sec.
+0.109.85200 Command okay.
+550 400265493898721569303457_1: No such file or directory.
+200 Command okay.
+550 400265494198721569320796_1: No such file or directory.
+200 Command okay.
+550 400265494198721569321638_1: No such file or directory.
+ftp> pwd
+257 "/receive" is current directory.
+ftp> quit
+221 Closing control connection.

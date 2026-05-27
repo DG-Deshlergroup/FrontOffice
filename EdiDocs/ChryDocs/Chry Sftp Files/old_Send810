@@ -1,0 +1,7 @@
+open 129.9.237.2
+10470
+A3FIG8TP
+lcd Outbox
+put CHRMIT
+quote dcxsubmit -se 10470 -pw A3FIG8TP -re EDI -fn CHRMIT -ft EDIX12
+quit

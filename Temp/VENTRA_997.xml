@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!DOCTYPE EDI_Convert>
+<!--This file represent EDI transaction-->
+<File>
+  <ST>
+    <Tp_Id>VENTRA</Tp_Id>
+    <Trans_Set_Id>997</Trans_Set_Id>
+    <Rec_Date>Thursday, April 05, 2018 4:52 AM</Rec_Date>
+    <Control_No>3850001</Control_No>
+    <Sender_Id>831144196</Sender_Id>
+    <Rec_Id>095028171</Rec_Id>
+    <Trans_Date>20180404</Trans_Date>
+    <Trans_Time>1401</Trans_Time>
+    <Version_No>004010</Version_No>
+    <Functional_Group>Ship Notice/Manifest (856)</Functional_Group>
+    <Group_Ctrl_No>283</Group_Ctrl_No>
+    <AK2>
+      <Trans_Set_Ctrl_No>0283</Trans_Set_Ctrl_No>
+      <Trans_Set_Ack_Cd>Accepted</Trans_Set_Ack_Cd>
+    </AK2>
+    <Funct_Grp_Ack_Cd>Accepted</Funct_Grp_Ack_Cd>
+    <Trans_Sets_Included>1</Trans_Sets_Included>
+    <Trans_Sets_Received>1</Trans_Sets_Received>
+    <Trans_Sets_Accepted>1</Trans_Sets_Accepted>
+  </ST>
+</File>

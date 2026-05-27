@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!DOCTYPE Flat_File_Conversion>
+<!--This File Represents ASN Detail Data-->
+<list>
+  <OSI_XML_EDI10010>
+    <Shipper_Num>406252</Shipper_Num>
+    <Line_Num>001</Line_Num>
+    <Item_Code>26134377</Item_Code>
+    <Po_No>PO</Po_No>
+    <Part_Number>26134377</Part_Number>
+    <Part_Desc>DESC</Part_Desc>
+    <Cum_Shipped>19200</Cum_Shipped>
+    <Gross_Weight />
+    <Qty_Shipped>19200</Qty_Shipped>
+    <Unit_Price />
+    <Extension />
+    <Num_Prim_Containers>2</Num_Prim_Containers>
+    <Prim_Container_Code>P</Prim_Container_Code>
+    <Prim_Container_Desc>PLT71</Prim_Container_Desc>
+    <Prim_Container_Weight />
+    <Num_Sec_Containers />
+    <Sec_Container_Code />
+    <Sec_Container_Desc />
+    <Sec_Container_Weight />
+    <Uom>PC</Uom>
+    <Unit_Cost />
+    <Salesman_Comm />
+    <Sales_Rep />
+    <Lot_Number />
+    <Deviation_Num />
+    <Loose_Container />
+    <Handling_Charge />
+    <Setup_Charge />
+    <Job_Code />
+    <Model_Year />
+  </OSI_XML_EDI10010>
+</list>

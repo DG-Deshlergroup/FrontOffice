@@ -1,0 +1,215 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!DOCTYPE EDI_Convert>
+<!--This file represent EDI transaction-->
+<File>
+  <ST>
+    <Tp_Id>FORD</Tp_Id>
+    <Trans_Set_Id>856</Trans_Set_Id>
+    <Rec_Date>Wednesday, September 20, 2017 2:10 PM</Rec_Date>
+    <Control_No>0001</Control_No>
+    <Sender_Id>F159B</Sender_Id>
+    <Rec_Id>A253F</Rec_Id>
+    <Trans_Date>170920</Trans_Date>
+    <Trans_Time>1032</Trans_Time>
+    <Version_No>002002FORD</Version_No>
+    <Purpose_Cd>Original</Purpose_Cd>
+    <Asn_Number>00000292447</Asn_Number>
+    <Ship_Date>170920</Ship_Date>
+    <Ship_Time>1032</Ship_Time>
+    <Gross_Weight>+012398</Gross_Weight>
+    <Gross_Uom>LB</Gross_Uom>
+    <Net_Weight>+000000</Net_Weight>
+    <Cntr_Type>RCK90</Cntr_Type>
+    <Cntr_Qty>+0</Cntr_Qty>
+    <Scac_Code>ADXR</Scac_Code>
+    <Trans_Mode>M</Trans_Mode>
+    <Trailer_No>78425</Trailer_No>
+    <Bol_No>00000292445</Bol_No>
+    <Ship_From_Name />
+    <Ship_From>AP04A</Ship_From>
+    <Ship_To_Name />
+    <Ship_To>A253F</Ship_To>
+    <Supplier_Name />
+    <Supplier_Cd>AP04A</Supplier_Cd>
+    <LIN>
+      <Part_Number>ST39 A253F</Part_Number>
+      <Units_Shipped>+36</Units_Shipped>
+      <Units_Uom>EA</Units_Uom>
+      <Pack_Slip_No>00000292447</Pack_Slip_No>
+      <Ship_Date>170920</Ship_Date>
+      <Ship_Time>1032</Ship_Time>
+      <Ship_From_Name />
+      <Ship_From>AP04A</Ship_From>
+    </LIN>
+  </ST>
+  <ST>
+    <Tp_Id>FORD</Tp_Id>
+    <Trans_Set_Id>856</Trans_Set_Id>
+    <Rec_Date>Wednesday, September 20, 2017 2:10 PM</Rec_Date>
+    <Control_No>0001</Control_No>
+    <Sender_Id>F159B</Sender_Id>
+    <Rec_Id>A253F</Rec_Id>
+    <Trans_Date>170920</Trans_Date>
+    <Trans_Time>1041</Trans_Time>
+    <Version_No>002002FORD</Version_No>
+    <Purpose_Cd>Original</Purpose_Cd>
+    <Asn_Number>00000374565</Asn_Number>
+    <Ship_Date>170920</Ship_Date>
+    <Ship_Time>1041</Ship_Time>
+    <Gross_Weight>+002700</Gross_Weight>
+    <Gross_Uom>LB</Gross_Uom>
+    <Net_Weight>+000000</Net_Weight>
+    <Cntr_Type>RCK90</Cntr_Type>
+    <Cntr_Qty>+0</Cntr_Qty>
+    <Scac_Code>GEMS</Scac_Code>
+    <Trans_Mode>M</Trans_Mode>
+    <Trailer_No>531525</Trailer_No>
+    <Bol_No>00000374565</Bol_No>
+    <Ship_From_Name />
+    <Ship_From>AP10A</Ship_From>
+    <Ship_To_Name />
+    <Ship_To>A253F</Ship_To>
+    <Supplier_Name />
+    <Supplier_Cd>AP10A</Supplier_Cd>
+    <LIN>
+      <Part_Number>ST39 A253F</Part_Number>
+      <Units_Shipped>+60</Units_Shipped>
+      <Units_Uom>EA</Units_Uom>
+      <Pack_Slip_No>00000374565</Pack_Slip_No>
+      <Ship_Date>170920</Ship_Date>
+      <Ship_Time>1041</Ship_Time>
+      <Ship_From_Name />
+      <Ship_From>AP10A</Ship_From>
+    </LIN>
+  </ST>
+  <ST>
+    <Tp_Id>FORD</Tp_Id>
+    <Trans_Set_Id>856</Trans_Set_Id>
+    <Rec_Date>Wednesday, September 20, 2017 2:10 PM</Rec_Date>
+    <Control_No>0001</Control_No>
+    <Sender_Id>F159B</Sender_Id>
+    <Rec_Id>A253F</Rec_Id>
+    <Trans_Date>170920</Trans_Date>
+    <Trans_Time>1133</Trans_Time>
+    <Version_No>002002FORD</Version_No>
+    <Purpose_Cd>Original</Purpose_Cd>
+    <Asn_Number>00000345664</Asn_Number>
+    <Ship_Date>170920</Ship_Date>
+    <Ship_Time>1133</Ship_Time>
+    <Gross_Weight>+011240</Gross_Weight>
+    <Gross_Uom>LB</Gross_Uom>
+    <Net_Weight>+000000</Net_Weight>
+    <Cntr_Type>RCK90</Cntr_Type>
+    <Cntr_Qty>+0</Cntr_Qty>
+    <Scac_Code>TCSR</Scac_Code>
+    <Trans_Mode>M</Trans_Mode>
+    <Trailer_No>468452</Trailer_No>
+    <Bol_No>00000345663</Bol_No>
+    <Ship_From_Name />
+    <Ship_From>AP06A</Ship_From>
+    <Ship_To_Name />
+    <Ship_To>A253F</Ship_To>
+    <Supplier_Name />
+    <Supplier_Cd>AP06A</Supplier_Cd>
+    <LIN>
+      <Part_Number>ST39 A253F</Part_Number>
+      <Units_Shipped>+72</Units_Shipped>
+      <Units_Uom>EA</Units_Uom>
+      <Pack_Slip_No>00000345664</Pack_Slip_No>
+      <Ship_Date>170920</Ship_Date>
+      <Ship_Time>1133</Ship_Time>
+      <Ship_From_Name />
+      <Ship_From>AP06A</Ship_From>
+    </LIN>
+  </ST>
+  <ST>
+    <Tp_Id>FORD</Tp_Id>
+    <Trans_Set_Id>856</Trans_Set_Id>
+    <Rec_Date>Wednesday, September 20, 2017 2:10 PM</Rec_Date>
+    <Control_No>0001</Control_No>
+    <Sender_Id>F159B</Sender_Id>
+    <Rec_Id>A253F</Rec_Id>
+    <Trans_Date>170920</Trans_Date>
+    <Trans_Time>1339</Trans_Time>
+    <Version_No>002002FORD</Version_No>
+    <Purpose_Cd>Original</Purpose_Cd>
+    <Asn_Number>00000292581</Asn_Number>
+    <Ship_Date>170920</Ship_Date>
+    <Ship_Time>1339</Ship_Time>
+    <Gross_Weight>+013298</Gross_Weight>
+    <Gross_Uom>LB</Gross_Uom>
+    <Net_Weight>+000000</Net_Weight>
+    <Cntr_Type>RCK90</Cntr_Type>
+    <Cntr_Qty>+0</Cntr_Qty>
+    <Scac_Code>ADXR</Scac_Code>
+    <Trans_Mode>M</Trans_Mode>
+    <Trailer_No>85995</Trailer_No>
+    <Bol_No>00000292581</Bol_No>
+    <Ship_From_Name />
+    <Ship_From>AP04A</Ship_From>
+    <Ship_To_Name />
+    <Ship_To>A253F</Ship_To>
+    <Supplier_Name />
+    <Supplier_Cd>AP04A</Supplier_Cd>
+    <LIN>
+      <Part_Number>SB09 A253F</Part_Number>
+      <Units_Shipped>+1</Units_Shipped>
+      <Units_Uom>EA</Units_Uom>
+      <Pack_Slip_No>00000292581</Pack_Slip_No>
+      <Ship_Date>170920</Ship_Date>
+      <Ship_Time>1339</Ship_Time>
+      <Ship_From_Name />
+      <Ship_From>AP04A</Ship_From>
+    </LIN>
+  </ST>
+  <ST>
+    <Tp_Id>FORD</Tp_Id>
+    <Trans_Set_Id>856</Trans_Set_Id>
+    <Rec_Date>Wednesday, September 20, 2017 2:10 PM</Rec_Date>
+    <Control_No>0001</Control_No>
+    <Sender_Id>F159B</Sender_Id>
+    <Rec_Id>A253F</Rec_Id>
+    <Trans_Date>170920</Trans_Date>
+    <Trans_Time>1404</Trans_Time>
+    <Version_No>002002FORD</Version_No>
+    <Purpose_Cd>Original</Purpose_Cd>
+    <Asn_Number>00000374723</Asn_Number>
+    <Ship_Date>170920</Ship_Date>
+    <Ship_Time>1404</Ship_Time>
+    <Gross_Weight>+005630</Gross_Weight>
+    <Gross_Uom>LB</Gross_Uom>
+    <Net_Weight>+000000</Net_Weight>
+    <Cntr_Type>RCK90</Cntr_Type>
+    <Cntr_Qty>+0</Cntr_Qty>
+    <Scac_Code>GEMS</Scac_Code>
+    <Trans_Mode>M</Trans_Mode>
+    <Trailer_No>531518</Trailer_No>
+    <Bol_No>00000374723</Bol_No>
+    <Ship_From_Name />
+    <Ship_From>AP10A</Ship_From>
+    <Ship_To_Name />
+    <Ship_To>A253F</Ship_To>
+    <Supplier_Name />
+    <Supplier_Cd>AP10A</Supplier_Cd>
+    <LIN>
+      <Part_Number>SB09 A253F</Part_Number>
+      <Units_Shipped>+13</Units_Shipped>
+      <Units_Uom>EA</Units_Uom>
+      <Pack_Slip_No>00000374723</Pack_Slip_No>
+      <Ship_Date>170920</Ship_Date>
+      <Ship_Time>1404</Ship_Time>
+      <Ship_From_Name />
+      <Ship_From>AP10A</Ship_From>
+    </LIN>
+    <LIN>
+      <Part_Number>SB43 A253F</Part_Number>
+      <Units_Shipped>+14</Units_Shipped>
+      <Units_Uom>EA</Units_Uom>
+      <Pack_Slip_No>00000374723</Pack_Slip_No>
+      <Ship_Date>170920</Ship_Date>
+      <Ship_Time>1404</Ship_Time>
+      <Ship_From_Name />
+      <Ship_From>AP10A</Ship_From>
+    </LIN>
+  </ST>
+</File>

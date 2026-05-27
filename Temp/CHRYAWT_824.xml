@@ -1,0 +1,195 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!DOCTYPE EDI_Convert>
+<!--This file represent EDI transaction-->
+<File>
+  <ST>
+    <Tp_Id>CHRYAWT</Tp_Id>
+    <Trans_Set_Id>824</Trans_Set_Id>
+    <Rec_Date>Wednesday, April 04, 2018 10:29 AM</Rec_Date>
+    <Control_No>000038774</Control_No>
+    <Sender_Id>04000</Sender_Id>
+    <Rec_Id>10028</Rec_Id>
+    <Trans_Date>180404</Trans_Date>
+    <Trans_Time>1028</Trans_Time>
+    <Version_No>002040CHRY</Version_No>
+    <Purpose_Code>Response</Purpose_Code>
+    <Reference_No>04041047562</Reference_No>
+    <Date_Issued>180404</Date_Issued>
+    <Time_Issued>1028</Time_Issued>
+    <Supplier_Code>10028C</Supplier_Code>
+    <Ship_From>10028C</Ship_From>
+    <Ship_To>02452N</Ship_To>
+    <Ultimate_Dest>02452</Ultimate_Dest>
+    <OTI>
+      <Appl_Ack_Code>line item accepted</Appl_Ack_Code>
+      <Sid_No>244457</Sid_No>
+      <Bol_No>244457</Bol_No>
+      <Packing_Slip>244457-1</Packing_Slip>
+      <Part_Number>68103982AA</Part_Number>
+      <Process_Date>180404</Process_Date>
+      <Process_Time>1028</Process_Time>
+      <Time_Zone>Eastern Daylight Time</Time_Zone>
+      <Asn_Ship_Date>180404</Asn_Ship_Date>
+    </OTI>
+    <OTI>
+      <Appl_Ack_Code>line item accepted</Appl_Ack_Code>
+      <Sid_No>244457</Sid_No>
+      <Bol_No>244457</Bol_No>
+      <Packing_Slip>244457-1</Packing_Slip>
+      <Part_Number>CT121507</Part_Number>
+      <Process_Date>180404</Process_Date>
+      <Process_Time>1028</Process_Time>
+      <Time_Zone>Eastern Daylight Time</Time_Zone>
+      <Asn_Ship_Date>180404</Asn_Ship_Date>
+    </OTI>
+    <OTI>
+      <Appl_Ack_Code>line item accepted</Appl_Ack_Code>
+      <Sid_No>244457</Sid_No>
+      <Bol_No>244457</Bol_No>
+      <Packing_Slip>244457-2</Packing_Slip>
+      <Part_Number>05148132AA</Part_Number>
+      <Process_Date>180404</Process_Date>
+      <Process_Time>1028</Process_Time>
+      <Time_Zone>Eastern Daylight Time</Time_Zone>
+      <Asn_Ship_Date>180404</Asn_Ship_Date>
+    </OTI>
+    <OTI>
+      <Appl_Ack_Code>line item accepted</Appl_Ack_Code>
+      <Sid_No>244457</Sid_No>
+      <Bol_No>244457</Bol_No>
+      <Packing_Slip>244457-2</Packing_Slip>
+      <Part_Number>00000EXP</Part_Number>
+      <Process_Date>180404</Process_Date>
+      <Process_Time>1028</Process_Time>
+      <Time_Zone>Eastern Daylight Time</Time_Zone>
+      <Asn_Ship_Date>180404</Asn_Ship_Date>
+    </OTI>
+    <OTI>
+      <Appl_Ack_Code>line item accepted</Appl_Ack_Code>
+      <Sid_No>244457</Sid_No>
+      <Bol_No>244457</Bol_No>
+      <Packing_Slip>244457-3</Packing_Slip>
+      <Part_Number>68184436AA</Part_Number>
+      <Process_Date>180404</Process_Date>
+      <Process_Time>1028</Process_Time>
+      <Time_Zone>Eastern Daylight Time</Time_Zone>
+      <Asn_Ship_Date>180404</Asn_Ship_Date>
+    </OTI>
+    <OTI>
+      <Appl_Ack_Code>line item accepted</Appl_Ack_Code>
+      <Sid_No>244457</Sid_No>
+      <Bol_No>244457</Bol_No>
+      <Packing_Slip>244457-3</Packing_Slip>
+      <Part_Number>00000EXP</Part_Number>
+      <Process_Date>180404</Process_Date>
+      <Process_Time>1028</Process_Time>
+      <Time_Zone>Eastern Daylight Time</Time_Zone>
+      <Asn_Ship_Date>180404</Asn_Ship_Date>
+    </OTI>
+  </ST>
+  <ST>
+    <Tp_Id>CHRYAWT</Tp_Id>
+    <Trans_Set_Id>824</Trans_Set_Id>
+    <Rec_Date>Wednesday, April 04, 2018 10:29 AM</Rec_Date>
+    <Control_No>000038775</Control_No>
+    <Sender_Id>04000</Sender_Id>
+    <Rec_Id>10028</Rec_Id>
+    <Trans_Date>180404</Trans_Date>
+    <Trans_Time>1028</Trans_Time>
+    <Version_No>002040CHRY</Version_No>
+    <Purpose_Code>Response</Purpose_Code>
+    <Reference_No>04041047562</Reference_No>
+    <Date_Issued>180404</Date_Issued>
+    <Time_Issued>1028</Time_Issued>
+    <Supplier_Code>10028C</Supplier_Code>
+    <Ship_From>10028C</Ship_From>
+    <Ship_To>02459A</Ship_To>
+    <Ultimate_Dest>02459</Ultimate_Dest>
+    <OTI>
+      <Appl_Ack_Code>line item accepted</Appl_Ack_Code>
+      <Sid_No>244458</Sid_No>
+      <Bol_No>244457</Bol_No>
+      <Packing_Slip>244458-1</Packing_Slip>
+      <Part_Number>04589139AA</Part_Number>
+      <Process_Date>180404</Process_Date>
+      <Process_Time>1028</Process_Time>
+      <Time_Zone>Eastern Daylight Time</Time_Zone>
+      <Asn_Ship_Date>180404</Asn_Ship_Date>
+    </OTI>
+    <OTI>
+      <Appl_Ack_Code>line item accepted</Appl_Ack_Code>
+      <Sid_No>244458</Sid_No>
+      <Bol_No>244457</Bol_No>
+      <Packing_Slip>244458-1</Packing_Slip>
+      <Part_Number>04589140AA</Part_Number>
+      <Process_Date>180404</Process_Date>
+      <Process_Time>1028</Process_Time>
+      <Time_Zone>Eastern Daylight Time</Time_Zone>
+      <Asn_Ship_Date>180404</Asn_Ship_Date>
+    </OTI>
+    <OTI>
+      <Appl_Ack_Code>line item accepted</Appl_Ack_Code>
+      <Sid_No>244458</Sid_No>
+      <Bol_No>244457</Bol_No>
+      <Packing_Slip>244458-1</Packing_Slip>
+      <Part_Number>CT121507</Part_Number>
+      <Process_Date>180404</Process_Date>
+      <Process_Time>1028</Process_Time>
+      <Time_Zone>Eastern Daylight Time</Time_Zone>
+      <Asn_Ship_Date>180404</Asn_Ship_Date>
+    </OTI>
+  </ST>
+  <ST>
+    <Tp_Id>CHRYAWT</Tp_Id>
+    <Trans_Set_Id>824</Trans_Set_Id>
+    <Rec_Date>Wednesday, April 04, 2018 10:29 AM</Rec_Date>
+    <Control_No>000038776</Control_No>
+    <Sender_Id>04000</Sender_Id>
+    <Rec_Id>10028</Rec_Id>
+    <Trans_Date>180404</Trans_Date>
+    <Trans_Time>1028</Trans_Time>
+    <Version_No>002040CHRY</Version_No>
+    <Purpose_Code>Response</Purpose_Code>
+    <Reference_No>04041047562</Reference_No>
+    <Date_Issued>180404</Date_Issued>
+    <Time_Issued>1028</Time_Issued>
+    <Supplier_Code>10028C</Supplier_Code>
+    <Ship_From>10028C</Ship_From>
+    <Ship_To>04025</Ship_To>
+    <Ultimate_Dest>04025</Ultimate_Dest>
+    <OTI>
+      <Appl_Ack_Code>line item accepted</Appl_Ack_Code>
+      <Sid_No>244459</Sid_No>
+      <Bol_No>244457</Bol_No>
+      <Packing_Slip>244459-2</Packing_Slip>
+      <Part_Number>05148132AA</Part_Number>
+      <Process_Date>180404</Process_Date>
+      <Process_Time>1028</Process_Time>
+      <Time_Zone>Eastern Daylight Time</Time_Zone>
+      <Asn_Ship_Date>180404</Asn_Ship_Date>
+    </OTI>
+    <OTI>
+      <Appl_Ack_Code>line item accepted</Appl_Ack_Code>
+      <Sid_No>244459</Sid_No>
+      <Bol_No>244457</Bol_No>
+      <Packing_Slip>244459-2</Packing_Slip>
+      <Part_Number>00000EXP</Part_Number>
+      <Process_Date>180404</Process_Date>
+      <Process_Time>1028</Process_Time>
+      <Time_Zone>Eastern Daylight Time</Time_Zone>
+      <Asn_Ship_Date>180404</Asn_Ship_Date>
+    </OTI>
+  </ST>
+  <ST>
+    <Tp_Id>CHRYAWT</Tp_Id>
+    <Trans_Set_Id>824</Trans_Set_Id>
+    <Rec_Date>Wednesday, April 04, 2018 10:29 AM</Rec_Date>
+    <Control_No>000038777</Control_No>
+    <Sender_Id>04000</Sender_Id>
+    <Rec_Id>10028</Rec_Id>
+    <Trans_Date>180404</Trans_Date>
+    <Trans_Time>1028</Trans_Time>
+    <Version_No>002040CHRY</Version_No>
+    <Purpose_Code>Response</Purpose_Code>
+    <Reference_No>04041047562</Reference_No>
+    <Date_Issued>180404</Date_Issued>

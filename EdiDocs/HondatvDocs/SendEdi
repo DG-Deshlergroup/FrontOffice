@@ -1,0 +1,7 @@
+open 166.57.29.247
+00254300EDI
+ab1jan15
+lcd Outbox
+put HNASN
+ls pb
+quit

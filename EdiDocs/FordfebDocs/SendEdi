@@ -1,0 +1,6 @@
+open 19.5.112.28
+A253L
+L352AX1
+lcd Outbox
+put FDASNF %F159B%%%b
+quit

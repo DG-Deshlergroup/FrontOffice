@@ -1,0 +1,9 @@
+open 209.71.201.8
+sumito
+ICI001x
+lcd Inbox
+cd IN
+dir
+mget *
+pwd
+quit

@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="Inbound856" targetNamespace="http://tempuri.org/Inbound856.xsd" xmlns:mstns="http://tempuri.org/Inbound856.xsd" xmlns="http://tempuri.org/Inbound856.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="2" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection ConnectionStringObject="Data Source=partsdev;Initial Catalog=RMI;User ID=vit;Password=vit" IsAppSettingsProperty="False" Modifier="Assembly" Name="RMIConnectionString" ParameterPrefix="@" Provider="System.Data.SqlClient">
+          </Connection>
+          <Connection AppSettingsObjectName="Web.config" AppSettingsPropertyName="TWOConnectionString" ConnectionStringObject="" IsAppSettingsProperty="True" Modifier="Assembly" Name="TWOConnectionString (Web.config)" ParameterPrefix="@" PropertyReference="AppConfig.System.Configuration.ConfigurationManager.0.ConnectionStrings.TWOConnectionString.ConnectionString" Provider="System.Data.SqlClient">
+          </Connection>
+          <Connection AppSettingsObjectName="Web.config" AppSettingsPropertyName="RMIConnectionString" ConnectionStringObject="" IsAppSettingsProperty="True" Modifier="Assembly" Name="RMIConnectionString (Web.config)" ParameterPrefix="@" PropertyReference="AppConfig.System.Configuration.ConfigurationManager.0.ConnectionStrings.RMIConnectionString.ConnectionString" Provider="System.Data.SqlClient">
+          </Connection>
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="EDI40025TableAdapter" Name="EDI40025">
+            <MainSource>
+              <DbSource ConnectionRef="RMIConnectionString" DbObjectType="Unknown" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="False" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="False">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="True">
+                    <CommandText>SELECT     EDI40025.Vendor_Order, EDI40025.BOL_Num, EDI40025.Cust_Part_Num, EDI40025.Bundle_Serial_Num, EDI40025.Mill_Heat_Num, 
+                      EDI40025.Num_Of_Bundles, EDI40025.Num_Of_Pieces, EDI40025.Weight, EDI40025.UOM, EDI40029.Cust_Heat_Num
+FROM         EDI40025 LEFT OUTER JOIN
+                      EDI40029 ON EDI40025.Mill_Heat_Num = EDI40029.Mill_Heat_Num</CommandText>
+                    <Parameters>
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="Vendor_Order" DataSetColumn="Vendor_Order" />
+              <Mapping SourceColumn="BOL_Num" DataSetColumn="BOL_Num" />
+              <Mapping SourceColumn="Cust_Part_Num" DataSetColumn="Cust_Part_Num" />
+              <Mapping SourceColumn="Bundle_Serial_Num" DataSetColumn="Bundle_Serial_Num" />
+              <Mapping SourceColumn="Mill_Heat_Num" DataSetColumn="Mill_Heat_Num" />
+              <Mapping SourceColumn="Num_Of_Bundles" DataSetColumn="Num_Of_Bundles" />
+              <Mapping SourceColumn="Num_Of_Pieces" DataSetColumn="Num_Of_Pieces" />
+              <Mapping SourceColumn="Weight" DataSetColumn="Weight" />
+              <Mapping SourceColumn="UOM" DataSetColumn="UOM" />
+              <Mapping SourceColumn="Cust_Heat_Num" DataSetColumn="Cust_Heat_Num" />
+            </Mappings>
+            <Sources>
+            </Sources>
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="EDI40020TableAdapter" Name="EDI40020">
+            <MainSource>
+              <DbSource ConnectionRef="RMIConnectionString" DbObjectType="Unknown" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="False" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="False">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="True">
+                    <CommandText>SELECT     EDI40020.Vendor_Order, EDI40020.BOL_Num, EDI40020.Cust_Part_Num, EDI40020.Cust_PO, EDI40020.Carrier_Name, EDI40020.Ship_Type, 
+                      EDI40020.Ship_Date, EDI40020.Supplier, EDI40020.Ship_From_Name, EDI40020.Ship_From_Address1, EDI40020.Ship_From_Address2, 
+                      EDI40020.Ship_From_City, EDI40020.Ship_From_State, EDI40020.Ship_From_Zip, EDI40020.Ship_From_Country, EDI40020.Plant, EDI40020.Type, 
+                      EDI40020.Paint_Inst, EDI40020.Diameter, EDI40020.Diameter_UOM, EDI40020.Ship_To_Name, EDI40020.Ship_To_Address1, 
+                      EDI40020.Ship_To_Address2, EDI40020.Ship_To_City, EDI40020.Ship_To_State, EDI40020.Ship_To_Zip, EDI40020.Ship_To_Country, EDI40020.Mults, 
+                      EDI40020.Mults_UOM, EDI40020.Shorts, EDI40020.Shorts_UOM, EDI40020.Max_Length, EDI40020.Max_Length_UOM, EDI40020.Min_Length, 
+                      EDI40020.Min_Length_UOM, EDI40020.MPS_Num, IV00101.ITMGEDSC
+FROM         EDI40020 LEFT OUTER JOIN
+                      IV00101 ON EDI40020.Cust_Part_Num = IV00101.ITEMNMBR</CommandText>
+                    <Parameters>
+                    </Parameters>
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="Vendor_Order" DataSetColumn="Vendor_Order" />
+              <Mapping SourceColumn="BOL_Num" DataSetColumn="BOL_Num" />
+              <Mapping SourceColumn="Cust_Part_Num" DataSetColumn="Cust_Part_Num" />
+              <Mapping SourceColumn="Cust_PO" DataSetColumn="Cust_PO" />
+              <Mapping SourceColumn="Carrier_Name" DataSetColumn="Carrier_Name" />
+              <Mapping SourceColumn="Ship_Type" DataSetColumn="Ship_Type" />
+              <Mapping SourceColumn="Ship_Date" DataSetColumn="Ship_Date" />
+              <Mapping SourceColumn="Supplier" DataSetColumn="Supplier" />
+              <Mapping SourceColumn="Ship_From_Name" DataSetColumn="Ship_From_Name" />
+              <Mapping SourceColumn="Ship_From_Address1" DataSetColumn="Ship_From_Address1" />
+              <Mapping SourceColumn="Ship_From_Address2" DataSetColumn="Ship_From_Address2" />
+              <Mapping SourceColumn="Ship_From_City" DataSetColumn="Ship_From_City" />
+              <Mapping SourceColumn="Ship_From_State" DataSetColumn="Ship_From_State" />
+              <Mapping SourceColumn="Ship_From_Zip" DataSetColumn="Ship_From_Zip" />
+              <Mapping SourceColumn="Ship_From_Country" DataSetColumn="Ship_From_Country" />
+              <Mapping SourceColumn="Plant" DataSetColumn="Plant" />
+              <Mapping SourceColumn="Type" DataSetColumn="Type" />
+              <Mapping SourceColumn="Paint_Inst" DataSetColumn="Paint_Inst" />
+              <Mapping SourceColumn="Diameter" DataSetColumn="Diameter" />
+              <Mapping SourceColumn="Diameter_UOM" DataSetColumn="Diameter_UOM" />
+              <Mapping SourceColumn="Ship_To_Name" DataSetColumn="Ship_To_Name" />
+              <Mapping SourceColumn="Ship_To_Address1" DataSetColumn="Ship_To_Address1" />
+              <Mapping SourceColumn="Ship_To_Address2" DataSetColumn="Ship_To_Address2" />
+              <Mapping SourceColumn="Ship_To_City" DataSetColumn="Ship_To_City" />
+              <Mapping SourceColumn="Ship_To_State" DataSetColumn="Ship_To_State" />
+              <Mapping SourceColumn="Ship_To_Zip" DataSetColumn="Ship_To_Zip" />
+              <Mapping SourceColumn="Ship_To_Country" DataSetColumn="Ship_To_Country" />
+              <Mapping SourceColumn="Mults" DataSetColumn="Mults" />
+              <Mapping SourceColumn="Mults_UOM" DataSetColumn="Mults_UOM" />
+              <Mapping SourceColumn="Shorts" DataSetColumn="Shorts" />
+              <Mapping SourceColumn="Shorts_UOM" DataSetColumn="Shorts_UOM" />
+              <Mapping SourceColumn="Max_Length" DataSetColumn="Max_Length" />
+              <Mapping SourceColumn="Max_Length_UOM" DataSetColumn="Max_Length_UOM" />
+              <Mapping SourceColumn="Min_Length" DataSetColumn="Min_Length" />
+              <Mapping SourceColumn="Min_Length_UOM" DataSetColumn="Min_Length_UOM" />
+              <Mapping SourceColumn="MPS_Num" DataSetColumn="MPS_Num" />
+              <Mapping SourceColumn="ITMGEDSC" DataSetColumn="ITMGEDSC" />
+            </Mappings>
+            <Sources>
+            </Sources>
+          </TableAdapter>
+        </Tables>
+        <Sources>
+        </Sources>
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="Inbound856" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="EDI40025">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Vendor_Order">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="15" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="BOL_Num">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="10" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Cust_Part_Num">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="35" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Bundle_Serial_Num">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Mill_Heat_Num" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="15" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Num_Of_Bundles" type="xs:int" minOccurs="0" />
+              <xs:element name="Num_Of_Pieces" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Weight" type="xs:decimal" minOccurs="0" />
+              <xs:element name="UOM" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="6" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Cust_Heat_Num" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="3" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="EDI40020">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Vendor_Order">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="15" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="BOL_Num">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="10" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Cust_Part_Num">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="35" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Cust_PO" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Carrier_Name" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="35" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Ship_Type" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="25" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Ship_Date" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Supplier" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Ship_From_Name" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="35" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Ship_From_Address1" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="35" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Ship_From_Address2" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="35" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Ship_From_City" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Ship_From_State" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="10" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Ship_From_Zip" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="12" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Ship_From_Country" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="6" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Plant" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Type" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="25" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Paint_Inst" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="35" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Diameter" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Diameter_UOM" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="6" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Ship_To_Name" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="35" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Ship_To_Address1" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="35" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Ship_To_Address2" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="35" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Ship_To_City" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Ship_To_State" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="10" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Ship_To_Zip" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="12" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Ship_To_Country" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="6" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Mults" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Mults_UOM" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="6" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Shorts" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Shorts_UOM" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="6" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Max_Length" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Max_Length_UOM" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="6" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Min_Length" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Min_Length_UOM" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="6" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="MPS_Num" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="35" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ITMGEDSC" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="11" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:EDI40025" />
+      <xs:field xpath="mstns:Vendor_Order" />
+      <xs:field xpath="mstns:BOL_Num" />
+      <xs:field xpath="mstns:Cust_Part_Num" />
+      <xs:field xpath="mstns:Bundle_Serial_Num" />
+    </xs:unique>
+    <xs:unique name="EDI40020_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:EDI40020" />
+      <xs:field xpath="mstns:Vendor_Order" />
+      <xs:field xpath="mstns:BOL_Num" />
+      <xs:field xpath="mstns:Cust_Part_Num" />
+    </xs:unique>
+  </xs:element>
+  <xs:annotation>
+    <xs:appinfo>
+      <msdata:Relationship name="FK_EDI40025_EDI40020" msdata:parent="EDI40020" msdata:child="EDI40025" msdata:parentkey="Vendor_Order BOL_Num Cust_Part_Num" msdata:childkey="Vendor_Order BOL_Num Cust_Part_Num" />
+    </xs:appinfo>
+  </xs:annotation>
+</xs:schema>

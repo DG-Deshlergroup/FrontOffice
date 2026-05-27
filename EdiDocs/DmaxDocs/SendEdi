@@ -1,0 +1,9 @@
+open 209.71.201.8
+sumito
+ICI001x
+lcd Outbox
+cd OUT
+put DMAXASN
+pwd
+dir
+quit

@@ -1,0 +1,10 @@
+open 129.9.237.2
+30914
+9MXG9U86
+lcd Inbox
+quote dcxmboxlist
+quote dcxmboxcreate
+cd MAILBOX
+mget *
+mdelete *
+quit

@@ -1,0 +1,30 @@
+<%@ Reference Control="~/usercontrol/banner.ascx" %>
+<%@ Page language="c#" Inherits="FrontOffice.WebDefault" debug="True" EnableSessionState="True" CodeFile="WebDefault_old.aspx.cs" %>
+<%@ Register TagPrefix="myControl" TagName="Banner" Src="UserControl/Banner.ascx" %>
+<%@ Register TagPrefix="myControl" TagName="Menu" Src="UserControl/Menu.ascx" %>
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" >
+<HTML>
+	<HEAD>
+		<title>Front Office</title>
+		<meta name="GENERATOR" Content="Microsoft Visual Studio 7.0">
+		<meta name="CODE_LANGUAGE" Content="C#">
+		<meta name="vs_defaultClientScript" content="JavaScript">
+		<meta name="vs_targetSchema" content="http://schemas.microsoft.com/intellisense/ie5">
+		<LINK href="style/form.css" type="text/css" rel="stylesheet">
+	</HEAD>
+	<body BGCOLOR="#f2f2e6">
+		<form method="post" runat="server">
+			<TABLE class="formpage" cellSpacing="0" cellPadding="0">
+				<TBODY>
+					<TR>
+						<TD class="ban" colSpan="2" style="BACKGROUND-POSITION-Y: bottom; BACKGROUND-IMAGE: url(http://localhost/FrontOffice/images/bgrndban.gif); BACKGROUND-REPEAT: repeat-x">&nbsp;<mycontrol:banner id="banner" runat="server" HeaderName="Front Office"></mycontrol:banner></TD>
+					</TR>
+					<TR>
+						<TD id="nav" class="nav" runat="server" style="BACKGROUND-POSITION-X: right; BACKGROUND-IMAGE: url(http://localhost/FrontOffice/images/bgrndnav.gif); BACKGROUND-REPEAT: repeat-y">&nbsp;<mycontrol:menu id="menu" XmlMenuFile="UserControl/Menu.xml" runat="server"></mycontrol:menu></TD>
+						<TD bgColor="#f2f2e6"></TD>
+					</TR>
+				</TBODY>
+			</TABLE>
+		</form>
+	</body>
+</HTML>

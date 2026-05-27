@@ -1,0 +1,5 @@
+option batch on
+open ftp://S277F:Crwn10!p@s$@ftpv3.gechub.ford.com
+lcd Outbox
+put FDASNC %F159B%%%b
+exit

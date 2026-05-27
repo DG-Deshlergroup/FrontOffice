@@ -1,0 +1,43 @@
+ISA*00*          *00*          *ZZ*F159B          *ZZ*M111B         *130228*1825*U*00200*000000472*0*P*@
+GS*PO*AF52M*M111B*130228*1146*000036401*X*002001FORD                        
+ST*830*0001                                                                    
+BFR*05**0000002*SH*C*130101*131202*121210                                     
+N1*ST**92*AF1JA                                                                
+N1*SF**92*M111B                                                                
+N1*BT**92*B888A                                                                
+N1*IC**92*Z123A                                                                
+LIN**BP*8X1Z 67890123 P*PO*SC  03819*FI*004825442*EC*8X1Z 45454A72 ZX             
+UNT*PC                                                                         
+PER*EX*3GD BETTY CROCKER 800-888-1111                                      
+SDP*Y*Y                                                                        
+NTE*LIN*THIS RELEASE INCORPORATES THE CURRENT VERSION OF BUYER'S               
+NTE*LIN*PRODUCTION PURCHASING GLOBAL TERMS AND CONDITIONS                      
+FST*19*D*W*121210                                                              
+FST*19*D*W*121217                        
+FST*19*D*W*121224                        
+FST*19*D*W*121231                       
+FST*19*D*W*130107                        
+FST*19*D*W*130114                        
+FST*19*D*W*130121                        
+FST*19*D*W*130128                        
+FST*19*D*W*130204                        
+FST*19*D*W*130211                        
+FST*19*D*F*130101*130303                 
+FST*19*D*F*130101*130331                 
+FST*19*D*F*130101*130428                 
+FST*19*D*F*130101*130602                 
+FST*23*D*F*130101*130630                 
+FST*24*D*F*130101*130804         
+FST*26*D*F*130101*130901         
+FST*30*D*F*130101*130929         
+FST*34*D*F*130101*131103         
+FST*36*D*F*130101*131201         
+ATH*FI*121224*34**130101         
+ATH*MT*130109*34**130101         
+SHP*01*15*011*121105             
+REF*SI*01110059                  
+SHP*02*15*011*130101**121105     
+CTT*1*439                       
+SE*38*0001      
+GE*1*000010522       
+IEA*1*000000598

@@ -1,0 +1,73 @@
+<?xml version="1.0" standalone="yes"?>
+<xs:schema id="dsTp" targetNamespace="http://www.tempuri.org/dsTp.xsd" xmlns:mstns="http://www.tempuri.org/dsTp.xsd" xmlns="http://www.tempuri.org/dsTp.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:element name="dsTp" msdata:IsDataSet="true">
+    <xs:complexType>
+      <xs:choice maxOccurs="unbounded">
+        <xs:element name="EDI00100">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Tp_Id" type="xs:string" />
+              <xs:element name="Tp_Name" type="xs:string" minOccurs="0" />
+              <xs:element name="Tp_Addr1" type="xs:string" minOccurs="0" />
+              <xs:element name="Tp_Addr2" type="xs:string" minOccurs="0" />
+              <xs:element name="Tp_Addr3" type="xs:string" minOccurs="0" />
+              <xs:element name="Tp_City" type="xs:string" minOccurs="0" />
+              <xs:element name="Tp_State" type="xs:string" minOccurs="0" />
+              <xs:element name="Tp_Zip" type="xs:string" minOccurs="0" />
+              <xs:element name="Van_Netwrk_Id" type="xs:string" minOccurs="0" />
+              <xs:element name="Intchg_Hdr_Type" type="xs:string" minOccurs="0" />
+              <xs:element name="Auth_Qual" type="xs:string" minOccurs="0" />
+              <xs:element name="Auth_Info" type="xs:string" minOccurs="0" />
+              <xs:element name="Sec_Qual" type="xs:string" minOccurs="0" />
+              <xs:element name="Sec_Info" type="xs:string" minOccurs="0" />
+              <xs:element name="Our_Intchg_Id_Qual" type="xs:string" minOccurs="0" />
+              <xs:element name="Our_Intchg_Id" type="xs:string" minOccurs="0" />
+              <xs:element name="Their_Intchg_Id_Qual" type="xs:string" minOccurs="0" />
+              <xs:element name="Their_Intchg_Id" type="xs:string" minOccurs="0" />
+              <xs:element name="Intchg_Std_Id" type="xs:string" minOccurs="0" />
+              <xs:element name="Intchg_Version" type="xs:string" minOccurs="0" />
+              <xs:element name="Stds_Version" type="xs:string" minOccurs="0" />
+              <xs:element name="Ack_Req" type="xs:string" minOccurs="0" />
+              <xs:element name="Status_Ind" type="xs:string" minOccurs="0" />
+              <xs:element name="Our_Appl_Id" type="xs:string" minOccurs="0" />
+              <xs:element name="Their_Appl_Id" type="xs:string" minOccurs="0" />
+              <xs:element name="Func_Id_Code" type="xs:string" minOccurs="0" />
+              <xs:element name="Group_Ver_Id" type="xs:string" minOccurs="0" />
+              <xs:element name="Resp_Agency_Code" type="xs:string" minOccurs="0" />
+              <xs:element name="Elem_Sep" type="xs:string" minOccurs="0" />
+              <xs:element name="Seg_Term" type="xs:string" minOccurs="0" />
+              <xs:element name="Sub_Elem_Sep" type="xs:string" minOccurs="0" />
+              <xs:element name="Intchg_Ctl_No" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Func_Grp_Ctl_No" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Tset_Ctl_No" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Contact_Name" type="xs:string" minOccurs="0" />
+              <xs:element name="Contact_Phone" type="xs:string" minOccurs="0" />
+              <xs:element name="Contact_Ext" type="xs:string" minOccurs="0" />
+              <xs:element name="Contact_Fax" type="xs:string" minOccurs="0" />
+              <xs:element name="Contact_Cellular" type="xs:string" minOccurs="0" />
+              <xs:element name="Contact_Email" type="xs:string" minOccurs="0" />
+              <xs:element name="Contact_Alt_Name" type="xs:string" minOccurs="0" />
+              <xs:element name="Contact_Alt_Phone" type="xs:string" minOccurs="0" />
+              <xs:element name="Contact_Alt_Ext" type="xs:string" minOccurs="0" />
+              <xs:element name="Contact_Alt_Fax" type="xs:string" minOccurs="0" />
+              <xs:element name="Contact_Alt_Cellular" type="xs:string" minOccurs="0" />
+              <xs:element name="Contact_Alt_Email" type="xs:string" minOccurs="0" />
+              <xs:element name="Outbound_File_Name" type="xs:string" />
+              <xs:element name="Mfg_Source" type="xs:string" minOccurs="0" />
+              <xs:element name="Tset_Ctl_No_Len" type="xs:int" minOccurs="0" />
+              <xs:element name="Intchg_Ctl_No_Len" type="xs:int" minOccurs="0" />
+              <xs:element name="No_Of_Inc_Grps" type="xs:int" minOccurs="0" />
+              <xs:element name="Data_Intchg_Ctl_No" type="xs:int" minOccurs="0" />
+              <xs:element name="Data_Intchg_Date" type="xs:string" minOccurs="0" />
+              <xs:element name="Cat_In_Files" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:EDI00100" />
+      <xs:field xpath="mstns:Tp_Id" />
+    </xs:unique>
+  </xs:element>
+</xs:schema>

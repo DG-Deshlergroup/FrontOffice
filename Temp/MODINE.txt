@@ -1,0 +1,464 @@
+------------------------------------------------------------------
+EDI Convert Started at 9:50:00 AM Wednesday, December 08, 2021 
+------------------------------------------------------------------
+*********************** ERROR ****************************
+Line: 39 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 39 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 39 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 41 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 41 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 41 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 51 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 51 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 51 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 53 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 53 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 53 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 81 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 81 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 81 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 83 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 83 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 83 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 94 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 94 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 94 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 96 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 96 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 96 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 105 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 105 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 105 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 107 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 107 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 107 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 116 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 116 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 116 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 118 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 118 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 118 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 136 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 136 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 136 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 138 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 138 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 138 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 147 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 147 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 147 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 149 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 149 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 149 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 167 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 167 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 167 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 169 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 169 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 169 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 229 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 229 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 229 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 231 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 231 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 231 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 240 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 240 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 240 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 242 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 242 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 242 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 268 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 268 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 268 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 270 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 270 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 270 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 281 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 281 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 281 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 283 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 283 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 283 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 292 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 292 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 292 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 294 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 294 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 294 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 303 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 303 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 303 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 305 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 305 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 305 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 323 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 323 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 323 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 325 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 325 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 325 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 334 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 334 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 334 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 336 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 336 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 336 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 354 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 354 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 354 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 356 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 356 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 356 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 412 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 412 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 412 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 414 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 414 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 414 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 423 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 423 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 423 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 425 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 425 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 425 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 451 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 451 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 451 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 453 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 453 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 453 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 464 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 464 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 464 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 466 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 466 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 466 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 475 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 475 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 475 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 477 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 477 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 477 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 486 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 486 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 486 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 488 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 488 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 488 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 506 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 506 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 506 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 508 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 508 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 508 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 517 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 517 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary
+**********************************************************
+*********************** ERROR ****************************
+Line: 517 Version: 005010 Segment: REF Pos: 2 SubPos:   -> Can't Find Reference Element 01 And Sub Element 
+**********************************************************
+*********************** ERROR ****************************
+Line: 519 Version: 005010 Segment: REF Pos: 01 SubPos:   -> Element Code 'SI' Missing from Data Dictionary

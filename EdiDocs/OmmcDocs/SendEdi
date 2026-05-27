@@ -1,0 +1,7 @@
+open 129.9.237.2
+MS210028
+L633T8CE
+lcd Outbox
+put OMASN
+quote dcxsubmit -se MS210028 -pw L633T8CE -re MS158145  -fn OMASN -ft MSEDIX12
+quit

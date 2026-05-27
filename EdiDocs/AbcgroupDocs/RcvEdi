@@ -1,0 +1,6 @@
+open parts
+vit
+vit
+lcd Inbox
+get %1% ABCGROUP
+quit

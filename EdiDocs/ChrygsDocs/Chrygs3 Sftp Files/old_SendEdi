@@ -1,0 +1,7 @@
+open 129.9.237.2
+30914
+9MXG9U86
+lcd Outbox
+put CHRGS3
+quote dcxsubmit -se 30914 -pw 9MXG9U86 -re CHASE -fn CHRGS3 -ft EDIX12
+quit

@@ -1,0 +1,9 @@
+open 206.18.241.63
+CLAUDE
+claude2004
+lcd Outbox
+cd send
+put GMASNC
+pwd
+dir
+quit

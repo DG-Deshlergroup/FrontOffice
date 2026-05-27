@@ -1,0 +1,294 @@
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="heatmaster.aspx.cs" Inherits="Edi_heatmaster" %>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+    <meta name="description" content="" />
+    <meta name="author" content="" />
+    <link rel="icon" href="../favicon.ico" />
+    <title>AMI AutoAgent ERP</title>
+    <link href="../css/style.css" rel="stylesheet" />
+    <link href="../css/custum.css" rel="stylesheet" />
+    <meta content="http://schemas.microsoft.com/intellisense/ie5" name="vs_targetSchema" />
+    <link href="../style/form.css" type="text/css" rel="stylesheet" />
+    <link href="../css/bootstrap-datetimepicker.min.css" rel="stylesheet" type="text/css" />
+
+    <script language="javaScript" type="text/javascript" src="../JScript/NewRowGrid1.js"></script>
+
+</head>
+<body>
+    <form id="form1" runat="server">
+    <asp:HiddenField ID="hdfUpdateCustHeatNum" runat="server" Value="" />
+    <asp:HiddenField ID="hdnIsSearch" runat="server" Value="0" />
+    <asp:HiddenField ID="hdfSetSortId" runat="server" Value="0" />
+    <button id="btnStaticSort" onserverclick="btnStaticSort_Click" runat="server" style="display: none;"></button>
+    <nav class="navbar navbar-inverse navbar-fixed-top" role="navigation">
+         <div class="navbar-header">
+            <a href="../WebDefault.aspx" class="logo"><img src="../images/logo.png" alt="logo"></a>
+            <a class="navbar-brand navbar-toggle" href="#menu-toggle" id="menu-toggle">
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            </a>
+            <a href="../ContactUs.aspx" class="button_contact"><i aria-hidden="true" class="fa fa-envelope"></i>Contact Us</a>
+         </div>
+      </nav>
+    <div id="wrapper">
+        <!-- Sidebar -->
+        <div id="sidebar-wrapper">
+            <ul class="gw-nav gw-nav-list">
+                <li class="init-un-active"><a href="../WebDefault.aspx"><span class="gw-menu-text"><i>
+                    <img src="../images/home.png" alt="Home" /></i>Dashboard</span> </a></li>
+                <li id="EDI" onclick="SetActiveMenu(this.id)" class="init-arrow-down" runat="server">
+                    <a runat="server" id="lnkEDI" href="javascript:void(0)"><span class="gw-menu-text"><i>
+                        <img src="../images/edi.png" alt="EDI"></i>EDI</span> </a>
+                    <ul class="gw-submenu" runat="server" id="ulEDI">
+                        <li><a href="../edi/ParamSetup.aspx"><i aria-hidden="true" class="fa fa-caret-right">
+                        </i>EDI System Setup</a> </li>
+                        <li><a href="../edi/frmTradingPartners.aspx"><i aria-hidden="true" class="fa fa-caret-right">
+                        </i>Trading Partner</a> </li>
+                        <li><a href="../edi/InManual.aspx"><i aria-hidden="true" class="fa fa-caret-right"></i>
+                            Processing</a> </li>
+                        <li><a href="../edi/frmDictMaint.aspx"><i aria-hidden="true" class="fa fa-caret-right">
+                        </i>Dictionary Maintenance</a> </li>
+                        <li class="active"><a href="../edi/AsnMaintenance.aspx"><i aria-hidden="true" class="fa fa-caret-right">
+                        </i>ASN Maintenance</a> </li>
+                        <li><a href="../edi/DocumentCleanup.aspx"><i aria-hidden="true" class="fa fa-caret-right">
+                        </i>Document Manager</a> </li>
+                        <li><a href="../edi/SetupEdiComm.aspx"><i aria-hidden="true" class="fa fa-caret-right">
+                        </i>Communications</a> </li>
+                    </ul>
+                </li>
+                <li id="VR" onclick="SetActiveMenu(this.id)" class="init-arrow-down"><a href="javascript:void(0)">
+                    <span class="gw-menu-text"><i>
+                        <img src="../images/vendor.png" alt="Vendor Release" /></i>Vendor Release</span></a>
+                    <ul class="gw-submenu">
+                        <li><a href="../VendorRelease/VendEdiOutProcess.aspx"><i aria-hidden="true" class="fa fa-caret-right">
+                        </i>Vendor EDI Process</a> </li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+        <!-- /#sidebar-wrapper -->
+        <!-- Page Content -->
+        <div id="page-content-wrapper">
+            <div class="page_heading page_heading_new">
+                <h1 id="headerTitle" runat="server">
+                </h1>
+                <div class="clearfix">
+                </div>
+            </div>
+        </div>
+        <div class="main_content">
+            <div class="content_box content_box_new">
+                <div>
+                    <!-- Nav tabs -->
+                    <ul class="nav nav-tabs erp_tabs erp_tabs_new">
+                        <li><a href="ASNMaintenance.aspx">ASN</a></li>
+                        <li><a href="InventoryAdviceMaintenance.aspx">Inventory Advice</a></li>
+                        <li><a href="ShipTo.aspx">Ship TO</a></li>
+                        <li><a href="AsnSerial.aspx">Serial</a></li>
+                        <li><a href="MfgSourceMaint.aspx">T.P.Sources</a></li>
+                        <li class="active"><a href="heatmaster.aspx">Heat Master</a></li>
+                    </ul>
+                    <!-- Application File Content -->
+                    <div class="tab-content erp_tab_content">
+                    <div class="heat-btns heat-btns-new">
+                        <div class="col-sm-12">
+                            <asp:ImageButton ID="btnSave" AlternateText="Save" runat="server" ImageUrl="~/images/save.png">
+                            </asp:ImageButton>
+                            <asp:ImageButton ID="btnClear" runat="server" CausesValidation="false" ImageUrl="~/images/clear.png">
+                            </asp:ImageButton>
+                            <asp:Button ID="btnSearch" runat="server" CssClass="btn ok_btn btn_search" OnClick="btnSearch_Click" OnClientClick="return validateSearchField();" Text="Search" />
+                            <button id="btnToTop" title="Go to top" class="btn-top"><i class="fa fa-chevron-up"></i></button>
+                            <asp:TextBox ID="txtsearch" runat="server" CssClass="form-control search-input"></asp:TextBox>
+        <asp:DropDownList ID="ddlAssignUnAssignHeatCode" runat="server" CssClass="form-control ddl-filter" AutoPostBack="true" OnSelectedIndexChanged="ddlAssignUnAssignHeatCode_SelectedIndexChanged">
+        <asp:ListItem Value="ALL" Text="All" Selected="True"></asp:ListItem>
+        <asp:ListItem Value="A" Text="Assigned Cust Heat Number"></asp:ListItem>
+        <asp:ListItem Value="U" Text="UnAssigned Cust Heat Number"></asp:ListItem>
+        </asp:DropDownList>
+                        </div>
+                        <div class="clearfix">
+                        </div>
+                        <hr />
+                        </div>
+                        <!--Inbound Field-->
+                        <div class="heat-grid-btns">
+                        <div class="btn-new-block">
+                            <asp:ImageButton ID="btnTopPrev" runat="server" CssClass="btn btn-btn" title="Prev"
+                                CausesValidation="false" ImageUrl="../images/previous.png" data-toggle="tooltip"
+                                data-placement="top" Visible="false" OnClick="btnPrevious_Click"></asp:ImageButton>
+                            <asp:ImageButton ID="btnTopNext" runat="server" CssClass="btn btn-btn" title="Next"
+                                CausesValidation="false" ImageUrl="../images/next.png" data-toggle="tooltip"
+                                data-placement="top" Visible="false" OnClick="btnNext_Click"></asp:ImageButton>
+                        </div>
+                        <div class="col-sm-12">
+                        <div id="statictbldiv" style="display: none;">
+                        <table class="table static_tbl tbl-heat">
+                        <tbody>
+                        <tr class="head">
+                        <td><a href="javascript:void(0);" onclick="staticSort('Cust_Heat_Num');">Customer Heat Number</a></td>
+                        <td><a href="javascript:void(0);" onclick="staticSort('Mill_Heat_Num');">Mill Heat Number</a></td>
+                        <td><a href="javascript:void(0);" onclick="staticSort('Mill_Heat_Date');">Mill Heat Date</a></td>
+                        </tr>
+                        </tbody>
+                        </table>
+                        </div>
+                            <div class="table-responsive">
+                                <asp:DataGrid ID="dgHeatMaster" TabIndex="-1" runat="server" CssClass="table footable-loaded tbl-heat" AutoGenerateColumns="False" AllowSorting="true">
+                                    <SelectedItemStyle CssClass="select"></SelectedItemStyle>
+                                    <AlternatingItemStyle CssClass="alter"></AlternatingItemStyle>
+                                    <ItemStyle CssClass="item"></ItemStyle>
+                                    <HeaderStyle CssClass="head"></HeaderStyle>
+                                    <FooterStyle CssClass="foot"></FooterStyle>
+                                    <Columns>
+                                        <asp:TemplateColumn SortExpression="Cust_Heat_Num" HeaderText="Customer Heat Number">
+                                            <ItemTemplate>
+                                                <asp:Label ID="lblCustHeatNum" CssClass="form-control" Text='<%# DataBinder.Eval(Container,"DataItem.Cust_Heat_Num")%>'
+                                                    runat="server"></asp:Label>
+                                            </ItemTemplate>
+                                        </asp:TemplateColumn>
+                                        <asp:TemplateColumn SortExpression="Mill_Heat_Num" HeaderText="Mill Heat Number">
+                                            <ItemTemplate>
+                                                <asp:TextBox ID="txtMillHeatNum" runat="server" Text='<%# DataBinder.Eval(Container,"DataItem.Mill_Heat_Num")%>'
+                                                    CssClass="form-control txtmill" MaxLength="15" placeholder="null">
+                                                </asp:TextBox>
+                                            </ItemTemplate>
+                                        </asp:TemplateColumn>
+                                        <asp:TemplateColumn SortExpression="Mill_Heat_Date" HeaderText="Mill Heat Date">
+                                            <ItemTemplate>
+                                                <asp:TextBox ID="txtMillHeatDate" runat="server" Text='<%# DataBinder.Eval(Container,"DataItem.Mill_Heat_Date")%>'
+                                                    CssClass="form-control txt-date" placeholder="null" onkeypress="return false;">
+                                                </asp:TextBox>
+                                            </ItemTemplate>
+                                        </asp:TemplateColumn>
+                                    </Columns>
+                                </asp:DataGrid>
+                            </div>
+                        </div>
+                        <div class="clearfix">
+                        </div>
+                        <div class="btn-new-block">
+                            <asp:ImageButton ID="btnBottomPrevious" runat="server" CssClass="btn btn-btn" title="Prev"
+                                CausesValidation="false" ImageUrl="../images/previous.png" data-toggle="tooltip"
+                                data-placement="top" Visible="false" OnClick="btnPrevious_Click"></asp:ImageButton>
+                            <asp:ImageButton ID="btnBottomNext" runat="server" CssClass="btn btn-btn" title="Next"
+                                CausesValidation="false" ImageUrl="../images/next.png" data-toggle="tooltip"
+                                data-placement="top" Visible="false" OnClick="btnNext_Click"></asp:ImageButton>
+                        </div>
+                        <div class="no-record-msg">
+                        <asp:Label ID="lblNoRecordMsg" runat="server"></asp:Label>
+                        </div>
+                        </div>
+                        <!--Inbound Field-->
+                    </div>
+                    <!-- Application File Content -->
+                </div>
+            </div>
+        </div>
+        <footer>© 2016 . All rights reserved. </footer>
+        <!-- /#page-content-wrapper -->
+    </div>
+    <!-- /#wrapper -->
+    <!-- Bootstrap core JavaScript
+         ================================================== -->
+    <!-- Placed at the end of the document so the pages load faster -->
+    <!-- Just for debugging purposes. Don't actually copy these 2 lines! -->
+    <!--[if lt IE 9]><script src="js/ie8-responsive-file-warning.js"></script><![endif]-->
+
+    <script type="text/javascript" src="../js/ie-emulation-modes-warning.js"></script>
+
+    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+      <![endif]-->
+
+    <script type="text/javascript" src="../js/jquery.min.js"></script>
+
+    <script type="text/javascript">        window.jQuery || document.write('<script src="js/jquery.min.js"><\/script>')</script>
+
+    <script type="text/javascript" src="../js/bootstrap.min.js"></script>
+
+    <script type="text/javascript" src="../js/menu.js"></script>
+
+    <script type="text/javascript" src="../js/bootstrap-datetimepicker-moment.js" type="text/javascript"></script>
+
+    <script type="text/javascript" src="../js/bootstrap-datetimepicker.min.js" type="text/javascript"></script>
+
+    <!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
+
+    <script type="text/javascript" src="../js/comman.js"></script>
+
+    <script type="text/javascript">
+        $(function() {
+            $(".gw-nav > li > a.trigger").on("click", function(e) {
+                var current = $(this).next();
+                current.toggle();
+                e.stopPropagation();
+            });
+        });
+        $(document).ready(function() {
+
+            //set active menu
+            setTimeout(function() {
+                var id = '<%=Session["ActiveMenuId"] %>';
+                //$('.gw-submenu').hide();
+                var ActiveMenu = '<%= Session["MainMenu"]%>';
+                $('#' + id).removeClass('arrow-down');
+                $('#' + id).addClass('arrow-up active');
+                $('#' + id).find('.gw-submenu').show();
+                $("#VR").find(".gw-submenu").hide();
+
+            }, 1000);
+
+        });
+
+        $(function() {
+            $('.txt-date').datetimepicker({ useCurrent: false }).on('dp.change', function(e) {
+                $('.txt-date').datetimepicker('hide');
+            });
+        });
+
+        $(".txt-date").blur(function() {
+            var custHeatNum = $(this).closest("tr").find("td:first span").text();
+            var millHeatNum = $(this).closest("tr").find("td .txtmill").val();
+            var millHeatDate = $(this).val();
+            if (millHeatNum != "") {
+                var SetVal = custHeatNum + "-" + millHeatNum.trim() + "-" + millHeatDate.trim();
+                AssignToHiddenField(SetVal);
+            }
+        })
+
+        $(".txtmill").blur(function() {
+            var custHeatNum = $(this).closest("tr").find("td:first span").text();
+            var millHeatDate = $(this).closest("tr").find("td:last .txt-date").val();
+            var millHeatNum = $(this).val();
+            if (millHeatDate != "") {
+                var SetVal = custHeatNum + "-" + millHeatNum.trim() + "-" + millHeatDate.trim();
+                AssignToHiddenField(SetVal);
+            }
+        })
+
+        function AssignToHiddenField(setVal) {
+            if ($("#hdfUpdateCustHeatNum").val() == "")
+                $("#hdfUpdateCustHeatNum").val(setVal);
+            else {
+                setVal = $("#hdfUpdateCustHeatNum").val() + "," + setVal;
+                $("#hdfUpdateCustHeatNum").val(setVal);
+            }
+        }
+
+        //Call the sorting method on click of the respective static header
+        function staticSort(getSortId) {
+            $("#<%=hdfSetSortId.ClientID %>").val(getSortId);
+            $("#<%=btnStaticSort.ClientID %>")[0].click();
+            return false;
+        }
+    </script>
+
+    </form>
+</body>
+</html>

@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!DOCTYPE EDI_Convert>
+<!--This file represent EDI transaction-->
+<File>
+  <UNH>
+    <Tp_Id>DELPHIABB</Tp_Id>
+    <Trans_Set_Id>DLJT</Trans_Set_Id>
+    <Rec_Date>Thursday, September 21, 2017 4:53 AM</Rec_Date>
+    <Control_No>37500001</Control_No>
+    <Sender_Id>MIGEDI</Sender_Id>
+    <Rec_Id>095028171</Rec_Id>
+    <Trans_Date>170921</Trans_Date>
+    <Trans_Time>0001</Trans_Time>
+    <Version_No>D</Version_No>
+    <Msg_Rlse_No>97A</Msg_Rlse_No>
+    <Msg_Name>SH</Msg_Name>
+    <Msg_Number>154</Msg_Number>
+    <Msg_Func_Code>Replace</Msg_Func_Code>
+    <Document_Date>20170920</Document_Date>
+    <Horz_Start_Dt>20140213</Horz_Start_Dt>
+    <Horz_End_Dt>20201231</Horz_End_Dt>
+    <Delv_Schedule_No>0550485671</Delv_Schedule_No>
+    <Mtrl_Issuer_Cd>012839643</Mtrl_Issuer_Cd>
+    <Supplier_Cd>095028171</Supplier_Cd>
+    <Supplier_Name>AMANDA BENT BOLT COMPANY</Supplier_Name>
+    <Ship_To_Cd>J701</Ship_To_Cd>
+    <Ship_To_Name>RESIDENTI

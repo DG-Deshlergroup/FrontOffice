@@ -1,0 +1,9 @@
+open 209.95.232.144
+SYPDL001
+4587398
+lcd Outbox
+cd send/commit
+put HYUNDASN
+pwd
+dir
+quit

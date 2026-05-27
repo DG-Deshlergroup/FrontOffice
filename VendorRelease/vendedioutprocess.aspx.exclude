@@ -1,0 +1,118 @@
+<%@ Register TagPrefix="myControl" TagName="Banner" Src="../UserControl/Banner.ascx" %>
+<%@ Register TagPrefix="myControl" TagName="Menu" Src="../UserControl/Menu.ascx" %>
+<%@ Page language="c#" Inherits="FrontOffice.VendorRelease.VendEdiOutProcess" CodeFile="VendEdiOutProcess.aspx.cs" %>
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" >
+<HTML>
+	<HEAD>
+		<title>Vendor EDI Out Process</title>
+		<meta content="Microsoft Visual Studio .NET 7.1" name="GENERATOR">
+		<meta content="C#" name="CODE_LANGUAGE">
+		<meta content="JavaScript" name="vs_defaultClientScript">
+		<meta content="http://schemas.microsoft.com/intellisense/ie5" name="vs_targetSchema">
+		<LINK href="../style/form.css" type="text/css" rel="stylesheet">
+		<script language="javascript">
+//	<!--
+//		function ReadyToSendClick(sn)
+//		{				
+//			var v1   = window.showModalDialog("../UserControl/WebReadyToSend.aspx?Sn=" + sn, "", "dialogHeight:500px;dialogWidth:800px;dialogTop:150px;dialogLeft:100px;edge:Raised;center:Yes;status:no;resizable:yes;help:no;scroll:no;");
+//		}
+		function EdiTransmit() {
+		    var ua = window.navigator.userAgent; // Only IE can use modal - mark 1/15/15
+		    if ((ua.indexOf('MSIE ') > -1) || (ua.indexOf('Trident/') > -1)) {
+		        var v2 = window.showModalDialog("../UserControl/WebEdiTransmit.aspx", "", "dialogHeight:400px;dialogWidth:360px;dialogTop:215px;dialogLeft:320px;edge:Raised;center:Yes;status:no;resizable:yes;help:no;scroll:no;");
+		    }
+		    else {
+		        var v2 = window.open("../UserControl/WebEdiTransmit.aspx", "", "height=400, width=360, top=215, left=320, resizable=yes, menubar=no");
+		    }
+		}
+//	//-->
+		</script>
+	</HEAD>
+	<body bgColor="#f2f2e6">
+		<form method="post" runat="server">
+			<TABLE class="formpage" cellSpacing="0" cellPadding="0">
+				<TR>
+					<TD class="ban" style="BACKGROUND-POSITION-Y: bottom; BACKGROUND-IMAGE: url(http://localhost/FrontOffice/images/bgrndban.gif); BACKGROUND-REPEAT: repeat-x"
+						colSpan="2">&nbsp;<mycontrol:banner id="banner" runat="server" HeaderName="VENDOR EDI - Outbound Processing"></mycontrol:banner></TD>
+				</TR>
+				<TR>
+					<TD class="nav" id="nav" style="BACKGROUND-POSITION-X: right; BACKGROUND-IMAGE: url(http://localhost/FrontOffice/images/bgrndnav.gif); BACKGROUND-REPEAT: repeat-y"
+						runat="server">&nbsp;<mycontrol:menu id="menu" runat="server" XmlMenuFile="../UserControl/Menu.xml"></mycontrol:menu></TD>
+					<TD>
+						<TABLE id="tab" style="LEFT: 197px; POSITION: absolute; TOP: 65px" cellSpacing="0" cellPadding="0"
+							border="0" runat="server">
+							<TR>
+								<td><asp:button id="btnInManual" runat="server" CssClass="tabbutton" CausesValidation="False" Text="Inbound" onclick="btnInManual_Click"></asp:button>&nbsp;<asp:button id="btnOutManual" runat="server" CssClass="tabbuttonselect" CausesValidation="False"
+										Text="Outbound" onclick="btnOutManual_Click"></asp:button></td>
+							</TR>
+						</TABLE>
+						<TABLE class="mainformborder" id="tblMain" style="LEFT: 197px; WIDTH: 757px; POSITION: absolute; TOP: 88px; HEIGHT: 522px"
+							height="535" cellSpacing="0" cellPadding="0" width="757" border="0" runat="server">
+							<TR>
+								<TD class="buttonpanel" colSpan="5">
+									<TABLE id="tblBtn" cellSpacing="0" cellPadding="1" width="100%" border="0">
+										<TR>
+											<TD width="45%" style="height: 26px"><asp:imagebutton id="btnProcess" runat="server" ImageAlign="Baseline" BackColor="LightSteelBlue"
+													BorderStyle="Outset" BorderWidth="1px" ImageUrl="../images/btnProcess.gif" OnClick="btnProcess_Click"></asp:imagebutton><asp:imagebutton id="btnClear" runat="server" CausesValidation="False" ImageAlign="Baseline" BackColor="LightSteelBlue"
+													BorderStyle="Outset" BorderWidth="1px" ImageUrl="../images/btnClear.gif" OnClick="btnClear_Click"></asp:imagebutton><asp:imagebutton id="btnDelete" runat="server" ImageAlign="Baseline" BackColor="LightSteelBlue" BorderStyle="Outset"
+													BorderWidth="1px" ImageUrl="../images/btnDelete.gif" OnClick="btnDelete_Click"></asp:imagebutton></TD>
+											<TD align="right" width="15%" style="height: 26px"><asp:imagebutton id="btnExport" runat="server" ImageAlign="Baseline" BackColor="LightSteelBlue" BorderStyle="Outset"
+													BorderWidth="1px" ImageUrl="../images/btnExport.gif" OnClick="btnExport_Click"></asp:imagebutton></TD>
+											<TD align="center" width="25%" style="height: 26px"><asp:label id="LabelCount" runat="server" CssClass="labels" BorderStyle="None"></asp:label></TD>
+											<TD width="15%" style="height: 26px"><asp:imagebutton id="btnTransmit" runat="server" CausesValidation="False" ImageAlign="Baseline" BackColor="LightSteelBlue"
+													BorderStyle="Outset" BorderWidth="1px" ImageUrl="../images/btnTransmit.gif" OnClick="btnTransmit_Click"></asp:imagebutton></TD>
+										</TR>
+									</TABLE>
+								</TD>
+							</TR>
+							<TR>
+								<TD><asp:radiobuttonlist id="rblSelection" runat="server" CssClass="labels" RepeatDirection="Horizontal"
+										AutoPostBack="True" Width="250px" onselectedindexchanged="rblSelection_SelectedIndexChanged">
+										<asp:ListItem Value="New">New</asp:ListItem>
+										<asp:ListItem Value="History">History</asp:ListItem>
+									</asp:radiobuttonlist></TD>
+								<td width="100%" colSpan="3"><asp:requiredfieldvalidator id="rfvSelection" runat="server" ErrorMessage="*" ControlToValidate="rblSelection"></asp:requiredfieldvalidator></td>
+							</TR>
+							<TR>
+								<TD colSpan="4">
+								<ASP:DATAGRID id="dgVendor" runat="server" CssClass="grid" Width="100%" PageSize="15" AllowPaging="True"
+										BorderColor="Desktop" CellPadding="3" AutoGenerateColumns="False" AllowSorting="True">
+										<SelectedItemStyle CssClass="select"></SelectedItemStyle>
+										<AlternatingItemStyle CssClass="alter"></AlternatingItemStyle>
+										<ItemStyle CssClass="item"></ItemStyle>
+										<HeaderStyle CssClass="head"></HeaderStyle>
+										<FooterStyle CssClass="foot"></FooterStyle>
+										<Columns>
+											<asp:TemplateColumn HeaderText="Select">
+												<ItemTemplate>
+													<asp:checkbox ID="chbSelect" runat="server"  Checked='<%# DataBinder.Eval(Container.DataItem, "Selection")%>'>
+													</asp:checkbox>
+												</ItemTemplate>
+											</asp:TemplateColumn>
+											<asp:BoundColumn DataField="VENDORID" HeaderText="Vendor ID">
+												<ItemStyle Wrap="False"></ItemStyle>
+											</asp:BoundColumn>
+											<asp:BoundColumn DataField="PONUMBER" HeaderText="Purchase Order"></asp:BoundColumn>
+											<asp:BoundColumn DataField="RELEASENO" HeaderText="Release No"></asp:BoundColumn>
+											<asp:BoundColumn DataField="ITEMNMBR" HeaderText="Item No"></asp:BoundColumn>
+											<asp:BoundColumn DataField="RELDATE" HeaderText="Release Date" DataFormatString="{0:g}">
+												<ItemStyle Wrap="False"></ItemStyle>
+											</asp:BoundColumn>
+											<asp:HyperLinkColumn DataNavigateUrlField="File_Id" DataNavigateUrlFormatString="\FrontOffice\Edi\InManualViewFile.aspx?FileId={0}&amp;FileType=out"
+												DataTextField="File_Name" HeaderText="File Name"></asp:HyperLinkColumn>
+											<asp:HyperLinkColumn DataNavigateUrlField="File_Id" DataNavigateUrlFormatString="\FrontOffice\Edi\InManualViewFile.aspx?FileId={0}&amp;FileType=out"
+												DataTextField="File_Size" HeaderText="File Size"></asp:HyperLinkColumn>
+										</Columns>
+										<PagerStyle HorizontalAlign="Right" Mode="NumericPages"></PagerStyle>
+									</ASP:DATAGRID></TD>
+							</TR>
+							<TR>
+								<TD style="HEIGHT: 100%" width="25%" colSpan="4">&nbsp;&nbsp;&nbsp;&nbsp;</TD>
+							</TR>
+						</TABLE>
+					</TD>
+				</TR>
+			</TABLE>
+		</form>
+	</body>
+</HTML>

@@ -1,0 +1,8 @@
+open 198.133.250.19
+ADW01748
+FYMHFK94
+lcd Inbox
+cd receive
+quote site parm=AD=ZZ:XLP
+get byparm AAM
+quit

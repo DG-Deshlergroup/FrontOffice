@@ -1,0 +1,69 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="\\Ici4\FrontOffice\Integrated\In\ShippingHeader.xsl"?>
+<list>
+<OSI_XML_EDI10005>
+<Shipper_Num>687</Shipper_Num>
+<Invoice_Num>687</Invoice_Num>
+<Ship_Date>5/23/2005</Ship_Date>
+<Supplier>09108001</Supplier>
+<Bol_Num>687</Bol_Num>
+<Cust_Code>HONDA</Cust_Code>
+<Cust_Name>HONDA OF AMERICA MFG., INC.</Cust_Name>
+<Cust_Addr1>ATTN: OEM A/P DEPT I</Cust_Addr1>
+<Cust_Addr2>24000 HONDA PARKWAY</Cust_Addr2>
+<Cust_City>MARYSVILLE</Cust_City>
+<Cust_State>OH</Cust_State>
+<Cust_Zip_Code>43040</Cust_Zip_Code>
+<Ship_To>HMA1 01</Ship_To>
+<Cust_Ship_To_Name>Honda Test Plant</Cust_Ship_To_Name>
+<Cust_Ship_To_Addr1></Cust_Ship_To_Addr1>
+<Cust_Ship_To_Addr2></Cust_Ship_To_Addr2>
+<Cust_Ship_To_City>Marysville</Cust_Ship_To_City>
+<Cust_Ship_To_State>OH</Cust_Ship_To_State>
+<Cust_Ship_To_Zip_Code></Cust_Ship_To_Zip_Code>
+<Carrier_Add1></Carrier_Add1>
+<Carrier_Addr2></Carrier_Addr2>
+<Term_Code>PRE_PD</Term_Code>
+<Mfg_Source>HOAM   SOFTAP2</Mfg_Source>
+<Asn_Destination>HMA1  01</Asn_Destination>
+<Asn_Mode>LT</Asn_Mode>
+<Source>HOAM   SOFTAP</Source>
+<Container_Weight>0</Container_Weight>
+<Total_Containers>2</Total_Containers>
+<Total_Gross_Weight>0</Total_Gross_Weight>
+<Sales_Tax>0.00</Sales_Tax>
+<Handling>0.00</Handling>
+<Freight>0.00</Freight>
+<Setup_Charge>0.00</Setup_Charge>
+<Sub_Total>15.00</Sub_Total>
+<Other>0.00</Other>
+<Lines>2</Lines>
+<Ship_Code>01</Ship_Code>
+<Total_Prim_Containers>0</Total_Prim_Containers>
+<Total_Sec_Containers>2</Total_Sec_Containers>
+<Bol_Msg_Cd>1</Bol_Msg_Cd>
+<Asn_Flag>N</Asn_Flag>
+<Asn_Supplier>09108001</Asn_Supplier>
+<Asn_Pickup>CUOT</Asn_Pickup>
+<Abbr_Plt_Name>HONDA</Abbr_Plt_Name>
+<Consignee_Code></Consignee_Code>
+<Consigned_To></Consigned_To>
+<Delvr_Name></Delvr_Name>
+<Delvr_Addr1></Delvr_Addr1>
+<Delvr_Addr2></Delvr_Addr2>
+<Delvr_Addr3></Delvr_Addr3>
+<Consolidate></Consolidate>
+<Aiag_Asn_Flag>Y</Aiag_Asn_Flag>
+<Prt_Shipper>Y</Prt_Shipper>
+<Prt_Bol>Y</Prt_Bol>
+<Prt_Invoice></Prt_Invoice>
+<Prt_Export_Paper></Prt_Export_Paper>
+<Send_Asn></Send_Asn>
+<Export_Paper></Export_Paper>
+<Premium_Trans></Premium_Trans>
+<Window_Time>9.18</Window_Time>
+<Depart_Time>0.00</Depart_Time>
+<Aetc_Num></Aetc_Num><Aetc_Code>
+</Aetc_Code><File_Id>0</File_Id>
+</OSI_XML_EDI10005>
+</list>

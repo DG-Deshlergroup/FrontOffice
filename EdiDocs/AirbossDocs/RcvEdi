@@ -1,0 +1,8 @@
+open 198.151.185.90
+ACL60372
+C8X7YYN9
+lcd Inbox
+cd receive
+quote site parm=AD=ZZ:FLEXIBLE
+get byparm AIRBOSS
+quit

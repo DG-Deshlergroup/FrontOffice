@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+      <meta name="description" content="">
+      <meta name="author" content="">
+      <link rel="icon" href="favicon.ico">
+      <title>AMI AutoAgent ERP</title>
+      <link href="../css/style.css" rel="stylesheet">
+      <link href="../css/custum.css" rel="stylesheet">
+   </head>
+   <body>
+      <nav class="navbar navbar-inverse navbar-fixed-top" role="navigation">
+         <div class="navbar-header">
+            <a href="dashboard.html" class="logo"><img src="../images/logo.png" alt=""></a>
+            <a class="navbar-brand navbar-toggle" href="#menu-toggle" id="menu-toggle">
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            </a>
+            <a href="contact.html" class="button_contact"><i aria-hidden="true" class="fa fa-envelope"></i>Contact Us</a>
+         </div>
+      </nav>
+      <div id="wrapper">
+         <!-- Sidebar -->
+         <div id="sidebar-wrapper">
+            <ul class="gw-nav gw-nav-list">
+            <li class="init-un-active"> <a href="dashboard.html">
+            <span class="gw-menu-text"><i><img src="images/home.png" alt="Home"></i>Dashboard</span> </a> </li>
+            <li class="init-arrow-down">
+               <a href="javascript:void(0)"><span class="gw-menu-text"><i><img src="../images/edi.png" alt="EDI"></i>EDI</span> 
+               </a>
+               <ul class="gw-submenu">
+                  <li> <a href="edi_systemsetup.html"><i aria-hidden="true" class="fa fa-caret-right"></i>EDI System Setup</a> </li>
+                  <li> <a href="trading_partner.html"><i aria-hidden="true" class="fa fa-caret-right"></i>Trading Partner</a> </li>
+                  <li> <a href="processing.html"><i aria-hidden="true" class="fa fa-caret-right"></i>Processing</a> </li>
+                  <li> <a href="dictionary_maintenance.html"><i aria-hidden="true" class="fa fa-caret-right"></i>Dictionary Maintenance</a> </li>
+                  <li> <a href="asn_maintenance.html"><i aria-hidden="true" class="fa fa-caret-right"></i>ASN Maintenance</a> </li>
+                  <li> <a href="document_manager.html"><i aria-hidden="true" class="fa fa-caret-right"></i>Document Manager</a> </li>
+                  <li> <a href="communications.html"><i aria-hidden="true" class="fa fa-caret-right"></i>Communications</a> </li>
+               </ul>
+            </li>
+            <li class="init-arrow-down">
+               <a href="javascript:void(0)"> <span class="gw-menu-text">
+               <i><img src="../images/vendor.png" alt="Vendor Release"></i>Vendor Release</span></a>
+               <ul class="gw-submenu">
+                  <li> <a href="vendor_edi_process.html"><i aria-hidden="true" class="fa fa-caret-right"></i>Vendor EDI Process</a> </li>
+               </ul>
+            </li>
+         </ul>
+         </div>
+         <!-- /#sidebar-wrapper -->
+         <!-- Page Content -->
+         <div id="page-content-wrapper">
+            <div class="page_heading">
+               <h1>
+                  EDI Parameter Setup
+               </h1>
+               <div class="breadcrumb_right">
+                  <label>You are here :</label>
+                  <ol class="breadcrumb">
+                     <li><a href="#">EDI</a></li>
+                     <li class="active">EDI System Setup</li>
+                  </ol>
+               </div>
+               <div class="clearfix"></div>
+            </div>
+         </div>
+         <div class="main_content">
+            <div class="content_box">
+               <div>
+                  <!-- Nav tabs -->
+                  <ul class="nav nav-tabs erp_tabs" role="tablist">
+                     <li role="presentation" class="active"><a href="#parameters" aria-controls="parameters" role="tab" data-toggle="tab">Parameters</a></li>
+                     <li role="presentation"><a href="#application_file" aria-controls="application_file" role="tab" data-toggle="tab">Application File</a></li>
+                  </ul>
+                  <div class="tab-content erp_tab_content">
+                     <div role="tabpanel" class="tab-pane fade in active" id="parameters">
+                        <form class="form-horizontal">
+                           <div class="col-sm-6">
+                              <div class="form-group">
+                                 <label for="server" class="col-sm-4 control-label">Server</label>
+                                 <div class="col-sm-8">
+                                    <input type="text" class="form-control" id="server" placeholder="Enter Server Details">
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-sm-6">
+                              <div class="form-group">
+                                 <label for="db" class="col-sm-4 control-label">Database</label>
+                                 <div class="col-sm-8">
+                                    <input type="text" class="form-control" id="db" placeholder="Enter Database Details">
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="clearfix"></div>
+                           <div class="col-sm-6">
+                              <div class="form-group">
+                                 <label for="server" class="col-sm-4 control-label">Login</label>
+                                 <div class="col-sm-8">
+                                    <input type="text" class="form-control" id="server" placeholder="Enter login Details">
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-sm-6">
+                              <div class="form-group">
+                                 <label for="db" class="col-sm-4 control-label">Password</label>
+                                 <div class="col-sm-8">
+                                    <input type="text" class="form-control" id="db" placeholder="Enter Password">
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="clearfix"></div>
+                           <div class="col-sm-6">
+                              <div class="form-group">
+                                 <label for="db" class="col-sm-4 control-label">Confirm Password</label>
+                                 <div class="col-sm-8">
+                                    <input type="text" class="form-control" id="db" placeholder="Enter Confirm Password">
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="clearfix"></div>
+                           <div class="col-sm-6">
+                              <div class="form-group">
+                                 <label for="db" class="col-sm-4 control-label"> </label>
+                                 <div class="col-sm-8">
+                                    <button class="btn btn-primary">Test Connection</button>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="clearfix"></div>
+                           <div class="col-sm-12">
+                              <div class="form-group">
+                                 <label for="db" class="col-sm-2 control-label"> </label>
+                                 <div class="col-sm-10">
+                                    <label class="control control--checkbox">
+                                       AutoAgent Integration
+                                       <input type="checkbox" checked="checked" name="checkbox" />
+                                       <div class="control__indicator"></div>
+                                    </label>
+                                    <label class="control control--checkbox" >
+                                       GP SOP Integration
+                                       <input type="checkbox" checked="" name="checkbox" />
+                                       <div class="control__indicator"></div>
+                                    </label>
+                                    <label class="control control--checkbox">
+                                       ASN Entry Validation
+                                       <input type="checkbox" checked="" name="checkbox" />
+                                       <div class="control__indicator"></div>
+                                    </label>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="clearfix"></div>
+                           <div class="col-sm-6">
+                              <div class="form-group">
+                                 <label for="db" class="col-sm-4 control-label">Contact us Email</label>
+                                 <div class="col-sm-8">
+                                    <input type="email" class="form-control" id="db" placeholder="Enter Email Id">
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="clearfix"></div>
+                           <div class="col-sm-6">
+                              <div class="form-group">
+                                 <label for="db" class="col-sm-4 control-label">EDI Communication</label>
+                                 <div class="col-sm-8 radio_align">
+                                    <label class="control control--radio">
+                                       AutoAgent
+                                       <input type="radio" name="radio" checked="checked"/>
+                                       <div class="control__indicator"></div>
+                                    </label>
+                                    <label class="control control--radio">
+                                       3rd Party
+                                       <input type="radio" name="radio" checked=""/>
+                                       <div class="control__indicator"></div>
+                                    </label>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="clearfix"></div>
+                           <hr/>
+                           <div class="col-sm-12">
+                              <h6 class="sub_heading">EDI Notification</h6>
+                           </div>
+                           <div class="col-sm-6">
+                              <div class="form-group">
+                                 <label for="db" class="col-sm-4 control-label">Email Address</label>
+                                 <div class="col-sm-8">
+                                    <input type="text" class="form-control" id="db" placeholder="mikemakled@auto-med.com">
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-sm-6">
+                              <div class="form-group">
+                                 <label for="db" class="col-sm-4 control-label">Email Server</label>
+                                 <div class="col-sm-8">
+                                    <input type="text" class="form-control" id="db" placeholder="mikemakled@auto-med.com">
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="clearfix"></div>
+                           <div class="col-sm-12">
+                              <div class="form-group">
+                                 <label for="db" class="col-sm-2 control-label"> </label> 
+                                 <div class="col-sm-10">
+                                    <button type="submit" class="btn btn-primary"><i class="icon_btn save"></i>Save</button> 
+                                    <button type="submit" class="btn btn-secondary"><i class="icon_btn clear"></i>Clear</button> 
+                                 </div>
+                              </div>
+                           </div>
+                        </form>
+                     </div>
+                     <div role="tabpanel" class="tab-pane fade" id="application_file">
+                        <div class="content_tab">
+                           <div class="content_left">
+                              <label>Transaction Set</label>
+                              <select class="dropdown dropdown_small">
+                                 <option>820</option>
+                                 <option>820</option>
+                                 <option>820</option>
+                              </select>
+                              <div class="clearfix"></div>
+                           </div>
+                           <div class="content_right"><input type="button" class="btn btn-print" value="Print" onClick="window.print()"></div>
+                           <div class="clearfix"></div>
+                        </div>
+                        <!--Inbound Field-->
+                        <div class="table-responsive">
+                           <table class="table">
+                              <thead>
+                                 <tr>
+                                    <th>Segment</th>
+                                    <th>Column Name</th>
+                                    <th>Data Type</th>
+                                 </tr>
+                              </thead>
+                              <tbody>
+                                 <tr>
+                                    <td>ADX</td>
+                                    <td>Adjustment_Amt</td>
+                                    <td>
+                                       <select class="dropdown dropdown_small">
+                                          <option>Numeric</option>
+                                          <option>Text</option>
+                                          <option>Date</option>
+                                       </select>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>ADX</td>
+                                    <td>Adjustment_ID</td>
+                                    <td>
+                                       <select class="dropdown dropdown_small">
+                                          <option>Text</option>
+                                          <option>Date</option>
+                                          <option>Numeric</option>
+                                       </select>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>ADX</td>
+                                    <td>Adjustment_Qlf</td>
+                                    <td>
+                                       <select class="dropdown dropdown_small">
+                                          <option>Text</option>
+                                          <option>Date</option>
+                                          <option>Numeric</option>
+                                       </select>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>ADX</td>
+                                    <td>Credit_Memo_No</td>
+                                    <td>
+                                       <select class="dropdown dropdown_small">
+                                          <option>Text</option>
+                                          <option>Date</option>
+                                          <option>Numeric</option>
+                                       </select>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>ADX</td>
+                                    <td>Cust_Ref_No</td>
+                                    <td>
+                                       <select class="dropdown dropdown_small">
+                                          <option>Text</option>
+                                          <option>Date</option>
+                                          <option>Numeric</option>
+                                       </select>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>ADX</td>
+                                    <td>Debit_Memo_No</td>
+                                    <td>
+                                       <select class="dropdown dropdown_small">
+                                          <option>Text</option>
+                                          <option>Date</option>
+                                          <option>Numeric</option>
+                                       </select>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>BPR</td>
+                                    <td>Account_No</td>
+                                    <td>
+                                       <select class="dropdown dropdown_small">
+                                          <option>Text</option>
+                                          <option>Date</option>
+                                          <option>Numeric</option>
+                                       </select>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>BPR</td>
+                                    <td>Check_Issue_Date</td>
+                                    <td>
+                                       <select class="dropdown dropdown_small">
+                                          <option>Date</option>
+                                          <option>Text</option>
+                                          <option>Numeric</option>
+                                       </select>
+                                    </td>
+                                 </tr>
+                                   <tr>
+                                    <td>BPR</td>
+                                    <td>Credit_Debit</td>
+                                    <td>
+                                       <select class="dropdown dropdown_small">
+                                          <option>Date</option>
+                                          <option>Text</option>
+                                          <option>Numeric</option>
+                                       </select>
+                                    </td>
+                                 </tr>
+
+                                   <tr>
+                                    <td>BPR</td>
+                                    <td>Dfi_Id_No</td>
+                                    <td>
+                                       <select class="dropdown dropdown_small">
+                                          <option>Date</option>
+                                          <option>Text</option>
+                                          <option>Numeric</option>
+                                       </select>
+                                    </td>
+                                 </tr>
+                              </tbody>
+                           </table>
+                        </div>
+                        <!--Inbound Field-->
+                        <button class="btn btn-primary" type="submit"><i class="icon_btn save"></i>Save</button> 
+                        <button class="btn btn-secondary" type="submit"><i class="icon_btn clear"></i>Clear</button> 
+                        <button class="btn btn-default" type="submit"><i class="icon_btn delete"></i>Delete</button> 
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <footer>© 2016 . All rights reserved. </footer>
+         <!-- /#page-content-wrapper -->
+      </div>
+      <!-- /#wrapper -->
+      <!-- Bootstrap core JavaScript
+         ================================================== -->
+      <!-- Placed at the end of the document so the pages load faster -->
+      <!-- Just for debugging purposes. Don't actually copy these 2 lines! -->
+      <!--[if lt IE 9]><script src="js/ie8-responsive-file-warning.js"></script><![endif]-->
+      <script src="../js/ie-emulation-modes-warning.js"></script>
+      <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+      <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+      <![endif]-->
+      <script src="../js/jquery.min.js"></script>
+      <script>window.jQuery || document.write('<script src="js/jquery.min.js"><\/script>')</script>
+      <script src="../js/bootstrap.min.js"></script>
+      <script src="../js/menu.js"></script>
+      <!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
+      <script src="../js/comman.js"></script>
+      <script type="text/javascript">
+         $(function(){
+            $(".gw-nav > li > a.trigger").on("click",function(e){
+            var current=$(this).next();
+            current.toggle();
+            e.stopPropagation();
+         });
+      });
+      </script>
+   </body>
+</html>
+

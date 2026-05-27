@@ -1,0 +1,125 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!DOCTYPE EDI_Convert>
+<!--This file represent EDI transaction-->
+<File>
+  <ST>
+    <Tp_Id>BENTELER</Tp_Id>
+    <Trans_Set_Id>830</Trans_Set_Id>
+    <Rec_Date>Friday, December 09, 2011 5:19 AM</Rec_Date>
+    <Control_No>21190001</Control_No>
+    <Sender_Id>BENTUSA</Sender_Id>
+    <Rec_Id>095028171</Rec_Id>
+    <Trans_Date>20111208</Trans_Date>
+    <Trans_Time>0821</Trans_Time>
+    <Version_No>004010</Version_No>
+    <Purpose_Code>Original</Purpose_Code>
+    <Forecast_Type_Qlf>Delivery Based</Forecast_Type_Qlf>
+    <Forecast_Qty_Qlf>Actual Discrete Quantities</Forecast_Qty_Qlf>
+    <Horizon_Start_Date>20111212</Horizon_Start_Date>
+    <Date_Issued>20111208</Date_Issued>
+    <Order_No>U550002786</Order_No>
+    <Ship_To_Name>Hagen Drive Plant</Ship_To_Name>
+    <Ship_To>0443</Ship_To>
+    <Ship_To_Address>3721 Hagen Drive SE</Ship_To_Address>
+    <Ship_To_City>Grand Rapids</Ship_To_City>
+    <Ship_To_State>MI</Ship_To_State>
+    <Ship_To_Zip>49548</Ship_To_Zip>
+    <Supplier_Name />
+    <Supplier_Code>095028171</Supplier_Code>
+    <LIN>
+      <Part_Number>13002732</Part_Number>
+      <Eng_Change>--</Eng_Change>
+      <Po_Line_No>00160</Po_Line_No>
+      <Po_No>U550002786</Po_No>
+      <Rlse_No>168</Rlse_No>
+      <Uom>PC</Uom>
+      <Raw_End_Date>20120112</Raw_End_Date>
+      <Fab_End_Date>20111229</Fab_End_Date>
+      <FST>
+        <Ship_Quantity>1800</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20111212</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20111219</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>1800</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Weekly Bucket (Monday through Sunday)</Timing_Qlf>
+        <Ship_Date>20120109</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>1800</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Weekly Bucket (Monday through Sunday)</Timing_Qlf>
+        <Ship_Date>20120123</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>1800</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20111128</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>68100</Last_Cum_Shipped>
+      <Last_Cum_Ship_Date>20111128</Last_Cum_Ship_Date>
+    </LIN>
+  </ST>
+  <ST>
+    <Tp_Id>BENTELER</Tp_Id>
+    <Trans_Set_Id>830</Trans_Set_Id>
+    <Rec_Date>Friday, December 09, 2011 5:19 AM</Rec_Date>
+    <Control_No>21200001</Control_No>
+    <Sender_Id>BENTUSA</Sender_Id>
+    <Rec_Id>095028171</Rec_Id>
+    <Trans_Date>20111208</Trans_Date>
+    <Trans_Time>0821</Trans_Time>
+    <Version_No>004010</Version_No>
+    <Purpose_Code>Original</Purpose_Code>
+    <Forecast_Type_Qlf>Delivery Based</Forecast_Type_Qlf>
+    <Forecast_Qty_Qlf>Actual Discrete Quantities</Forecast_Qty_Qlf>
+    <Horizon_Start_Date>20111219</Horizon_Start_Date>
+    <Date_Issued>20111208</Date_Issued>
+    <Order_No>U550002786</Order_No>
+    <Ship_To_Name>Hagen Drive Plant</Ship_To_Name>
+    <Ship_To>0443</Ship_To>
+    <Ship_To_Address>3721 Hagen Drive SE</Ship_To_Address>
+    <Ship_To_City>Grand Rapids</Ship_To_City>
+    <Ship_To_State>MI</Ship_To_State>
+    <Ship_To_Zip>49548</Ship_To_Zip>
+    <Supplier_Name />
+    <Supplier_Code>095028171</Supplier_Code>
+    <LIN>
+      <Part_Number>13005544</Part_Number>
+      <Eng_Change>--</Eng_Change>
+      <Po_Line_No>00170</Po_Line_No>
+      <Po_No>U550002786</Po_No>
+      <Rlse_No>155</Rlse_No>
+      <Uom>PC</Uom>
+      <Raw_End_Date>20120112</Raw_End_Date>
+      <Fab_End_Date>20111229</Fab_End_Date>
+      <FST>
+        <Ship_Quantity>2400</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20111219</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>2400</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Weekly Bucket (Monday through Sunday)</Timing_Qlf>
+        <Ship_Date>20120102</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>4800</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Weekly Bucket (Monday through Sunday)</Timing_Qlf>
+        <Ship_Date>20120116</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>4800</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20111205</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>142143</Last_Cum_Shipped>
+      <Last_Cum_Ship_Date>20111205</Last_Cum_Ship_Date>
+    </LIN>
+  </ST>
+</File>

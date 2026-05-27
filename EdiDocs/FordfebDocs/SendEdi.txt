@@ -1,0 +1,5 @@
+option batch on
+open ftp://A253L:Feb10!p@s$@ftpv3.gechub.ford.com
+lcd Outbox
+put FDASNF %F159B%%%b
+exit

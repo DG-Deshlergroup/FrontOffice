@@ -1,0 +1,8 @@
+open 198.151.185.90
+ACL60372
+C8X7YYN9
+lcd Outbox
+cd send
+put PLEXASN
+dir
+quit

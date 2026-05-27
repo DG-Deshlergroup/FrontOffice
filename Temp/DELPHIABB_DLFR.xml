@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!DOCTYPE EDI_Convert>
+<!--This file represent EDI transaction-->
+<File>
+  <UNH>
+    <Tp_Id>DELPHIABB</Tp_Id>
+    <Trans_Set_Id>DLFR</Trans_Set_Id>
+    <Rec_Date>Thursday, September 21, 2017 4:53 AM</Rec_Date>
+    <Control_No>37600001</Control_No>
+    <Sender_Id>MIGEDI</Sender_Id>
+    <Rec_Id>095028171</Rec_Id>
+    <Trans_Date>170921</Trans_Date>
+    <Trans_Time>0001</Trans_Time>
+    <Version_No>D</Version_No>
+    <Msg_Rlse_No>97A</Msg_Rlse_No>
+    <Msg_Code>Delivery schedule</Msg_Code>
+    <Msg_Number>20170921000131</Msg_Number>
+    <Msg_Func_Code>Replace</Msg_Func_Code>
+    <Horz_Start_Date>20140213</Horz_Start_Date>
+    <Horz_End_Date>20201231</Horz_End_Date>
+    <Issuer_Code>012839643</Issuer_Code>
+    <Ship_From>095028171</Ship_From>
+    <Supplier_Code>095028171</Supplier_Code>
+    <Process_Indicator>Complete information</Process_Indicator>
+    <Ship_To>J701</Ship_To>
+    <Ship_To_Name>RESIDENTIAL AND</Ship_To_Name>
+    <Dept_Empl_Id />
+    <Dept_Empl_Name>E MOLINAR</Dept_Empl_Name>
+    <Phone_No>915 612 1889</Phone_No>
+    <LIN>
+      <Part_Number>3053912</Part_Number>
+      <Part_Desc>CLAMP-TUBE, 9.65 DIA, PHOS/ZO</Part_Desc>
+      <Receiving_Dock>J701RCH</Receiving_Dock>
+      <Material_Handling_Cd>PKXD</Material_Handling_Cd>
+      <Po_No>0550485671</Po_No>
+      <Release_No>226</Release_No>
+      <Document_Date>20170920</Document_Date>
+      <Cum_Qty_Rcvd>10100</Cum_Qty_Rcvd>
+      <Sid_No>235483</Sid_No>
+      <SCC>
+        <Delv_Status_Code>Planning/forecast</Delv_Status_Code>
+        <Frequency_Code>Flexible interval (from date X through date Y)</Frequency_Code>
+        <Ship_Quantity>1200</Ship_Quantity>
+        <Ship_Date>20170919</Ship_Date>
+      </SCC>
+      <SCC>
+        <Delv_Status_Code>Commitment for manufacturing and material</Delv_Status_Code>
+        <Fab_Qty>11300</Fab_Qty>
+      </SCC>
+      <SCC>
+        <Delv_Status_Code>Commitment for material</Delv_Status_Code>
+        <Raw_Qty>11300</Raw_Qty>
+        <Fab_End_Date>20171018</Fab_End_Date>
+        <Raw_End_Date>20171018</Raw_End_Date>
+      </SCC>
+    </LIN>
+  </UNH>
+</File>

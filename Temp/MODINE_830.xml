@@ -1,0 +1,1329 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!DOCTYPE EDI_Convert>
+<!--This file represent EDI transaction-->
+<File>
+  <ST>
+    <Tp_Id>MODINE</Tp_Id>
+    <Trans_Set_Id>830</Trans_Set_Id>
+    <Rec_Date>Monday, January 01, 2018 8:21 PM</Rec_Date>
+    <Control_No>1095</Control_No>
+    <Sender_Id>MODINEMFG</Sender_Id>
+    <Rec_Id>095028171</Rec_Id>
+    <Trans_Date>20180101</Trans_Date>
+    <Trans_Time>0732</Trans_Time>
+    <Version_No>005010</Version_No>
+    <Purpose_Code>Replace</Purpose_Code>
+    <Release_No>20180101</Release_No>
+    <Forecast_Type_Qlf>Delivery Based</Forecast_Type_Qlf>
+    <Forecast_Qty_Qlf>Actual Discrete Quantities</Forecast_Qty_Qlf>
+    <Horizon_Start_Date>20180101</Horizon_Start_Date>
+    <Horizon_End_Date>20180630</Horizon_End_Date>
+    <Date_Issued>20180101</Date_Issued>
+    <Bfr_Po_No>5500002567</Bfr_Po_No>
+    <Po_No>5500002567</Po_No>
+    <Ship_To_Name />
+    <Ship_To>0326</Ship_To>
+    <Ship_To_Address>1502 South Country Club Drive</Ship_To_Address>
+    <Ship_To_City>Jefferson City</Ship_To_City>
+    <Ship_To_State>MO</Ship_To_State>
+    <Ship_To_Zip>651095465</Ship_To_Zip>
+    <Buyer_Name />
+    <Buyer_Code>0326</Buyer_Code>
+    <Contact_Name>Conway, David</Contact_Name>
+    <Contact_No>573-893-4848</Contact_No>
+    <Supplier_Name />
+    <Supplier_Code>0000015225</Supplier_Code>
+    <LIN>
+      <Line_No>00010</Line_No>
+      <Part_Number>5A0425870000</Part_Number>
+      <Eng_Change>G</Eng_Change>
+      <Material_Spec_No>STEEL 1038</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .331DIA 3/8-16UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>0</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180101</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>0</Last_Asn_Ship_Qty>
+      <Last_Cum_Shipped>0</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00020</Line_No>
+      <Part_Number>5A0447250000</Part_Number>
+      <Eng_Change>C</Eng_Change>
+      <Material_Spec_No>STEEL</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .331DIA 3/8-16UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>0</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180101</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>0</Last_Asn_Ship_Qty>
+      <Last_Cum_Shipped>0</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00030</Line_No>
+      <Part_Number>5A0578630000</Part_Number>
+      <Eng_Change>C</Eng_Change>
+      <Material_Spec_No>STEEL 1008</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .250DIA 1/4-20UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3635</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>400</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180212</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180219</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180319</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>50</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Monthly Bucket (Calendar Months)</Timing_Qlf>
+        <Ship_Date>20180601</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>50</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20170717</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>400</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00040</Line_No>
+      <Part_Number>5A0587572250</Part_Number>
+      <Material_Spec_No>STEEL 1008</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .250DIA 1/4-20UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>20</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>20</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180212</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>10</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180319</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>10</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20170613</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>20</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00050</Line_No>
+      <Part_Number>5A0587572988</Part_Number>
+      <Eng_Change>E</Eng_Change>
+      <Material_Spec_No>STEEL 1008</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .250DIA 1/4-20UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3635</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>0</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180115</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>0</Last_Asn_Ship_Qty>
+      <Last_Cum_Shipped>0</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00060</Line_No>
+      <Part_Number>5A0587573212</Part_Number>
+      <Eng_Change>E</Eng_Change>
+      <Material_Spec_No>STEEL 1008</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .250DIA 1/4-20UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>1511</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180115</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180129</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180205</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180212</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180226</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180312</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180326</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180409</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180416</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>200</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Monthly Bucket (Calendar Months)</Timing_Qlf>
+        <Ship_Date>20180501</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Monthly Bucket (Calendar Months)</Timing_Qlf>
+        <Ship_Date>20180601</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>300</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20171117</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>1511</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00070</Line_No>
+      <Part_Number>5A0587573425</Part_Number>
+      <Eng_Change>E</Eng_Change>
+      <Material_Spec_No>STEEL 1008</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .250DIA 1/4-20UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>293</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>25</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180205</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>25</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180212</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>25</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180423</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>50</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20171117</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>293</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00080</Line_No>
+      <Part_Number>5A0587573527</Part_Number>
+      <Eng_Change>E</Eng_Change>
+      <Material_Spec_No>STEEL 1008</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .250DIA 1/4-20UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3635</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>100</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180226</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>100</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20161216</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>100</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00090</Line_No>
+      <Part_Number>5A0587573838</Part_Number>
+      <Eng_Change>E</Eng_Change>
+      <Material_Spec_No>STEEL 1008</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .250DIA 1/4-20UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>400</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180101</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>100</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20171016</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>400</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00100</Line_No>
+      <Part_Number>5A0597020000</Part_Number>
+      <Eng_Change>A</Eng_Change>
+      <Material_Spec_No>STEEL</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .331DIA 3/8-16UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>0</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180101</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>0</Last_Asn_Ship_Qty>
+      <Last_Cum_Shipped>0</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00110</Line_No>
+      <Part_Number>5A0662070000</Part_Number>
+      <Eng_Change>C</Eng_Change>
+      <Material_Spec_No>STEEL 1038</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .375DIA 3/8-16UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>1075</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180101</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>100</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20170919</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>1075</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00120</Line_No>
+      <Part_Number>5A0662080000</Part_Number>
+      <Eng_Change>C</Eng_Change>
+      <Material_Spec_No>STEEL 1038</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .375DIA 3/8-16UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>392</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180101</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>103</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20171117</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>392</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00130</Line_No>
+      <Part_Number>5A0695560000</Part_Number>
+      <Eng_Change>C</Eng_Change>
+      <Material_Spec_No>STEEL</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .331DIA 3/8-16UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>0</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180101</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>0</Last_Asn_Ship_Qty>
+      <Last_Cum_Shipped>0</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00140</Line_No>
+      <Part_Number>5A0676390000</Part_Number>
+      <Eng_Change>D</Eng_Change>
+      <Material_Spec_No>STEEL</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .331DIA 3/8-16UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>119</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180101</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>119</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20171016</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>119</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00150</Line_No>
+      <Part_Number>5A0519130003</Part_Number>
+      <Eng_Change>E</Eng_Change>
+      <Material_Spec_No>STEEL 1008</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .321DIA #6-32UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>800</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>200</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180216</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180221</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180319</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180521</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180820</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180918</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>200</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20170717</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>800</Last_Cum_Shipped>
+    </LIN>
+  </ST>
+  <ST>
+    <Tp_Id>MODINE</Tp_Id>
+    <Trans_Set_Id>830</Trans_Set_Id>
+    <Rec_Date>Monday, January 01, 2018 8:21 PM</Rec_Date>
+    <Control_No>1096</Control_No>
+    <Sender_Id>MODINEMFG</Sender_Id>
+    <Rec_Id>095028171</Rec_Id>
+    <Trans_Date>20180101</Trans_Date>
+    <Trans_Time>0737</Trans_Time>
+    <Version_No>005010</Version_No>
+    <Purpose_Code>Replace</Purpose_Code>
+    <Release_No>20180101</Release_No>
+    <Forecast_Type_Qlf>Delivery Based</Forecast_Type_Qlf>
+    <Forecast_Qty_Qlf>Actual Discrete Quantities</Forecast_Qty_Qlf>
+    <Horizon_Start_Date>20180101</Horizon_Start_Date>
+    <Horizon_End_Date>20180630</Horizon_End_Date>
+    <Date_Issued>20180101</Date_Issued>
+    <Bfr_Po_No>5500002567</Bfr_Po_No>
+    <Po_No>5500002567</Po_No>
+    <Ship_To_Name />
+    <Ship_To>0326</Ship_To>
+    <Ship_To_Address>1502 South Country Club Drive</Ship_To_Address>
+    <Ship_To_City>Jefferson City</Ship_To_City>
+    <Ship_To_State>MO</Ship_To_State>
+    <Ship_To_Zip>651095465</Ship_To_Zip>
+    <Buyer_Name />
+    <Buyer_Code>0326</Buyer_Code>
+    <Contact_Name>Conway, David</Contact_Name>
+    <Contact_No>573-893-4848</Contact_No>
+    <Supplier_Name />
+    <Supplier_Code>0000015225</Supplier_Code>
+    <LIN>
+      <Line_No>00010</Line_No>
+      <Part_Number>5A0425870000</Part_Number>
+      <Eng_Change>G</Eng_Change>
+      <Material_Spec_No>STEEL 1038</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .331DIA 3/8-16UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>0</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180101</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>0</Last_Asn_Ship_Qty>
+      <Last_Cum_Shipped>0</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00020</Line_No>
+      <Part_Number>5A0447250000</Part_Number>
+      <Eng_Change>C</Eng_Change>
+      <Material_Spec_No>STEEL</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .331DIA 3/8-16UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>0</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180101</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>0</Last_Asn_Ship_Qty>
+      <Last_Cum_Shipped>0</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00030</Line_No>
+      <Part_Number>5A0578630000</Part_Number>
+      <Eng_Change>C</Eng_Change>
+      <Material_Spec_No>STEEL 1008</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .250DIA 1/4-20UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3635</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>400</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>50</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180122</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>50</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180129</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>50</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180205</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>50</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180219</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>50</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Monthly Bucket (Calendar Months)</Timing_Qlf>
+        <Ship_Date>20180501</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>50</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Monthly Bucket (Calendar Months)</Timing_Qlf>
+        <Ship_Date>20180601</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>50</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20170717</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>400</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00040</Line_No>
+      <Part_Number>5A0587572250</Part_Number>
+      <Material_Spec_No>STEEL 1008</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .250DIA 1/4-20UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>20</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>10</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180219</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>10</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20170613</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>20</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00050</Line_No>
+      <Part_Number>5A0587572988</Part_Number>
+      <Eng_Change>E</Eng_Change>
+      <Material_Spec_No>STEEL 1008</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .250DIA 1/4-20UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3635</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>0</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180115</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>0</Last_Asn_Ship_Qty>
+      <Last_Cum_Shipped>0</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00060</Line_No>
+      <Part_Number>5A0587573212</Part_Number>
+      <Eng_Change>E</Eng_Change>
+      <Material_Spec_No>STEEL 1008</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .250DIA 1/4-20UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>1211</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20171116</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20171211</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20171220</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180129</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180212</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180226</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180326</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>300</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Monthly Bucket (Calendar Months)</Timing_Qlf>
+        <Ship_Date>20180501</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Monthly Bucket (Calendar Months)</Timing_Qlf>
+        <Ship_Date>20180601</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>100</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20171016</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>1211</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00070</Line_No>
+      <Part_Number>5A0587573425</Part_Number>
+      <Eng_Change>E</Eng_Change>
+      <Material_Spec_No>STEEL 1008</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .250DIA 1/4-20UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>243</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>50</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20171211</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>50</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180205</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>25</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180423</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>25</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20171016</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>243</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00080</Line_No>
+      <Part_Number>5A0587573527</Part_Number>
+      <Eng_Change>E</Eng_Change>
+      <Material_Spec_No>STEEL 1008</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .250DIA 1/4-20UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3635</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>100</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180219</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>100</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20161216</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>100</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00090</Line_No>
+      <Part_Number>5A0587573838</Part_Number>
+      <Eng_Change>E</Eng_Change>
+      <Material_Spec_No>STEEL 1008</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .250DIA 1/4-20UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>400</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180101</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>100</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20171016</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>400</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00100</Line_No>
+      <Part_Number>5A0597020000</Part_Number>
+      <Eng_Change>A</Eng_Change>
+      <Material_Spec_No>STEEL</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .331DIA 3/8-16UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>0</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180101</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>0</Last_Asn_Ship_Qty>
+      <Last_Cum_Shipped>0</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00110</Line_No>
+      <Part_Number>5A0662070000</Part_Number>
+      <Eng_Change>C</Eng_Change>
+      <Material_Spec_No>STEEL 1038</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .375DIA 3/8-16UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>1075</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180101</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>100</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20170919</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>1075</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00120</Line_No>
+      <Part_Number>5A0662080000</Part_Number>
+      <Eng_Change>C</Eng_Change>
+      <Material_Spec_No>STEEL 1038</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .375DIA 3/8-16UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>289</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180108</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>100</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20170919</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>289</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00130</Line_No>
+      <Part_Number>5A0695560000</Part_Number>
+      <Eng_Change>C</Eng_Change>
+      <Material_Spec_No>STEEL</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .331DIA 3/8-16UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>0</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180101</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>0</Last_Asn_Ship_Qty>
+      <Last_Cum_Shipped>0</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00140</Line_No>
+      <Part_Number>5A0676390000</Part_Number>
+      <Eng_Change>D</Eng_Change>
+      <Material_Spec_No>STEEL</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .331DIA 3/8-16UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>119</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180101</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>119</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20171016</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>119</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00150</Line_No>
+      <Part_Number>5A0519130003</Part_Number>
+      <Eng_Change>E</Eng_Change>
+      <Material_Spec_No>STEEL 1008</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .321DIA #6-32UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>800</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180122</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180221</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180319</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180521</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>200</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20170717</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>800</Last_Cum_Shipped>
+    </LIN>
+  </ST>
+  <ST>
+    <Tp_Id>MODINE</Tp_Id>
+    <Trans_Set_Id>830</Trans_Set_Id>
+    <Rec_Date>Monday, January 01, 2018 8:21 PM</Rec_Date>
+    <Control_No>1097</Control_No>
+    <Sender_Id>MODINEMFG</Sender_Id>
+    <Rec_Id>095028171</Rec_Id>
+    <Trans_Date>20180101</Trans_Date>
+    <Trans_Time>0746</Trans_Time>
+    <Version_No>005010</Version_No>
+    <Purpose_Code>Replace</Purpose_Code>
+    <Release_No>20180101</Release_No>
+    <Forecast_Type_Qlf>Delivery Based</Forecast_Type_Qlf>
+    <Forecast_Qty_Qlf>Actual Discrete Quantities</Forecast_Qty_Qlf>
+    <Horizon_Start_Date>20180101</Horizon_Start_Date>
+    <Horizon_End_Date>20180630</Horizon_End_Date>
+    <Date_Issued>20180101</Date_Issued>
+    <Bfr_Po_No>5500002567</Bfr_Po_No>
+    <Po_No>5500002567</Po_No>
+    <Ship_To_Name />
+    <Ship_To>0326</Ship_To>
+    <Ship_To_Address>1502 South Country Club Drive</Ship_To_Address>
+    <Ship_To_City>Jefferson City</Ship_To_City>
+    <Ship_To_State>MO</Ship_To_State>
+    <Ship_To_Zip>651095465</Ship_To_Zip>
+    <Buyer_Name />
+    <Buyer_Code>0326</Buyer_Code>
+    <Contact_Name>Conway, David</Contact_Name>
+    <Contact_No>573-893-4848</Contact_No>
+    <Supplier_Name />
+    <Supplier_Code>0000015225</Supplier_Code>
+    <LIN>
+      <Line_No>00010</Line_No>
+      <Part_Number>5A0425870000</Part_Number>
+      <Eng_Change>G</Eng_Change>
+      <Material_Spec_No>STEEL 1038</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .331DIA 3/8-16UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>0</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180101</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>0</Last_Asn_Ship_Qty>
+      <Last_Cum_Shipped>0</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00020</Line_No>
+      <Part_Number>5A0447250000</Part_Number>
+      <Eng_Change>C</Eng_Change>
+      <Material_Spec_No>STEEL</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .331DIA 3/8-16UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>0</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180101</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>0</Last_Asn_Ship_Qty>
+      <Last_Cum_Shipped>0</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00030</Line_No>
+      <Part_Number>5A0578630000</Part_Number>
+      <Eng_Change>C</Eng_Change>
+      <Material_Spec_No>STEEL 1008</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .250DIA 1/4-20UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3635</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>400</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>50</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180122</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>50</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180129</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180219</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>50</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Monthly Bucket (Calendar Months)</Timing_Qlf>
+        <Ship_Date>20180501</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>50</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20170717</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>400</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00040</Line_No>
+      <Part_Number>5A0587572250</Part_Number>
+      <Material_Spec_No>STEEL 1008</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .250DIA 1/4-20UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>20</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>10</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180219</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>10</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20170613</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>20</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00050</Line_No>
+      <Part_Number>5A0587572988</Part_Number>
+      <Eng_Change>E</Eng_Change>
+      <Material_Spec_No>STEEL 1008</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .250DIA 1/4-20UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3635</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>0</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180115</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>0</Last_Asn_Ship_Qty>
+      <Last_Cum_Shipped>0</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00060</Line_No>
+      <Part_Number>5A0587573212</Part_Number>
+      <Eng_Change>E</Eng_Change>
+      <Material_Spec_No>STEEL 1008</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .250DIA 1/4-20UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>1211</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20171113</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20171211</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20171220</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180129</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180212</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180226</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180326</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>300</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Monthly Bucket (Calendar Months)</Timing_Qlf>
+        <Ship_Date>20180501</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Monthly Bucket (Calendar Months)</Timing_Qlf>
+        <Ship_Date>20180601</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>100</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20171016</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>1211</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00070</Line_No>
+      <Part_Number>5A0587573425</Part_Number>
+      <Eng_Change>E</Eng_Change>
+      <Material_Spec_No>STEEL 1008</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .250DIA 1/4-20UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>243</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>50</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20171211</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>50</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180205</Ship_Date>
+      </FST>
+      <FST>
+        <Ship_Quantity>25</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180423</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>25</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20171016</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>243</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00080</Line_No>
+      <Part_Number>5A0587573527</Part_Number>
+      <Eng_Change>E</Eng_Change>
+      <Material_Spec_No>STEEL 1008</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .250DIA 1/4-20UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3635</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>100</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180101</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>100</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20161216</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>100</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00090</Line_No>
+      <Part_Number>5A0587573838</Part_Number>
+      <Eng_Change>E</Eng_Change>
+      <Material_Spec_No>STEEL 1008</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .250DIA 1/4-20UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>400</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180101</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>100</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20171016</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>400</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00100</Line_No>
+      <Part_Number>5A0597020000</Part_Number>
+      <Eng_Change>A</Eng_Change>
+      <Material_Spec_No>STEEL</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .331DIA 3/8-16UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>0</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180101</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>0</Last_Asn_Ship_Qty>
+      <Last_Cum_Shipped>0</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00110</Line_No>
+      <Part_Number>5A0662070000</Part_Number>
+      <Eng_Change>C</Eng_Change>
+      <Material_Spec_No>STEEL 1038</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .375DIA 3/8-16UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>1075</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>0</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180101</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>100</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20170919</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>1075</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00120</Line_No>
+      <Part_Number>5A0662080000</Part_Number>
+      <Eng_Change>C</Eng_Change>
+      <Material_Spec_No>STEEL 1038</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .375DIA 3/8-16UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>289</Prior_Cum_Qty>
+      <Prior_Start_Date>20161018</Prior_Start_Date>
+      <FST>
+        <Ship_Quantity>100</Ship_Quantity>
+        <Forecast_Qlf>Planning</Forecast_Qlf>
+        <Timing_Qlf>Discrete</Timing_Qlf>
+        <Ship_Date>20180108</Ship_Date>
+      </FST>
+      <Last_Asn_Ship_Qty>100</Last_Asn_Ship_Qty>
+      <Last_Asn_Ship_Date>20170919</Last_Asn_Ship_Date>
+      <Last_Cum_Shipped>289</Last_Cum_Shipped>
+    </LIN>
+    <LIN>
+      <Line_No>00130</Line_No>
+      <Part_Number>5A0695560000</Part_Number>
+      <Eng_Change>C</Eng_Change>
+      <Material_Spec_No>STEEL</Material_Spec_No>
+      <Uom>EA</Uom>
+      <Part_Description>TIE ROD PUR .331DIA 3/8-16UNC-2A STL</Part_Description>
+      <Warehouse_Stor_Loc>3636</Warehouse_Stor_Loc>
+      <Location_No>3500</Location_No>
+      <Prior_End_Date />
+      <Prior_Cum_Qty>0</Prior_Cum_
